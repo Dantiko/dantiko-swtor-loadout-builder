@@ -1,3 +1,6 @@
+// Preserve serialized enum names and asset key compatibility.
+// ignore_for_file: constant_identifier_names
+
 enum CombatRole { DPS, HEALER, TANK }
 
 class SelectedSpecContext {
@@ -14,9 +17,10 @@ class SelectedSpecContext {
   bool get isSelected => combatStyle != null && discipline != null;
 }
 
-const double kBaseCritChanceBonus = 11.0;
-const double kBaseAccuracyBonus = 101.0;
-const double kBaseCritMultiplierBonus = 51.0;
+// Innate percentages; class and companion bonuses are resolved separately.
+const double kBaseCritChanceBonus = 5.0;
+const double kBaseAccuracyBonus = 100.0;
+const double kBaseCritMultiplierBonus = 50.0;
 const double kBaseDefenseBonus = 5.0;
 
 bool isTankDiscipline(String? discipline) {
@@ -37,8 +41,7 @@ double alacrityBonusForDiscipline(String? discipline) {
   // Carnage / Combat OR Arsenal / Gunnery gets +3%
   if (d.contains('carnage / combat')) return 3.0;
   if (d.contains('arsenal / gunnery')) return 3.0;
-  // Lightning / Telekinetics gets +5%
-  if (d.contains('lightning / telekinetics')) return 5.0;
+  // Focal Lightning / Telekinetic Focal Point is now a conditional combat effect.
 
   return 0.0;
 }
@@ -85,5 +88,20 @@ double absorbBonusForDiscipline(String? discipline) {
   if (d.contains('darkness / kinetic combat')) return 4.0;
   if (d.contains('shield tech / shield specialist')) return 4.0;
 
+  return 0.0;
+}
+
+// Permanent primary-stat passive, expressed in percentage points.
+double enduranceBonusForDiscipline(String? discipline) {
+  final d = (discipline ?? '').toLowerCase().trim();
+  return d == 'darkness / kinetic combat' || d == 'darkness' ||
+      d == 'kinetic combat' ? 2.0 : 0.0;
+}
+
+// Permanent direct Critical Hit Chance bonuses (percentage points).
+double criticalChanceBonusForDiscipline(String? discipline) {
+  final d = (discipline ?? '').toLowerCase().trim();
+  if (['advanced prototype / tactics', 'advanced prototype', 'tactics'].contains(d)) return 2.0;
+  if (['bodyguard / combat medic', 'bodyguard', 'combat medic'].contains(d)) return 3.0;
   return 0.0;
 }

@@ -23,7 +23,7 @@ class StatFormulaConfig {
 
   // One place to update when SWTOR patches the math
   static const current = StatFormulaConfig(
-    level: 80,
+    level: 85,
     critDiv: 2.41, 
     critFromMasteryDiv: 12.93,     
     alacrityDiv: 3.2,

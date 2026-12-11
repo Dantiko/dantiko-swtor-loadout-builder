@@ -1,4 +1,9 @@
 import 'package:flutter/material.dart';
+import 'widgets/swtor_icon_button.dart';
+import 'widgets/stat_modifier_panel.dart';
+import '../models/stat_modifier_context.dart';
+import '../models/combat_effect.dart';
+import '../models/loadout_modifier_state.dart';
 import '../domain/slot_policy.dart';
 import '../models/stat_bundle.dart';
 import '../models/relic_effect.dart';
@@ -30,6 +35,8 @@ class GearLayoutScreen extends StatefulWidget {
 
 class _GearLayoutScreenState extends State<GearLayoutScreen> {
   // Globals (still used for totals, but no longer edited via "Globals" sheet)
+  late final _modifiers = StatModifierContext(datacrons: widget.repo.datacrons ?? const []);
+  late final _combatEffects = CombatEffectContext(widget.repo.combatEffects);
   String? selectedClass;
   String? selectedDiscipline;
   String stimKey = 'STIM_NONE';
@@ -50,7 +57,8 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
     return <RelicEffectType?>[
       null,
       ...RelicEffectType.values.where(
-        (effect) => !effect.hasToggle || effect != otherType,
+        (effect) => effect.isAllowedAtRating(slotState[slot]?.rating ?? 0) &&
+            (!effect.hasToggle || effect != otherType),
       ),
     ];
   }
@@ -136,6 +144,8 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
       slots: slots,
       globals: globals,
       specContext: ctx,
+      modifierContext: _modifiers,
+      combatEffectContext: _combatEffects,
     );
   }
 
@@ -159,7 +169,7 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
 
         return ListView(
           children: [
-            SizedBox(width: 220, child: _classSpecPane()),
+            SizedBox(height: 620, child: _classSpecPane()),
             SizedBox(height: 720, child: _paperDollPane()),
             SizedBox(height: 520, child: _totalsPane(res)),
           ],
@@ -209,16 +219,32 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              // Reset class/spec button (you wanted it similar to clear)
-              Align(
-                alignment: Alignment.topCenter,
-                child: Padding(
-                  padding: const EdgeInsets.only(top: 6),
-                  child: SwtorPillButton(
-                    label: 'Reset Class/Spec',
-                    onTap: _confirmResetClassSpec,
+              Expanded(
+                child: ModifierScrollViewport(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+              // Loadout management buttons and right-aligned help.
+              Row(
+                children: [
+                  Expanded(
+                    child: SwtorPillBar(
+                      actions: [
+                        SwtorPillAction(label: 'Load Loadout', onTap: _openLoadLoadoutDialog),
+                        SwtorPillAction(label: 'Save Loadout', onTap: (selectedClass == null || selectedDiscipline == null)
+                              ? null
+                              : _openSaveModeDialog,),
+                        SwtorPillAction(label: 'Clear Loadout', onTap: _confirmClearLoadout),
+                      ],
+                    ),
                   ),
-                ),
+                  const SizedBox(width: 8),
+                  SwtorIconButton(
+                    tooltip: 'Loadout Builder Help',
+                    onPressed: _showLoadoutHelp,
+                    onDarkBackground: true,
+                  ),
+                ],
               ),
 
               const SizedBox(height: 10),
@@ -257,6 +283,8 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
                   setState(() {
                     selectedClass = v;
                     selectedDiscipline = null;
+                    _modifiers.selectDiscipline(null);
+                    _combatEffects.select(selectedClass, selectedDiscipline);
                   });
                 },
               ),
@@ -298,26 +326,50 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
                 onChanged: (v) {
                   setState(() {
                     selectedDiscipline = v;
+                    _modifiers.selectDiscipline(v);
+                    _combatEffects.select(selectedClass, selectedDiscipline);
                   });
                 },
               ),
 
               const SizedBox(height: 10),
 
-              // Save/Load buttons (no Export here anymore)
+              // Reset class/spec, aligned with the loadout management buttons.
               SwtorPillBar(
                 actions: [
-                  SwtorPillAction(label: 'Save Loadout', onTap: (selectedClass == null || selectedDiscipline == null)
-                        ? null
-                        : _openSaveModeDialog,),
-                  SwtorPillAction(label: 'Load Loadout', onTap: _openLoadLoadoutDialog),
-                  SwtorPillAction(label: 'Clear Loadout', onTap: _confirmClearLoadout),
+                  SwtorPillAction(
+                    label: 'Reset Class/Spec',
+                    onTap: _confirmResetClassSpec,
+                  ),
                 ],
               ),
 
               const SizedBox(height: 12),
-              _relicEffectControls(),
-              const Spacer(),
+              StatModifierPanel(
+                relicControls: _relicEffectControls(),
+                modifiers: _modifiers,
+                combatEffects: _combatEffects,
+                onCombatStacksChanged: (id, count) => setState(() {
+                  _combatEffects.setStacks(id, count);
+                }),
+                onShieldTechChoiceChanged: (choice) => setState(() {
+                  _combatEffects.selectShieldTechChoice(choice);
+                }),
+                datacrons: widget.repo.datacrons ?? const [],
+                onDatacronsChanged: (ids, enabled) => setState(() {
+                  for (final id in ids) {
+                    _modifiers.setEnabled(id, enabled);
+                  }
+                }),
+                onModifierChanged: (id, enabled) => setState(() {
+                  _modifiers.setEnabled(id, enabled);
+                }),
+              ),
+                    ],
+                  ),
+                ),
+              ),
+              const SizedBox(height: 8),
 
               Align(
                 alignment: Alignment.bottomLeft,
@@ -359,17 +411,15 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
     return stats.isEmpty ? 'No temporary bonus' : stats.join(' / ');
   }
 
-  Widget _relicEffectControls() {
+  Widget? _relicEffectControls() {
     final selected = [GearSlot.RELIC_1, GearSlot.RELIC_2].where((slot) {
       final st = slotState[slot]!;
       return st.rating != null && st.relicEffect?.hasToggle == true;
     }).toList();
-    if (selected.isEmpty) return const SizedBox.shrink();
+    if (selected.isEmpty) return null;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        const Text('Relic Effects', style: TextStyle(
-          color: Colors.white, fontWeight: FontWeight.bold)),
         for (final slot in selected)
           SwitchListTile(
             dense: true,
@@ -586,14 +636,12 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
                       );
                     }(),
 
-                    Align(
-                      alignment: Alignment.topCenter,
-                      child: Padding(
-                        padding: const EdgeInsets.only(top: 6),
-                        child: SwtorPillButton(
-                          label: 'Clear Gear Selections',
-                          onTap: _confirmClearAll,
-                        ),
+                    Positioned(
+                      left: (W * _stimAnchor.x - 64).clamp(0.0, W).toDouble(),
+                      top: H * (_stimAnchor.y + _stimAnchor.h / 2) - 24,
+                      child: SwtorPillButton(
+                        label: 'Clear Gear Selections',
+                        onTap: _confirmClearAll,
                       ),
                     ),
 
@@ -667,17 +715,10 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
                                   style: headerStyle,
                                 ),
                               ),
-                              InkWell(
-                                onTap: _showTotalsNotes,
-                                child: Text(
-                                  '| Click for Totals Notes |',
-                                  style: Theme.of(context)
-                                      .textTheme
-                                      .labelLarge
-                                      ?.copyWith(
-                                        color: Colors.white70,
-                                      ),
-                                ),
+                              SwtorIconButton(
+                                onPressed: _showTotalsNotes,
+                                tooltip: 'View Totals Notes',
+                                onDarkBackground: true,
                               ),
                             ],
                           ),
@@ -739,18 +780,11 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
                                 ),
                               ),
 
-                              // Clickable text label instead of icon
-                              InkWell(
-                                onTap: _showDetailsNote,
-                                child: Text(
-                                  '| Click for Percentage Notes |',
-                                  style: Theme.of(context)
-                                      .textTheme
-                                      .labelLarge
-                                      ?.copyWith(
-                                        color: Colors.white70,
-                                      ),
-                                ),
+                              // Percentage notes button
+                              SwtorIconButton(
+                                onPressed: _showDetailsNote,
+                                tooltip: 'View Percentage Notes',
+                                onDarkBackground: true,
                               ),
                             ],
                           ),
@@ -862,42 +896,49 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
   }
 
   void _showTotalsNotes() {
-    showDialog<void>(
-      context: context,
-      builder: (ctx) => AlertDialog(
-        title: const Text('Totals Notes'),
-        content: const Text(
-          'Stat Totals shown are calculated assuming level 80, all Datacrons are obtained, '
-          'all Class Buffs are obtained,'
-          'NO Relic Procs/Activations, and NO Guild Buffs',
-        ),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.of(ctx).pop(),
-            child: const Text('OK'),
-          ),
-        ],
-      ),
+    _showInformationDialog(
+      'Totals Notes',
+      'Stat Totals shown are calculated at level 85.\n\n'
+      'By default, all Datacrons, Class Buffs, and Companion Bonuses are enabled.  To configure them, see the Stat Modifier dropdowns.\n\n'
+      'Relic Procs and other combat related abilities can also be configured in the Stat Modifier dropdowns.',
     );
   }
 
   void _showDetailsNote() {
+    _showInformationDialog(
+      'Details Notes',
+      'Stat Percentages and Max Health are calculated at level 85.\n\n'
+      'By default, all combat related bonuses are turned OFF, but can be configured in the Stat Modifier dropdowns.\n\n'
+      'Shield and Absorb percentages are NOT calculated unless you have a shield generator equipped in your offhand (Shield or Absorb stat selected in offhand slot) as it is in-game.',
+    );
+  }
+
+  void _showLoadoutHelp() {
+    _showInformationDialog(
+      'Loadout Builder Help',
+      'To use the Loadout Builder, first select a Class and a Discipline from the dropdowns on the left.\n\n'
+      'To clear a Class and Discipline selection, press the Reset icon underneath the dropdowns.\n\n'
+      'Next, click on any of the Gear or Stim slots to configure your gear setup.\n\n'
+      'You can clear gear selections using the Eraser icon next to the Stim slot.\n\n'
+      'To clear all gear selections AND class/spec selections, hit the Trash Can icon next to Save/Load buttons.\n\n'
+      'You can then enable Stat Modifiers that affect your stat totals and percentages on the right by navigating to the Stat Modifiers pane and enable/disable whatever you wish. Class/Spec Combat Effects and Relic Bonuses only appear when you have a class/spec selected and a valid proc relic in your gear setup.\n\n'
+      'You can save a loadout using the Save button, and it will prompt you through options to save a loadout for reference later.\n\n'
+      'You can load a previously saved loadout from the Load Loadout button.',
+    );
+  }
+
+  void _showInformationDialog(String title, String message) {
     showDialog<void>(
       context: context,
       builder: (ctx) => AlertDialog(
-        title: const Text('NOTE:'),
-        content: const SingleChildScrollView(
-          child: Text(
-            'Stat Percentages are calculated assuming level 80, Companion Buffs and Class Buffs exist, but NOT any Guild Buffs.\n\n'
-            'Alacrity percentage is calculated assuming base percentage WITHOUT activating abilities that buff Alacrity (e.g. Berserk/Zen on Carnage/Combat and Polarity Shift/Mental Alacrity on Sorcerer/Sage) but DOES take into account bonus base percentages (e.g. Ataru Form or Focal Lightning/Telekinetic Focal Point).\n\n'
-            'Defense percentage is calculated WITHOUT taking into account optional Skill Tree buffs OR any ability that increases Defense Chance.\n\n'
-            'Shield/Absorb percentages are calculated WITHOUT taking into account abilities/combat passives that buff those stats (e.g. Dark Ward/Kinetic Ward, Aegis Assault/Warding Strike, Shield Enhancers).',
-          ),
+        title: Text(title),
+        content: SingleChildScrollView(
+          child: Text(message),
         ),
         actions: [
-          TextButton(
+          SwtorIconButton(
             onPressed: () => Navigator.of(ctx).pop(),
-            child: const Text('Close'),
+            tooltip: 'OK',
           ),
         ],
       ),
@@ -916,12 +957,12 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
         return StatefulBuilder(
           builder: (ctx, setModalState) {
             final ratingOptions = <int?>[null, ..._ratingOptionsForSlot(slot)];
-            final focusOptions = SlotPolicy.focusOptionsForSlot(slot);
+            final focusOptions = SlotPolicy.focusOptionsForSlot(slot, rating: st.rating);
 
             final showVariant = st.rating != null && _slotUsesVariantToggle(slot);
             final showFocus = !_isRelic(slot) && st.rating != null &&
                 !_slotUsesVariantToggle(slot) &&
-                SlotPolicy.showFocusDropdown(slot);
+                SlotPolicy.showFocusDropdown(slot, rating: st.rating);
 
             final augmentKeys = _sortedKeys(repo.augments.keys);
 
@@ -1038,9 +1079,9 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
                   ),
 
                   const SizedBox(height: 10),
-                  FilledButton(
+                  SwtorIconButton(
                     onPressed: () => Navigator.of(ctx).pop(),
-                    child: const Text('Done'),
+                    tooltip: 'Done',
                   ),
                 ],
               ),
@@ -1089,9 +1130,9 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
                     display: _friendlyKeyLabel,
                   ),
                   const SizedBox(height: 10),
-                  FilledButton(
+                  SwtorIconButton(
                     onPressed: () => Navigator.of(ctx).pop(),
-                    child: const Text('Done'),
+                    tooltip: 'Done',
                   ),
                 ],
               ),
@@ -1124,13 +1165,13 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
         title: const Text('Clear all selections?'),
         content: const Text('This will remove all Gear, Augment, Crystal, and Stim selections.'),
         actions: [
-          TextButton(
+          SwtorIconButton(
             onPressed: () => Navigator.of(ctx).pop(false),
-            child: const Text('Cancel'),
+            tooltip: 'Cancel',
           ),
-          FilledButton(
+          SwtorIconButton(
             onPressed: () => Navigator.of(ctx).pop(true),
-            child: const Text('Clear'),
+            tooltip: 'Clear',
           ),
         ],
       ),
@@ -1148,13 +1189,13 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
         title: const Text('Reset Class/Spec?'),
         content: const Text('Clear the selected Class and Discipline?'),
         actions: [
-          TextButton(
+          SwtorIconButton(
             onPressed: () => Navigator.of(ctx).pop(false),
-            child: const Text('Cancel'),
+            tooltip: 'Cancel',
           ),
-          FilledButton(
+          SwtorIconButton(
             onPressed: () => Navigator.of(ctx).pop(true),
-            child: const Text('Reset'),
+            tooltip: 'Reset',
           ),
         ],
       ),
@@ -1165,6 +1206,8 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
     setState(() {
       selectedClass = null;
       selectedDiscipline = null;
+      _modifiers.selectDiscipline(null);
+      _combatEffects.select(selectedClass, selectedDiscipline);
     });
   }
 
@@ -1175,13 +1218,13 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
       title: const Text('Clear Loadout?'),
       content: const Text('Clear Class/Discipline AND all Gear/Augment/Stim/Crystals selections?'),
       actions: [
-        TextButton(
+        SwtorIconButton(
           onPressed: () => Navigator.of(ctx).pop(false),
-          child: const Text('Cancel'),
+          tooltip: 'Cancel',
         ),
-        FilledButton(
+        SwtorIconButton(
           onPressed: () => Navigator.of(ctx).pop(true),
-          child: const Text('Clear'),
+          tooltip: 'Clear',
         ),
       ],
     ),
@@ -1193,6 +1236,12 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
       // class/spec
       selectedClass = null;
       selectedDiscipline = null;
+
+      _modifiers.selectDiscipline(null);
+
+      _combatEffects.select(selectedClass, selectedDiscipline);
+      _modifiers.resetAll();
+      _combatEffects.reset();
 
       // globals
       stimKey = 'STIM_NONE';
@@ -1236,6 +1285,10 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
     setState(() {
       selectedClass = full.meta.combatStyle;
       selectedDiscipline = full.meta.discipline;
+      (full.modifierState ?? LoadoutModifierState()).restore(
+        _modifiers, _combatEffects,
+        combatStyle: selectedClass, discipline: selectedDiscipline,
+      );
 
       stimKey = full.globals.stimKey;
       crystalMainKey = full.globals.crystalMainKey;
@@ -1266,7 +1319,10 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
         st.preferredProfile = saved.preferredProfile;
         // Legacy/imported loadouts may contain duplicate temporary relics.
         // Keep the first and clear the second, without altering passive pairs.
-        final requestedRelic = _isRelic(slot) ? saved.relicEffect : null;
+        final requestedRelic = _isRelic(slot) &&
+            saved.relicEffect?.isAllowedAtRating(
+                SlotPolicy.clampRating(slot, saved.rating)) == true
+            ? saved.relicEffect : null;
         final other = _isRelic(slot) ? slotState[_otherRelicSlot(slot)] : null;
         final duplicateTemporaryRelic = requestedRelic?.hasToggle == true &&
             other?.rating != null && other?.relicEffect == requestedRelic;
@@ -1274,9 +1330,9 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
         st.relicActive = _isRelic(slot) &&
             (st.relicEffect?.hasToggle ?? false) && saved.relicActive;
         if (_isRelic(slot)) {
-          st.focus = saved.relicEffect == RelicEffectType.shieldPassive
+          st.focus = st.relicEffect == RelicEffectType.shieldPassive
               ? StatFocus.SHIELD
-              : saved.relicEffect == RelicEffectType.absorbPassive
+              : st.relicEffect == RelicEffectType.absorbPassive
                   ? StatFocus.ABSORB : StatFocus.NONE;
         }
 
@@ -1301,11 +1357,11 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
           autofocus: true,
         ),
         actions: [
-          TextButton(
+          SwtorIconButton(
             onPressed: () => Navigator.of(ctx).pop(null),
-            child: const Text('Cancel'),
+            tooltip: 'Cancel',
           ),
-          FilledButton(
+          SwtorIconButton(
             onPressed: () async {
               final name = nameCtrl.text.trim();
               if (name.isEmpty) return;
@@ -1319,7 +1375,7 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
               if (!ctx.mounted) return;
               Navigator.of(ctx).pop(id);
             },
-            child: const Text('Create'),
+            tooltip: 'Create',
           ),
         ],
       ),
@@ -1334,17 +1390,17 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
         title: const Text('Save Loadout'),
         content: const Text('How would you like to save your current build?'),
         actions: [
-          TextButton(
+          SwtorIconButton(
             onPressed: () => Navigator.of(ctx).pop(),
-            child: const Text('Cancel'),
+            tooltip: 'Cancel',
           ),
-          OutlinedButton(
+          SwtorIconButton(
             onPressed: () => Navigator.of(ctx).pop('new'),
-            child: const Text('Save as New Loadout'),
+            tooltip: 'Save as New Loadout',
           ),
-          FilledButton(
+          SwtorIconButton(
             onPressed: () => Navigator.of(ctx).pop('overwrite'),
-            child: const Text('Overwrite Existing Loadout'),
+            tooltip: 'Overwrite Existing Loadout',
           ),
         ],
       ),
@@ -1465,15 +1521,15 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
                     )),
                     const SizedBox(height: 10),
                     Row(children: [
-                      SizedBox(width: 130, child: OutlinedButton(
+                      SwtorIconButton(
                         onPressed: saving ? null : () => setLocal(() {
                           characterFilterId = null;
                           disciplineFilter = null;
                           search = '';
                           searchCtrl.clear();
                         }),
-                        child: const Text('Clear Filters'),
-                      )),
+                        tooltip: 'Clear Filters',
+                      ),
                     ]),
                     const SizedBox(height: 10),
                     const Divider(height: 1),
@@ -1520,28 +1576,28 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
               );
             }),
             actions: [
-              TextButton(
+              SwtorIconButton(
                 onPressed: saving ? null : () => Navigator.of(ctx).pop(),
-                child: const Text('Cancel'),
+                tooltip: 'Cancel',
               ),
-              FilledButton(
+              SwtorIconButton(
                 onPressed: selected == null || saving ? null : () async {
                   final confirmed = await showDialog<bool>(
                     context: ctx,
                     builder: (confirmCtx) => AlertDialog(
                       title: const Text('Overwrite Loadout?'),
                       content: Text(
-                        'Replace the saved build for "${selected.name}" with your current gear, relics, augments, crystals, stims, and Class/Spec?\n\n'
+                        'Replace the saved build for "${selected.name}" with your current gear, relics, augments, crystals, stims, Class/Spec, and Stat Modifiers?\n\n'
                         'The loadout name, character, and notes will remain unchanged.',
                       ),
                       actions: [
-                        TextButton(
+                        SwtorIconButton(
                           onPressed: () => Navigator.of(confirmCtx).pop(false),
-                          child: const Text('Cancel'),
+                          tooltip: 'Cancel',
                         ),
-                        FilledButton(
+                        SwtorIconButton(
                           onPressed: () => Navigator.of(confirmCtx).pop(true),
-                          child: const Text('Overwrite'),
+                          tooltip: 'Overwrite',
                         ),
                       ],
                     ),
@@ -1557,6 +1613,7 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
                       crystalMainKey: crystalMainKey,
                       crystalOffKey: crystalOffKey,
                       slotRows: _buildSlotRowsFromState(),
+                      modifierState: LoadoutModifierState.capture(_modifiers, _combatEffects),
                     );
                     if (!ctx.mounted) return;
                     Navigator.of(ctx).pop();
@@ -1572,16 +1629,17 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
                         title: const Text('Overwrite failed'),
                         content: Text('$error'),
                         actions: [
-                          TextButton(
+                          SwtorIconButton(
                             onPressed: () => Navigator.of(errorCtx).pop(),
-                            child: const Text('OK'),
+                            tooltip: 'OK',
                           ),
                         ],
                       ),
                     );
                   }
                 },
-                child: Text(saving ? 'Saving...' : 'Overwrite Selected'),
+                tooltip: saving ? 'Saving...' : 'Overwrite Selected',
+                busy: saving,
               ),
             ],
           );
@@ -1639,7 +1697,7 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
                         ),
                         const SizedBox(width: 10),
 
-                        OutlinedButton(
+                        SwtorIconButton(
                           onPressed: () async {
                             final id = await _createCharacterDialog();
                             if (id == null) return;
@@ -1652,13 +1710,13 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
                               selectedCharacterId = id;
                             });
                           },
-                          child: const Text('New Character'),
+                          tooltip: 'New Character',
                         ),
 
                         const SizedBox(width: 8),
 
                         // ✅ Manage characters
-                        OutlinedButton(
+                        SwtorIconButton(
                           onPressed: () async {
                             await _openManageCharactersDialog();
 
@@ -1673,7 +1731,7 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
                               }
                             });
                           },
-                          child: const Text('Manage Characters'),
+                          tooltip: 'Manage Characters',
                         ),
                       ],
                     ),
@@ -1763,11 +1821,11 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
                 ),
               ),
               actions: [
-                TextButton(
+                SwtorIconButton(
                   onPressed: () => Navigator.of(ctx).pop(),
-                  child: const Text('Cancel'),
+                  tooltip: 'Cancel',
                 ),
-                FilledButton(
+                SwtorIconButton(
                   onPressed: () async {
                     final charId = selectedCharacterId;
                     final name = nameCtrl.text.trim();
@@ -1786,6 +1844,7 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
                       crystalMainKey: crystalMainKey,
                       crystalOffKey: crystalOffKey,
                       slotRows: _buildSlotRowsFromState(),
+                      modifierState: LoadoutModifierState.capture(_modifiers, _combatEffects),
                     );
 
                     await _loadoutRepo.saveLoadout(draft);
@@ -1793,7 +1852,7 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
                     if (!ctx.mounted) return;
                     Navigator.of(ctx).pop();
                   },
-                  child: const Text('Save'),
+                  tooltip: 'Save',
                 ),
               ],
             );
@@ -1811,10 +1870,10 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
     // Filters
     int? characterFilterId; // null = All
     String? disciplineFilter; // null = All
-    final queryCtrl = TextEditingController();
-
     // Results shown + a separate list used ONLY to populate discipline dropdown
     List<LoadoutSummary> results = await _loadoutRepo.searchLoadouts(limit: 200);
+    if (!mounted) return;
+    final queryCtrl = TextEditingController();
     List<LoadoutSummary> allForDisciplineOptions = results;
 
     await showDialog<void>(
@@ -1915,7 +1974,7 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
             final charButtons = Row(
               mainAxisSize: MainAxisSize.min,
               children: [
-                OutlinedButton(
+                SwtorIconButton(
                   onPressed: () async {
                     await _openManageCharactersDialog();
 
@@ -1930,7 +1989,7 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
 
                     await refresh();
                   },
-                  child: const Text('Manage Characters'),
+                  tooltip: 'Manage Characters',
                 ),
               ],
             );
@@ -2016,12 +2075,9 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
                               // Clear Filters button under label column
                               Row(
                                 children: [
-                                  SizedBox(
-                                    width: labelWidth,
-                                    child: OutlinedButton(
-                                      onPressed: clearFilters,
-                                      child: const Text('Clear Filters'),
-                                    ),
+                                  SwtorIconButton(
+                                    onPressed: clearFilters,
+                                    tooltip: 'Clear Filters',
                                   ),
                                   const Expanded(child: SizedBox()),
                                 ],
@@ -2077,11 +2133,11 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
                                           ],
                                         ),
 
-                                        // Text buttons instead of icons
+                                        // Loadout action icons
                                         trailing: Row(
                                           mainAxisSize: MainAxisSize.min,
                                           children: [
-                                            TextButton(
+                                            SwtorIconButton(
                                               onPressed: () async {
                                                 await _openEditLoadoutDialog(
                                                   ctx,
@@ -2089,27 +2145,27 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
                                                   onSaved: () async => refresh(),
                                                 );
                                               },
-                                              child: const Text('Edit'),
+                                              tooltip: 'Edit',
                                             ),
                                             const SizedBox(width: 4),
-                                            TextButton(
+                                            SwtorIconButton(
                                               onPressed: () async {
                                                 final confirmed = await showDialog<bool>(
                                                   context: ctx,
                                                   builder: (confirmCtx) => AlertDialog(
                                                     title: const Text('Overwrite Loadout?'),
                                                     content: Text(
-                                                      'Replace the saved build for "${r.name}" with your current gear, relics, augments, crystals, stims, and Class/Spec?\n\n'
+                                                      'Replace the saved build for "${r.name}" with your current gear, relics, augments, crystals, stims, Class/Spec, and Stat Modifiers?\n\n'
                                                       'The loadout name, character, and notes will remain unchanged.',
                                                     ),
                                                     actions: [
-                                                      TextButton(
+                                                      SwtorIconButton(
                                                         onPressed: () => Navigator.of(confirmCtx).pop(false),
-                                                        child: const Text('Cancel'),
+                                                        tooltip: 'Cancel',
                                                       ),
-                                                      FilledButton(
+                                                      SwtorIconButton(
                                                         onPressed: () => Navigator.of(confirmCtx).pop(true),
-                                                        child: const Text('Overwrite'),
+                                                        tooltip: 'Overwrite',
                                                       ),
                                                     ],
                                                   ),
@@ -2124,6 +2180,7 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
                                                     crystalMainKey: crystalMainKey,
                                                     crystalOffKey: crystalOffKey,
                                                     slotRows: _buildSlotRowsFromState(),
+                                                    modifierState: LoadoutModifierState.capture(_modifiers, _combatEffects),
                                                   );
                                                   await refresh();
                                                 } catch (e) {
@@ -2134,19 +2191,19 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
                                                       title: const Text('Overwrite failed'),
                                                       content: Text('$e'),
                                                       actions: [
-                                                        TextButton(
+                                                        SwtorIconButton(
                                                           onPressed: () => Navigator.of(errorCtx).pop(),
-                                                          child: const Text('OK'),
+                                                          tooltip: 'OK',
                                                         ),
                                                       ],
                                                     ),
                                                   );
                                                 }
                                               },
-                                              child: const Text('Overwrite'),
+                                              tooltip: 'Overwrite',
                                             ),
                                             const SizedBox(width: 4),
-                                            TextButton(
+                                            SwtorIconButton(
                                               onPressed: () async {
                                                 final newName = await _promptDuplicateName(ctx, r.name);
                                                 if (newName == null) return;
@@ -2154,10 +2211,10 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
                                                 await _loadoutRepo.duplicateLoadout(r.id, newName: newName);
                                                 await refresh();
                                               },
-                                              child: const Text('Duplicate'),
+                                              tooltip: 'Duplicate',
                                             ),
                                             const SizedBox(width: 4),
-                                            TextButton(
+                                            SwtorIconButton(
                                               onPressed: () async {
                                                 try {
                                                   await _exportLoadoutFile(r);
@@ -2169,19 +2226,19 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
                                                       title: const Text('Export failed'),
                                                       content: Text('$e'),
                                                       actions: [
-                                                        TextButton(
+                                                        SwtorIconButton(
                                                           onPressed: () => Navigator.of(ctx3).pop(),
-                                                          child: const Text('OK'),
+                                                          tooltip: 'OK',
                                                         ),
                                                       ],
                                                     ),
                                                   );
                                                 }
                                               },
-                                              child: const Text('Export'),
+                                              tooltip: 'Export',
                                             ),
                                             const SizedBox(width: 4),
-                                            TextButton(
+                                            SwtorIconButton(
                                               onPressed: () async {
                                                 final ok = await _confirmDeleteLoadout(ctx, r.name);
                                                 if (!ok) return;
@@ -2189,7 +2246,7 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
                                                 await _loadoutRepo.deleteLoadout(r.id);
                                                 await refresh();
                                               },
-                                              child: const Text('Delete'),
+                                              tooltip: 'Delete',
                                             ),
                                           ],
                                         ),
@@ -2203,6 +2260,9 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
 
                                           if (!ctx.mounted) return;
                                           Navigator.of(ctx).pop();
+                                          if (full.modifierWarning != null) {
+                                            _showTotalsPaneSnackBar('Saved modifiers could not be read; defaults restored.');
+                                          }
                                         },
                                       );
                                   },
@@ -2214,11 +2274,11 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
                 },
               ),
               actions: [
-                TextButton(
+                SwtorIconButton(
                   onPressed: () => Navigator.of(ctx).pop(),
-                  child: const Text('Cancel'),
+                  tooltip: 'Cancel',
                 ),
-                OutlinedButton(
+                SwtorIconButton(
                   onPressed: () async {
                     await _importLoadoutFileAlwaysPromptCharacter();
 
@@ -2229,7 +2289,7 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
 
                     await refresh();
                   },
-                  child: const Text('Import Loadout'),
+                  tooltip: 'Import Loadout',
                 ),
               ],
             );
@@ -2254,17 +2314,17 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
             ),
           ),
           actions: [
-            TextButton(
+            SwtorIconButton(
               onPressed: () => Navigator.of(dctx).pop(null),
-              child: const Text('Cancel'),
+              tooltip: 'Cancel',
             ),
-            FilledButton(
+            SwtorIconButton(
               onPressed: () {
                 final name = ctrl.text.trim();
                 if (name.isEmpty) return;
                 Navigator.of(dctx).pop(name);
               },
-              child: const Text('Create Copy'),
+              tooltip: 'Create Copy',
             ),
           ],
         ),
@@ -2282,13 +2342,13 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
           'Delete "$characterName" and ALL of its Loadouts?\n\nThis cannot be undone.',
         ),
         actions: [
-          TextButton(
+          SwtorIconButton(
             onPressed: () => Navigator.of(dctx).pop(false),
-            child: const Text('Cancel'),
+            tooltip: 'Cancel',
           ),
-          FilledButton(
+          SwtorIconButton(
             onPressed: () => Navigator.of(dctx).pop(true),
-            child: const Text('Delete'),
+            tooltip: 'Delete',
           ),
         ],
       ),
@@ -2303,13 +2363,13 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
         title: const Text('Delete loadout?'),
         content: Text('Delete "$loadoutName"? This cannot be undone.'),
         actions: [
-          TextButton(
+          SwtorIconButton(
             onPressed: () => Navigator.of(dctx).pop(false),
-            child: const Text('Cancel'),
+            tooltip: 'Cancel',
           ),
-          FilledButton(
+          SwtorIconButton(
             onPressed: () => Navigator.of(dctx).pop(true),
-            child: const Text('Delete'),
+            tooltip: 'Delete',
           ),
         ],
       ),
@@ -2330,17 +2390,17 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
           decoration: const InputDecoration(labelText: 'Name'),
         ),
         actions: [
-          TextButton(
+          SwtorIconButton(
             onPressed: () => Navigator.of(dctx).pop(null),
-            child: const Text('Cancel'),
+            tooltip: 'Cancel',
           ),
-          FilledButton(
+          SwtorIconButton(
             onPressed: () {
               final v = ctrl.text.trim();
               if (v.isEmpty) return;
               Navigator.of(dctx).pop(v);
             },
-            child: const Text('Save'),
+            tooltip: 'Save',
           ),
         ],
       ),
@@ -2366,13 +2426,13 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
               title: Row(
                 children: [
                   const Expanded(child: Text('Manage Characters')),
-                  TextButton(
+                  SwtorIconButton(
                     onPressed: () async {
                       final id = await _createCharacterDialog();
                       if (id == null) return;
                       await refresh();
                     },
-                    child: const Text('Create Character'),
+                    tooltip: 'Create Character',
                   ),
                 ],
               ),
@@ -2413,12 +2473,11 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
 
                                     const SizedBox(width: 12),
 
-                                    // Actions (normal-sized TextButtons)
-                                    Column(
+                                    // Character action icons
+                                    Row(
                                       mainAxisSize: MainAxisSize.min,
-                                      crossAxisAlignment: CrossAxisAlignment.end,
                                       children: [
-                                        TextButton(
+                                        SwtorIconButton(
                                           onPressed: () async {
                                             final newName = await _promptRenameCharacter(ctx, c.name);
                                             if (newName == null) return;
@@ -2429,9 +2488,10 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
                                             );
                                             await refresh();
                                           },
-                                          child: const Text('Rename Character'),
+                                          tooltip: 'Rename Character',
                                         ),
-                                        TextButton(
+                                        const SizedBox(width: 8),
+                                        SwtorIconButton(
                                           onPressed: () async {
                                             final ok = await _confirmDeleteCharacter(ctx, c.name);
                                             if (!ok) return;
@@ -2439,7 +2499,7 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
                                             await _loadoutRepo.deleteCharacter(c.id);
                                             await refresh();
                                           },
-                                          child: const Text('Delete Character'),
+                                          tooltip: 'Delete Character',
                                         ),
                                       ],
                                     ),
@@ -2453,9 +2513,9 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
                 ),
               ),
               actions: [
-                TextButton(
+                SwtorIconButton(
                   onPressed: () => Navigator.of(ctx).pop(),
-                  child: const Text('Close'),
+                  tooltip: 'Close',
                 ),
               ],
             );
@@ -2467,7 +2527,9 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
 
   Future<void> _exportLoadoutFile(LoadoutSummary r) async {
     final transfer = LoadoutTransfer(_loadoutRepo);
-    final jsonStr = await transfer.exportLoadoutToJson(r.id);
+    String? warning;
+    final jsonStr = await transfer.exportLoadoutToJson(r.id,
+        onWarning: (message) => warning = message);
 
     final safeName = r.name.replaceAll(RegExp(r'[\\/:*?"<>|]'), '_');
     final suggested = 'loadout_$safeName.json';
@@ -2487,7 +2549,8 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
     await file.saveTo(saveLocation.path);
 
     if (!mounted) return;
-    _showTotalsPaneSnackBar('Loadout exported.');
+    _showTotalsPaneSnackBar(warning == null ? 'Loadout exported.'
+        : 'Loadout exported with default modifiers: $warning');
   }
 
   Future<void> _importLoadoutFileAlwaysPromptCharacter() async {
@@ -2502,10 +2565,11 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
     try {
       final jsonStr = utf8.decode(await xfile.readAsBytes());
       final transfer = LoadoutTransfer(_loadoutRepo);
-      await transfer.importSingleLoadoutJson(jsonStr, targetCharacterId: targetId);
+      final warning = await transfer.importSingleLoadoutJson(jsonStr, targetCharacterId: targetId);
 
       if (!mounted) return;
-      _showTotalsPaneSnackBar('Loadout imported successfully.');
+      _showTotalsPaneSnackBar(warning == null ? 'Loadout imported successfully.'
+          : 'Loadout imported with default modifiers: $warning');
     } on FormatException catch (e) {
       if (!mounted) return;
       showDialog<void>(
@@ -2514,7 +2578,7 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
           title: const Text('Import failed'),
           content: Text(e.message),
           actions: [
-            TextButton(onPressed: () => Navigator.of(ctx).pop(), child: const Text('OK')),
+            SwtorIconButton(onPressed: () => Navigator.of(ctx).pop(), tooltip: 'OK'),
           ],
         ),
       );
@@ -2526,7 +2590,7 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
           title: const Text('Import failed'),
           content: Text('Unexpected error: $e'),
           actions: [
-            TextButton(onPressed: () => Navigator.of(ctx).pop(), child: const Text('OK')),
+            SwtorIconButton(onPressed: () => Navigator.of(ctx).pop(), tooltip: 'OK'),
           ],
         ),
       );
@@ -2596,26 +2660,26 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
 
                 Align(
                   alignment: Alignment.centerLeft,
-                  child: TextButton(
+                  child: SwtorIconButton(
                     onPressed: () async {
                       final newId = await _createCharacterDialog();
                       if (newId == null) return;
                       await refreshChars(selectId: newId);
                     },
-                    child: const Text('Create Character'),
+                    tooltip: 'Create Character',
                   ),
                 ),
               ],
             ),
           ),
           actions: [
-            TextButton(
+            SwtorIconButton(
               onPressed: () => Navigator.of(ctx).pop(null),
-              child: const Text('Cancel'),
+              tooltip: 'Cancel',
             ),
-            FilledButton(
+            SwtorIconButton(
               onPressed: () => Navigator.of(ctx).pop(selectedId),
-              child: const Text('Import'),
+              tooltip: 'Import',
             ),
           ],
         );
@@ -2637,7 +2701,7 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
 
     // Pull full loadout so we can edit notes
     final full = await _loadoutRepo.getLoadout(r.id);
-    if (full == null) return;
+    if (!mounted || !ctx.mounted || full == null) return;
 
     int selectedCharacterId = r.characterId;
     if (characters.isNotEmpty && !characters.any((c) => c.id == selectedCharacterId)) {
@@ -2707,11 +2771,11 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
                 ),
               ),
               actions: [
-                TextButton(
+                SwtorIconButton(
                   onPressed: () => Navigator.of(dctx).pop(),
-                  child: const Text('Cancel'),
+                  tooltip: 'Cancel',
                 ),
-                FilledButton(
+                SwtorIconButton(
                   onPressed: () async {
                     final newName = nameCtrl.text.trim();
                     if (newName.isEmpty) return;
@@ -2733,7 +2797,7 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
 
                     await onSaved();
                   },
-                  child: const Text('Save'),
+                  tooltip: 'Save',
                 ),
               ],
             );
@@ -2854,13 +2918,13 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
                               'You will not be shown an update again until a new release is added.',
                             ),
                             actions: [
-                              TextButton(
+                              SwtorIconButton(
                                 onPressed: () => Navigator.of(confirmCtx).pop(false),
-                                child: const Text('Cancel'),
+                                tooltip: 'Cancel',
                               ),
-                              FilledButton(
+                              SwtorIconButton(
                                 onPressed: () => Navigator.of(confirmCtx).pop(true),
-                                child: const Text('Yes'),
+                                tooltip: 'Yes',
                               ),
                             ],
                           ),
@@ -2879,7 +2943,7 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
                   ],
                 ),
                 actions: [
-                  TextButton(
+                  SwtorIconButton(
                     onPressed: () async {
                       if (dontShowAgain) {
                         await prefs.setString(
@@ -2890,9 +2954,9 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
                       if (!ctx.mounted) return;
                       Navigator.pop(ctx);
                     },
-                    child: const Text('Close'),
+                    tooltip: 'Close',
                   ),
-                  FilledButton(
+                  SwtorIconButton(
                     onPressed: () async {
                       await prefs.remove(_dismissedUpdateVersionKey);
 
@@ -2902,7 +2966,7 @@ class _GearLayoutScreenState extends State<GearLayoutScreen> {
                       if (!ctx.mounted) return;
                       Navigator.pop(ctx);
                     },
-                    child: const Text('Download'),
+                    tooltip: 'Download',
                   ),
                 ],
               );
@@ -3112,6 +3176,16 @@ class _SlotState {
     final norm = SlotPolicy.normalizeSelection(slot: slot, rating: rating!, focus: focus);
     rating = norm.rating;
     focus = norm.focus;
+    if (slot == GearSlot.RELIC_1 || slot == GearSlot.RELIC_2) {
+      if (relicEffect?.isAllowedAtRating(norm.rating) != true) {
+        relicEffect = null;
+        relicActive = false;
+      }
+      focus = relicEffect == RelicEffectType.shieldPassive
+          ? StatFocus.SHIELD
+          : relicEffect == RelicEffectType.absorbPassive
+              ? StatFocus.ABSORB : StatFocus.NONE;
+    }
 
     if (!_slotUsesVariantToggle(slot)) {
       preferredProfile = PreferredProfile.AUTO;
@@ -3147,36 +3221,10 @@ class SwtorPillButton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final enabled = onTap != null;
-
-    final style = textStyle ??
-        const TextStyle(
-          color: Colors.white,
-          fontSize: 12,
-          fontWeight: FontWeight.w500,
-        );
-
-    return Material(
-      color: Colors.black.withValues(alpha: enabled ? backgroundAlpha : 0.22),
-      borderRadius: borderRadius,
-      child: InkWell(
-        borderRadius: borderRadius,
-        onTap: onTap,
-        child: Padding(
-          padding: padding,
-          child: Row(
-            mainAxisSize: MainAxisSize.min,
-            mainAxisAlignment: alignment,
-            children: [
-              if (leading != null) ...[
-                leading!,
-                const SizedBox(width: 6),
-              ],
-              Text(label, style: style),
-            ],
-          ),
-        ),
-      ),
+    return SwtorIconButton(
+      tooltip: label,
+      onPressed: onTap,
+      onDarkBackground: true,
     );
   }
 }
@@ -3191,7 +3239,7 @@ class SwtorPillRow extends StatelessWidget {
   const SwtorPillRow({
     super.key,
     required this.children,
-    this.spacing = 10,
+    this.spacing = 8,
     this.runSpacing = 8,
     this.alignment = WrapAlignment.start,
     this.crossAxisAlignment = WrapCrossAlignment.center,
@@ -3218,7 +3266,7 @@ class SwtorPillBar extends StatelessWidget {
   const SwtorPillBar({
     super.key,
     required this.actions,
-    this.spacing = 10,
+    this.spacing = 8,
     this.runSpacing = 8,
     this.alignment = WrapAlignment.start,
   });
@@ -3420,7 +3468,7 @@ Widget _ratingOverlayText({
   if (gearRating == null) return const SizedBox.shrink();
 
   final gearText = gearRating.toString();
-  final augText = (augmentRating != null) ? '(${augmentRating})' : '';
+  final augText = (augmentRating != null) ? '($augmentRating)' : '';
 
   return IgnorePointer(
     child: Column(
@@ -3600,13 +3648,8 @@ int? _augmentRatingFromKey(String augmentKey) {
   return int.tryParse(parts[1]);
 }
 
-List<int> _ratingOptionsForSlot(GearSlot slot) {
-  const all = <int>[324, 326, 328, 330, 332, 334, 336, 338, 340, 342, 344];
-  if (slot == GearSlot.IMPLANT_1 || slot == GearSlot.IMPLANT_2) {
-    return const <int>[326, 328, 330, 332, 334, 336, 338, 340];
-  }
-  return all;
-}
+List<int> _ratingOptionsForSlot(GearSlot slot) =>
+    SlotPolicy.ratingOptionsForSlot(slot);
 
 List<T> _sortedKeys<T extends String>(Iterable<T> keys) {
   final list = keys.toList();

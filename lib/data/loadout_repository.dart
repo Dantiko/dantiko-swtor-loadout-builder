@@ -4,6 +4,7 @@ import 'package:sqflite/sqflite.dart';
 
 import '../data/app_database.dart';
 import '../models/relic_effect.dart';
+import '../models/loadout_modifier_state.dart';
 import '../services/enums.dart'; // GearSlot, StatFocus
 import '../services/key_builders.dart' show PreferredProfile;
 
@@ -133,11 +134,16 @@ class LoadoutFull {
   final LoadoutGlobalsRow globals;
   final Map<GearSlot, LoadoutSlotRow> slots;
 
+  final LoadoutModifierState? modifierState;
+  final String? modifierWarning;
+
   const LoadoutFull({
     required this.meta,
     required this.notes,
     required this.globals,
     required this.slots,
+    this.modifierState,
+    this.modifierWarning,
   });
 }
 
@@ -158,6 +164,8 @@ class LoadoutDraft {
 
   final List<LoadoutSlotRow> slotRows;
 
+  final LoadoutModifierState? modifierState;
+
   const LoadoutDraft({
     this.id,
     required this.characterId,
@@ -170,6 +178,7 @@ class LoadoutDraft {
     required this.crystalMainKey,
     required this.crystalOffKey,
     required this.slotRows,
+    this.modifierState,
   });
 }
 
@@ -178,7 +187,21 @@ class LoadoutDraft {
 /// ------------------------------------------------------------
 
 class LoadoutRepository {
-  Future<Database> get _db async => AppDatabase.instance;
+  final Database? _database;
+  LoadoutRepository({Database? database}) : _database = database;
+  Future<Database> get _db async => _database ?? await AppDatabase.instance;
+
+  Future<void> _writeModifiers(Transaction txn, int id,
+      LoadoutModifierState? state) async {
+    await txn.delete('loadout_modifiers', where: 'loadout_id = ?', whereArgs: [id]);
+    if (state != null) {
+      await txn.insert('loadout_modifiers', {
+        'loadout_id': id,
+        'format_version': LoadoutModifierState.formatVersion,
+        'modifier_state': state.encode(),
+      });
+    }
+  }
 
   int _nowMs() => DateTime.now().millisecondsSinceEpoch;
 
@@ -309,6 +332,7 @@ class LoadoutRepository {
         });
       }
 
+      await _writeModifiers(txn, loadoutId, draft.modifierState);
       return loadoutId;
     });
   }
@@ -322,6 +346,7 @@ class LoadoutRepository {
     required String crystalMainKey,
     required String crystalOffKey,
     required List<LoadoutSlotRow> slotRows,
+    LoadoutModifierState? modifierState,
   }) async {
     final db = await _db;
     await db.transaction((txn) async {
@@ -358,6 +383,7 @@ class LoadoutRepository {
           'relic_active': r.relicActive ? 1 : 0,
         });
       }
+      await _writeModifiers(txn, loadoutId, modifierState);
     });
   }
 
@@ -457,11 +483,19 @@ class LoadoutRepository {
       slots[row.slot] = row;
     }
 
+    final modifierRows = await db.query('loadout_modifiers',
+        where: 'loadout_id = ?', whereArgs: [loadoutId], limit: 1);
+    final row = modifierRows.isEmpty ? null : modifierRows.first;
+    final decoded = LoadoutModifierState.decode(
+        row?['modifier_state'] is String ? row!['modifier_state'] as String : null,
+        version: row == null ? null : (row['format_version'] is int ? row['format_version'] as int : -1));
     return LoadoutFull(
       meta: meta,
       notes: notes,
       globals: globals,
       slots: slots,
+      modifierState: decoded.state,
+      modifierWarning: decoded.warning,
     );
   }
 
@@ -545,6 +579,11 @@ class LoadoutRepository {
         });
       }
 
+      final modifierRows = await txn.query('loadout_modifiers',
+          where: 'loadout_id = ?', whereArgs: [sourceLoadoutId]);
+      for (final row in modifierRows) {
+        await txn.insert('loadout_modifiers', {...row, 'loadout_id': newId});
+      }
       return newId;
     });
   }

@@ -2,6 +2,8 @@ import 'dart:convert';
 import 'package:flutter/services.dart';
 
 import '../models/stat_bundle.dart';
+import '../models/datacron.dart';
+import '../models/combat_effect.dart';
 import '../models/relic_bonuses.dart';
 
 class AssetRepository {
@@ -10,6 +12,9 @@ class AssetRepository {
   final Map<String, StatBundle> crystals;
   final Map<String, StatBundle> stims;
   final RelicBonusConfig relicBonuses;
+  // Null only for legacy programmatic repositories without a catalog.
+  final List<Datacron>? datacrons;
+  final List<CombatEffect> combatEffects;
 
   AssetRepository({
     required this.gear,
@@ -17,6 +22,8 @@ class AssetRepository {
     required this.crystals,
     required this.stims,
     required this.relicBonuses,
+    this.datacrons,
+    this.combatEffects = const [],
   });
 
 static Future<AssetRepository> load() async {
@@ -29,6 +36,12 @@ static Future<AssetRepository> load() async {
         ));
   }
 
+  final datacrons = Datacron.parse(jsonDecode(
+    await rootBundle.loadString('assets/data/datacrons.json'),
+  ) as List<dynamic>);
+  final combatEffects = CombatEffect.parse(jsonDecode(
+    await rootBundle.loadString('assets/data/combat_effects.json'),
+  ) as List<dynamic>);
   final gear = await loadMap('assets/data/gear.json');
   final augments = await loadMap('assets/data/augments.json');
   final crystals = await loadMap('assets/data/crystals.json');
@@ -43,6 +56,6 @@ static Future<AssetRepository> load() async {
   crystals.putIfAbsent('CRYSTAL_NONE', () => const StatBundle());
   stims.putIfAbsent('STIM_NONE', () => const StatBundle());
 
-  return AssetRepository(gear: gear, augments: augments, crystals: crystals, stims: stims, relicBonuses: relicBonuses);
+  return AssetRepository(gear: gear, augments: augments, crystals: crystals, stims: stims, relicBonuses: relicBonuses, datacrons: datacrons, combatEffects: combatEffects);
 }
 }

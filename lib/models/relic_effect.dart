@@ -27,6 +27,9 @@ extension RelicEffectTypeExtension on RelicEffectType {
       this != RelicEffectType.shieldPassive;
   bool get isProc => this == RelicEffectType.masteryProc ||
       this == RelicEffectType.powerProc || this == RelicEffectType.criticalProc;
+  bool isAllowedAtRating(int rating) =>
+      rating > 0 && (rating <= 344 || !hasToggle || isProc);
+
   bool get isTankPassive => !hasToggle;
 }
 

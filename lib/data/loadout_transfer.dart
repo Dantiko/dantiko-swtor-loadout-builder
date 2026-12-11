@@ -3,6 +3,8 @@ import 'package:crypto/crypto.dart';
 
 import '../data/loadout_repository.dart';
 import '../models/relic_effect.dart';
+import '../models/loadout_modifier_state.dart';
+import '../domain/slot_policy.dart';
 import '../services/enums.dart';
 import '../services/key_builders.dart' show PreferredProfile;
 
@@ -13,12 +15,13 @@ class LoadoutTransfer {
   // -----------------------
   // Export: single loadout
   // -----------------------
-  Future<String> exportLoadoutToJson(int loadoutId) async {
+  Future<String> exportLoadoutToJson(int loadoutId, {void Function(String)? onWarning}) async {
     final full = await repo.getLoadout(loadoutId);
     if (full == null) {
       throw StateError('Loadout not found: $loadoutId');
     }
 
+    if (full.modifierWarning != null) onWarning?.call(full.modifierWarning!);
     final payload = _fullToPayload(full);
 
     // IMPORTANT: checksum over payload JSON only
@@ -26,7 +29,7 @@ class LoadoutTransfer {
     final checksum = sha256.convert(utf8.encode(payloadJson)).toString();
 
     final wrapper = <String, Object?>{
-      'version': 1,
+      'version': 2,
       'exportedAt': DateTime.now().millisecondsSinceEpoch,
       'payload': payload,
       'checksum': checksum,
@@ -63,13 +66,15 @@ class LoadoutTransfer {
       'crystalMainKey': full.globals.crystalMainKey,
       'crystalOffKey': full.globals.crystalOffKey,
       'slots': slots,
+      'modifierFormatVersion': LoadoutModifierState.formatVersion,
+      'modifierState': (full.modifierState ?? LoadoutModifierState()).toJson(),
     };
   }
 
   // -----------------------
   // Import: single loadout
   // -----------------------
-  Future<void> importSingleLoadoutJson(
+  Future<String?> importSingleLoadoutJson(
     String jsonStr, {
     required int targetCharacterId,
   }) async {
@@ -79,7 +84,7 @@ class LoadoutTransfer {
     }
 
     final version = decoded['version'];
-    if (version != 1) {
+    if (version != 1 && version != 2) {
       throw FormatException('Unsupported export version: $version');
     }
 
@@ -99,6 +104,13 @@ class LoadoutTransfer {
     if (expected != checksum) {
       throw const FormatException('Checksum mismatch. File may be corrupted or edited.');
     }
+
+    final modifiers = version == 1
+        ? LoadoutModifierState.decode(null)
+        : LoadoutModifierState.decode(
+            jsonEncode(payload['modifierState']),
+            version: payload['modifierFormatVersion'] is int
+                ? payload['modifierFormatVersion'] as int : -1);
 
     // Validate required fields
     final name = (payload['name'] as String?)?.trim();
@@ -127,18 +139,28 @@ class LoadoutTransfer {
       final augmentKey = (s['augmentKey'] as String?) ?? 'AUG_NONE';
       final prefName = (s['preferredProfile'] as String?) ?? PreferredProfile.AUTO.name;
 
+      final slot = GearSlot.values.byName(slotName);
+      final isRelic = slot == GearSlot.RELIC_1 || slot == GearSlot.RELIC_2;
+      final normalizedRating = rating > 0 ? SlotPolicy.clampRating(slot, rating) : 0;
+      final requestedRelic = !isRelic ? null : s['relicEffect'] == null
+          ? legacyRelicForFocus(focusName)
+          : parseRelicEffect(s['relicEffect'] as String);
+      final relic = requestedRelic?.isAllowedAtRating(normalizedRating) == true
+          ? requestedRelic : null;
+
       slotRows.add(
         LoadoutSlotRow(
-          slot: GearSlot.values.byName(slotName),
-          rating: rating,
-          focus: StatFocus.values.byName(focusName),
+          slot: slot,
+          rating: normalizedRating,
+          focus: isRelic ? (relic == RelicEffectType.shieldPassive
+              ? StatFocus.SHIELD : relic == RelicEffectType.absorbPassive
+                  ? StatFocus.ABSORB : StatFocus.NONE)
+              : StatFocus.values.byName(focusName),
           augmentKey: augmentKey,
           preferredProfile: PreferredProfile.values.byName(prefName),
           crystalKey: null,
-          relicEffect: s['relicEffect'] == null
-              ? legacyRelicForFocus(focusName)
-              : parseRelicEffect(s['relicEffect'] as String),
-          relicActive: s['relicActive'] == true,
+          relicEffect: relic,
+          relicActive: relic?.hasToggle == true && s['relicActive'] == true,
         ),
       );
     }
@@ -164,7 +186,9 @@ class LoadoutTransfer {
         crystalMainKey: crystalMainKey,
         crystalOffKey: crystalOffKey,
         slotRows: slotRows,
+        modifierState: modifiers.state,
       ),
     );
+    return modifiers.warning;
   }
 }

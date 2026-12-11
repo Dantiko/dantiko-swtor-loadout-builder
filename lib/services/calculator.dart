@@ -1,4 +1,7 @@
 import 'dart:math';
+import '../models/combat_effect.dart';
+import '../models/stat_modifier_context.dart';
+import 'stat_modifier_engine.dart';
 import '../domain/slot_policy.dart';
 import '../domain/stat_caps.dart';
 import '../domain/stat_formula_config.dart';
@@ -17,16 +20,19 @@ import '../services/key_builders.dart' show PreferredProfile, buildGearKey;
 ///
 /// NOTE: You must set the correct base values for your target level.
 /// Mastery uses the global primary multiplier (5%).
-/// Endurance uses the global primary multiplier (5%) PLUS Assassin bonus (3%) = 8% total.
+/// Endurance bonuses stack additively: class 5%, Assassin/Shadow 3%, Darkness/Kinetic Combat 2%.
 const double kPrimaryMultiplier = 1.05;
 
-int _baseMastery(SelectedSpecContext specContext) => 1374;
-int _baseEndurance(SelectedSpecContext specContext) => 1115; // per your note (adjust if needed)
+int _baseMastery(SelectedSpecContext specContext) => 1150;
+int _baseEndurance(SelectedSpecContext specContext) => 1035;
 
-double _enduranceMultiplier(SelectedSpecContext ctx) {
+double _enduranceMultiplier(SelectedSpecContext ctx, bool classBuff) {
   final cs = (ctx.combatStyle ?? '').toLowerCase();
   final isAssassinOrShadow = cs.contains('assassin') || cs.contains('shadow');
-  return isAssassinOrShadow ? 1.08 : 1.05;
+  if (isAssassinOrShadow && enduranceBonusForDiscipline(ctx.discipline) == 2.0) {
+    return classBuff ? 1.10 : 1.05;
+  }
+  return isAssassinOrShadow ? (classBuff ? 1.08 : 1.03) : (classBuff ? 1.05 : 1.0);
 }
 
 /// Unrounded primaries (after multipliers) for downstream derived stat formulas.
@@ -177,13 +183,16 @@ DerivedStats _computeDerived({
   required SelectedSpecContext ctx,
   required StatFormulaConfig cfg,
   required bool hasShieldGenerator,
+  required ResolvedStatModifiers modifiers,
+  required Map<CombatStat, double> combat,
 }) {
   final level = cfg.level.toDouble();
+  double bonus(CombatStat stat) => combat[stat] ?? 0.0;
 
   // Bonuses (passives, buffs, etc.) can be added here later using ctx.
 
   final double accuracyBonus =
-    kBaseAccuracyBonus + (isTankDiscipline(ctx.discipline) ? 10.0 : 0.0);
+    kBaseAccuracyBonus + modifiers.companionAccuracy + (isTankDiscipline(ctx.discipline) ? 10.0 : 0.0) + bonus(CombatStat.accuracy);
 
   final accuracyPct = drCurvePercent(
     rating: totals.accuracy.toDouble(),
@@ -194,7 +203,7 @@ DerivedStats _computeDerived({
   );
 
   final double alacrityBonus =
-    alacrityBonusForDiscipline(ctx.discipline);
+    alacrityBonusForDiscipline(ctx.discipline) + modifiers.guildAlacrity + bonus(CombatStat.alacrity);
 
   final alacrityPct = drCurvePercent(
     rating: totals.alacrity.toDouble(),
@@ -221,18 +230,18 @@ DerivedStats _computeDerived({
     bonus: 0.0,
   );
 
-  final critChancePct = critFromCriticalPct + critFromMasteryPct + kBaseCritChanceBonus;
+  final critChancePct = critFromCriticalPct + critFromMasteryPct + (kBaseCritChanceBonus + modifiers.companionCriticalChance + modifiers.classCriticalChance + modifiers.guildCriticalChance + criticalChanceBonusForDiscipline(ctx.discipline)) + bonus(CombatStat.criticalChance);
 
   final critMultiplierPct = drCurvePercent(
     rating: totals.critical.toDouble(),
     level: level,
     divisor: cfg.critDiv,
     capMultiplier: StatCaps.criticalStatCap,
-    bonus: kBaseCritMultiplierBonus,
+    bonus: kBaseCritMultiplierBonus + modifiers.companionCriticalMultiplier + bonus(CombatStat.criticalMultiplier),
   );
 
   final double defenseBonus =
-      kBaseDefenseBonus + defenseBonusForDiscipline(ctx.discipline);
+      kBaseDefenseBonus + defenseBonusForDiscipline(ctx.discipline) + bonus(CombatStat.defense);
 
   final defenseChancePct = drCurvePercent(
     rating: totals.defense.toDouble(),
@@ -247,7 +256,7 @@ DerivedStats _computeDerived({
 
   if (hasShieldGenerator) {
     final double shieldBonus =
-      5.0 + shieldBonusForDiscipline(ctx.discipline);
+      5.0 + shieldBonusForDiscipline(ctx.discipline) + bonus(CombatStat.shield);
 
     shieldChancePct = drCurvePercent(
       rating: totals.shield.toDouble(),
@@ -257,7 +266,7 @@ DerivedStats _computeDerived({
       bonus: shieldBonus,
       );
 
-    final double absorbBonus = 20.0 + absorbBonusForDiscipline(ctx.discipline);
+    final double absorbBonus = 20.0 + absorbBonusForDiscipline(ctx.discipline) + bonus(CombatStat.absorb);
 
     absorbPct = drCurvePercent(
       rating: totals.absorb.toDouble(),
@@ -271,10 +280,8 @@ DerivedStats _computeDerived({
     absorbPct = null;
   }
 
-  // Max Health formula (your corrected version):
-  // (1.01 * (105095 + round(unroundedEndurance * 14))).round()
   final maxHealth =
-      (1.01 * (105095 + (raw.endurance * 14).round())).round();
+      ((modifiers.companionHealthMultiplier + bonus(CombatStat.maxHealth) / 100) * (309295 + (raw.endurance * 14).round())).round();
 
   return DerivedStats(
     maxHealth: maxHealth,
@@ -297,6 +304,8 @@ CalcResult computeTotals({
   required List<SlotSelection> slots,
   required GlobalSelection globals,
   required SelectedSpecContext specContext,
+  StatModifierContext? modifierContext,
+  CombatEffectContext? combatEffectContext,
 }) {
   final warnings = <String>[];
   var totals = const StatBundle();
@@ -310,7 +319,9 @@ CalcResult computeTotals({
     );
 
     if ((s.slot == GearSlot.RELIC_1 || s.slot == GearSlot.RELIC_2) &&
-        s.relicEffect == null) continue;
+        s.relicEffect?.isAllowedAtRating(norm.rating) != true) {
+      continue;
+    }
 
     final relicFocus = s.relicEffect == RelicEffectType.shieldPassive
         ? StatFocus.SHIELD
@@ -396,18 +407,38 @@ CalcResult computeTotals({
     }
   }
 
+  // Resolve only catalog effects eligible for the actual calculator selection.
+  final combat = <CombatStat, double>{};
+  final state = combatEffectContext;
+  if (state != null) {
+    final matching = state.combatStyle == specContext.combatStyle &&
+        state.discipline == specContext.discipline;
+    for (final effect in repo.combatEffects) {
+      if ((!effect.isRaidBuff && !matching) || !state.isEligible(effect)) continue;
+      final stacks = state.stacksFor(effect.id);
+      if (stacks <= 0 || stacks > effect.maxStacks) continue;
+      for (final entry in effect.bonuses.entries) {
+        combat.update(entry.key, (value) => value + entry.value * stacks,
+            ifAbsent: () => entry.value * stacks);
+      }
+    }
+  }
+  final modifiers = const StatModifierEngine().resolve(modifierContext);
+  totals = totals + modifiers.ratings;
+
   // ---- Primary totals: compute BOTH unrounded + displayed ----
-  final baseM = _baseMastery(specContext);
-  final baseE = _baseEndurance(specContext);
+  final datacrons = const StatModifierEngine().resolveDatacrons(repo.datacrons, modifierContext);
+  final baseM = _baseMastery(specContext) + datacrons.mastery;
+  final baseE = _baseEndurance(specContext) + datacrons.endurance;
 
   final gearMastery = totals.mastery;
   final gearEndurance = totals.endurance;
 
   // Unrounded AFTER multiplier (used by later derived stats)
   final double unroundedMastery =
-      (baseM + gearMastery) * kPrimaryMultiplier;
+      (baseM + gearMastery) * ((modifiers.masteryClassBuff ? kPrimaryMultiplier : 1.0) + (combat[CombatStat.mastery] ?? 0.0) / 100);
   final double unroundedEndurance =
-      (baseE + gearEndurance) * _enduranceMultiplier(specContext);
+      (baseE + gearEndurance) * (_enduranceMultiplier(specContext, modifiers.enduranceClassBuff) + (combat[CombatStat.endurance] ?? 0.0) / 100);
 
   // Displayed totals (ints) — you said you switched to round.
   final int masteryFinal = unroundedMastery.round();
@@ -440,8 +471,9 @@ CalcResult computeTotals({
   }
 
   final bool hasShieldGenerator =
-      offhandSelection != null &&
-      offhandSelection.focus == StatFocus.ABSORB;
+    offhandSelection != null &&
+    (offhandSelection.focus == StatFocus.ABSORB ||
+     offhandSelection.focus == StatFocus.SHIELD);
 
   final derived = _computeDerived(
     totals: totals,
@@ -449,6 +481,8 @@ CalcResult computeTotals({
     ctx: specContext,
     cfg: StatFormulaConfig.current,
     hasShieldGenerator: hasShieldGenerator,
+    modifiers: modifiers,
+    combat: combat,
   );
 
   // de-dupe warnings

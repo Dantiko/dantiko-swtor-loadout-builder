@@ -2808,5 +2808,4475 @@
     "mastery": 634,
     "defense": 227,
     "shield": 866
+  },
+  "GEAR_352_MAIN_HAND_DPS_CRITICAL": {
+    "mastery": 1383,
+    "endurance": 1727,
+    "power": 982,
+    "critical": 694
+  },
+  "GEAR_352_MAIN_HAND_DPS_ALACRITY": {
+    "mastery": 1383,
+    "endurance": 1727,
+    "power": 982,
+    "alacrity": 694
+  },
+  "GEAR_352_MAIN_HAND_DPS_ACCURACY": {
+    "mastery": 1383,
+    "endurance": 1727,
+    "power": 982,
+    "accuracy": 694
+  },
+  "GEAR_352_OFF_HAND_DPS_CRITICAL": {
+    "mastery": 1383,
+    "endurance": 1727,
+    "power": 982,
+    "critical": 694
+  },
+  "GEAR_352_OFF_HAND_DPS_ALACRITY": {
+    "mastery": 1383,
+    "endurance": 1727,
+    "power": 982,
+    "alacrity": 694
+  },
+  "GEAR_352_OFF_HAND_DPS_ACCURACY": {
+    "mastery": 1383,
+    "endurance": 1727,
+    "power": 982,
+    "accuracy": 694
+  },
+  "GEAR_352_HEAD_DPS_CRITICAL": {
+    "mastery": 1383,
+    "endurance": 1727,
+    "power": 982,
+    "critical": 694
+  },
+  "GEAR_352_HEAD_DPS_ALACRITY": {
+    "mastery": 1383,
+    "endurance": 1727,
+    "power": 982,
+    "alacrity": 694
+  },
+  "GEAR_352_HEAD_DPS_ACCURACY": {
+    "mastery": 1383,
+    "endurance": 1727,
+    "power": 982,
+    "accuracy": 694
+  },
+  "GEAR_352_CHEST_DPS_CRITICAL": {
+    "mastery": 1383,
+    "endurance": 1727,
+    "power": 982,
+    "critical": 694
+  },
+  "GEAR_352_CHEST_DPS_ALACRITY": {
+    "mastery": 1383,
+    "endurance": 1727,
+    "power": 982,
+    "alacrity": 694
+  },
+  "GEAR_352_CHEST_DPS_ACCURACY": {
+    "mastery": 1383,
+    "endurance": 1727,
+    "power": 982,
+    "accuracy": 694
+  },
+  "GEAR_352_HANDS_DPS_CRITICAL": {
+    "mastery": 1383,
+    "endurance": 1727,
+    "power": 982,
+    "critical": 694
+  },
+  "GEAR_352_HANDS_DPS_ALACRITY": {
+    "mastery": 1383,
+    "endurance": 1727,
+    "power": 982,
+    "alacrity": 694
+  },
+  "GEAR_352_HANDS_DPS_ACCURACY": {
+    "mastery": 1383,
+    "endurance": 1727,
+    "power": 982,
+    "accuracy": 694
+  },
+  "GEAR_352_LEGS_DPS_CRITICAL": {
+    "mastery": 1383,
+    "endurance": 1727,
+    "power": 982,
+    "critical": 694
+  },
+  "GEAR_352_LEGS_DPS_ALACRITY": {
+    "mastery": 1383,
+    "endurance": 1727,
+    "power": 982,
+    "alacrity": 694
+  },
+  "GEAR_352_LEGS_DPS_ACCURACY": {
+    "mastery": 1383,
+    "endurance": 1727,
+    "power": 982,
+    "accuracy": 694
+  },
+  "GEAR_352_FEET_DPS_CRITICAL": {
+    "mastery": 1383,
+    "endurance": 1727,
+    "power": 982,
+    "critical": 694
+  },
+  "GEAR_352_FEET_DPS_ALACRITY": {
+    "mastery": 1383,
+    "endurance": 1727,
+    "power": 982,
+    "alacrity": 694
+  },
+  "GEAR_352_FEET_DPS_ACCURACY": {
+    "mastery": 1383,
+    "endurance": 1727,
+    "power": 982,
+    "accuracy": 694
+  },
+  "GEAR_352_EAR_DPS_CRITICAL": {
+    "mastery": 1383,
+    "endurance": 1727,
+    "power": 982,
+    "critical": 694
+  },
+  "GEAR_352_EAR_DPS_ALACRITY": {
+    "mastery": 1383,
+    "endurance": 1727,
+    "power": 982,
+    "alacrity": 694
+  },
+  "GEAR_352_EAR_DPS_ACCURACY": {
+    "mastery": 1383,
+    "endurance": 1727,
+    "power": 982,
+    "accuracy": 694
+  },
+  "GEAR_352_MAIN_HAND_TANK_SHIELD": {
+    "mastery": 1321,
+    "endurance": 1977,
+    "defense": 793,
+    "shield": 661
+  },
+  "GEAR_352_MAIN_HAND_TANK_ABSORB": {
+    "mastery": 1321,
+    "endurance": 1977,
+    "defense": 793,
+    "absorb": 661
+  },
+  "GEAR_352_OFF_HAND_TANK_SHIELD": {
+    "mastery": 1321,
+    "endurance": 1977,
+    "defense": 793,
+    "shield": 661
+  },
+  "GEAR_352_OFF_HAND_TANK_ABSORB": {
+    "mastery": 1321,
+    "endurance": 1977,
+    "defense": 793,
+    "absorb": 661
+  },
+  "GEAR_352_HEAD_TANK_SHIELD": {
+    "mastery": 1321,
+    "endurance": 1977,
+    "defense": 793,
+    "shield": 661
+  },
+  "GEAR_352_HEAD_TANK_ABSORB": {
+    "mastery": 1321,
+    "endurance": 1977,
+    "defense": 793,
+    "absorb": 661
+  },
+  "GEAR_352_CHEST_TANK_SHIELD": {
+    "mastery": 1321,
+    "endurance": 1977,
+    "defense": 793,
+    "shield": 661
+  },
+  "GEAR_352_CHEST_TANK_ABSORB": {
+    "mastery": 1321,
+    "endurance": 1977,
+    "defense": 793,
+    "absorb": 661
+  },
+  "GEAR_352_HANDS_TANK_SHIELD": {
+    "mastery": 1321,
+    "endurance": 1977,
+    "defense": 793,
+    "shield": 661
+  },
+  "GEAR_352_HANDS_TANK_ABSORB": {
+    "mastery": 1321,
+    "endurance": 1977,
+    "defense": 793,
+    "absorb": 661
+  },
+  "GEAR_352_LEGS_TANK_SHIELD": {
+    "mastery": 1321,
+    "endurance": 1977,
+    "defense": 793,
+    "shield": 661
+  },
+  "GEAR_352_LEGS_TANK_ABSORB": {
+    "mastery": 1321,
+    "endurance": 1977,
+    "defense": 793,
+    "absorb": 661
+  },
+  "GEAR_352_FEET_TANK_SHIELD": {
+    "mastery": 1321,
+    "endurance": 1977,
+    "defense": 793,
+    "shield": 661
+  },
+  "GEAR_352_FEET_TANK_ABSORB": {
+    "mastery": 1321,
+    "endurance": 1977,
+    "defense": 793,
+    "absorb": 661
+  },
+  "GEAR_352_EAR_TANK_SHIELD": {
+    "mastery": 1321,
+    "endurance": 1977,
+    "defense": 793,
+    "shield": 661
+  },
+  "GEAR_352_EAR_TANK_ABSORB": {
+    "mastery": 1321,
+    "endurance": 1977,
+    "defense": 793,
+    "absorb": 661
+  },
+  "GEAR_352_WAIST_DPS_NONE": {
+    "mastery": 1383,
+    "endurance": 1214,
+    "power": 513
+  },
+  "GEAR_352_WRISTS_DPS_NONE": {
+    "mastery": 1383,
+    "endurance": 1214,
+    "power": 513
+  },
+  "GEAR_352_WAIST_TANK_NONE": {
+    "mastery": 1321,
+    "endurance": 1386,
+    "defense": 371
+  },
+  "GEAR_352_WRISTS_TANK_NONE": {
+    "mastery": 1321,
+    "endurance": 1386,
+    "defense": 371
+  },
+  "GEAR_352_IMPLANT_DPS_CRITICAL": {
+    "mastery": 1383,
+    "endurance": 1643,
+    "power": 1066,
+    "critical": 694
+  },
+  "GEAR_352_IMPLANT_DPS_ALACRITY": {
+    "mastery": 1383,
+    "endurance": 1643,
+    "power": 1066,
+    "alacrity": 694
+  },
+  "GEAR_352_IMPLANT_TANK_SHIELD": {
+    "mastery": 1419,
+    "endurance": 1972,
+    "defense": 614,
+    "shield": 661
+  },
+  "GEAR_352_IMPLANT_TANK_ABSORB": {
+    "mastery": 1419,
+    "endurance": 1972,
+    "defense": 614,
+    "absorb": 661
+  },
+  "GEAR_352_RELIC_DPS_NONE": {
+    "endurance": 840,
+    "power": 312
+  },
+  "GEAR_352_RELIC_TANK_SHIELD": {
+    "mastery": 840,
+    "defense": 312,
+    "shield": 1141
+  },
+  "GEAR_352_RELIC_TANK_ABSORB": {
+    "mastery": 840,
+    "defense": 312,
+    "absorb": 1141
+  },
+  "GEAR_354_MAIN_HAND_DPS_CRITICAL": {
+    "mastery": 1411,
+    "endurance": 1764,
+    "power": 1003,
+    "critical": 708
+  },
+  "GEAR_354_MAIN_HAND_DPS_ALACRITY": {
+    "mastery": 1411,
+    "endurance": 1764,
+    "power": 1003,
+    "alacrity": 708
+  },
+  "GEAR_354_MAIN_HAND_DPS_ACCURACY": {
+    "mastery": 1411,
+    "endurance": 1764,
+    "power": 1003,
+    "accuracy": 708
+  },
+  "GEAR_354_OFF_HAND_DPS_CRITICAL": {
+    "mastery": 1411,
+    "endurance": 1764,
+    "power": 1003,
+    "critical": 708
+  },
+  "GEAR_354_OFF_HAND_DPS_ALACRITY": {
+    "mastery": 1411,
+    "endurance": 1764,
+    "power": 1003,
+    "alacrity": 708
+  },
+  "GEAR_354_OFF_HAND_DPS_ACCURACY": {
+    "mastery": 1411,
+    "endurance": 1764,
+    "power": 1003,
+    "accuracy": 708
+  },
+  "GEAR_354_HEAD_DPS_CRITICAL": {
+    "mastery": 1411,
+    "endurance": 1764,
+    "power": 1003,
+    "critical": 708
+  },
+  "GEAR_354_HEAD_DPS_ALACRITY": {
+    "mastery": 1411,
+    "endurance": 1764,
+    "power": 1003,
+    "alacrity": 708
+  },
+  "GEAR_354_HEAD_DPS_ACCURACY": {
+    "mastery": 1411,
+    "endurance": 1764,
+    "power": 1003,
+    "accuracy": 708
+  },
+  "GEAR_354_CHEST_DPS_CRITICAL": {
+    "mastery": 1411,
+    "endurance": 1764,
+    "power": 1003,
+    "critical": 708
+  },
+  "GEAR_354_CHEST_DPS_ALACRITY": {
+    "mastery": 1411,
+    "endurance": 1764,
+    "power": 1003,
+    "alacrity": 708
+  },
+  "GEAR_354_CHEST_DPS_ACCURACY": {
+    "mastery": 1411,
+    "endurance": 1764,
+    "power": 1003,
+    "accuracy": 708
+  },
+  "GEAR_354_HANDS_DPS_CRITICAL": {
+    "mastery": 1411,
+    "endurance": 1764,
+    "power": 1003,
+    "critical": 708
+  },
+  "GEAR_354_HANDS_DPS_ALACRITY": {
+    "mastery": 1411,
+    "endurance": 1764,
+    "power": 1003,
+    "alacrity": 708
+  },
+  "GEAR_354_HANDS_DPS_ACCURACY": {
+    "mastery": 1411,
+    "endurance": 1764,
+    "power": 1003,
+    "accuracy": 708
+  },
+  "GEAR_354_LEGS_DPS_CRITICAL": {
+    "mastery": 1411,
+    "endurance": 1764,
+    "power": 1003,
+    "critical": 708
+  },
+  "GEAR_354_LEGS_DPS_ALACRITY": {
+    "mastery": 1411,
+    "endurance": 1764,
+    "power": 1003,
+    "alacrity": 708
+  },
+  "GEAR_354_LEGS_DPS_ACCURACY": {
+    "mastery": 1411,
+    "endurance": 1764,
+    "power": 1003,
+    "accuracy": 708
+  },
+  "GEAR_354_FEET_DPS_CRITICAL": {
+    "mastery": 1411,
+    "endurance": 1764,
+    "power": 1003,
+    "critical": 708
+  },
+  "GEAR_354_FEET_DPS_ALACRITY": {
+    "mastery": 1411,
+    "endurance": 1764,
+    "power": 1003,
+    "alacrity": 708
+  },
+  "GEAR_354_FEET_DPS_ACCURACY": {
+    "mastery": 1411,
+    "endurance": 1764,
+    "power": 1003,
+    "accuracy": 708
+  },
+  "GEAR_354_EAR_DPS_CRITICAL": {
+    "mastery": 1411,
+    "endurance": 1764,
+    "power": 1003,
+    "critical": 708
+  },
+  "GEAR_354_EAR_DPS_ALACRITY": {
+    "mastery": 1411,
+    "endurance": 1764,
+    "power": 1003,
+    "alacrity": 708
+  },
+  "GEAR_354_EAR_DPS_ACCURACY": {
+    "mastery": 1411,
+    "endurance": 1764,
+    "power": 1003,
+    "accuracy": 708
+  },
+  "GEAR_354_MAIN_HAND_TANK_SHIELD": {
+    "mastery": 1348,
+    "endurance": 2018,
+    "defense": 810,
+    "shield": 675
+  },
+  "GEAR_354_MAIN_HAND_TANK_ABSORB": {
+    "mastery": 1348,
+    "endurance": 2018,
+    "defense": 810,
+    "absorb": 675
+  },
+  "GEAR_354_OFF_HAND_TANK_SHIELD": {
+    "mastery": 1348,
+    "endurance": 2018,
+    "defense": 810,
+    "shield": 675
+  },
+  "GEAR_354_OFF_HAND_TANK_ABSORB": {
+    "mastery": 1348,
+    "endurance": 2018,
+    "defense": 810,
+    "absorb": 675
+  },
+  "GEAR_354_HEAD_TANK_SHIELD": {
+    "mastery": 1348,
+    "endurance": 2018,
+    "defense": 810,
+    "shield": 675
+  },
+  "GEAR_354_HEAD_TANK_ABSORB": {
+    "mastery": 1348,
+    "endurance": 2018,
+    "defense": 810,
+    "absorb": 675
+  },
+  "GEAR_354_CHEST_TANK_SHIELD": {
+    "mastery": 1348,
+    "endurance": 2018,
+    "defense": 810,
+    "shield": 675
+  },
+  "GEAR_354_CHEST_TANK_ABSORB": {
+    "mastery": 1348,
+    "endurance": 2018,
+    "defense": 810,
+    "absorb": 675
+  },
+  "GEAR_354_HANDS_TANK_SHIELD": {
+    "mastery": 1348,
+    "endurance": 2018,
+    "defense": 810,
+    "shield": 675
+  },
+  "GEAR_354_HANDS_TANK_ABSORB": {
+    "mastery": 1348,
+    "endurance": 2018,
+    "defense": 810,
+    "absorb": 675
+  },
+  "GEAR_354_LEGS_TANK_SHIELD": {
+    "mastery": 1348,
+    "endurance": 2018,
+    "defense": 810,
+    "shield": 675
+  },
+  "GEAR_354_LEGS_TANK_ABSORB": {
+    "mastery": 1348,
+    "endurance": 2018,
+    "defense": 810,
+    "absorb": 675
+  },
+  "GEAR_354_FEET_TANK_SHIELD": {
+    "mastery": 1348,
+    "endurance": 2018,
+    "defense": 810,
+    "shield": 675
+  },
+  "GEAR_354_FEET_TANK_ABSORB": {
+    "mastery": 1348,
+    "endurance": 2018,
+    "defense": 810,
+    "absorb": 675
+  },
+  "GEAR_354_EAR_TANK_SHIELD": {
+    "mastery": 1348,
+    "endurance": 2018,
+    "defense": 810,
+    "shield": 675
+  },
+  "GEAR_354_EAR_TANK_ABSORB": {
+    "mastery": 1348,
+    "endurance": 2018,
+    "defense": 810,
+    "absorb": 675
+  },
+  "GEAR_354_WAIST_DPS_NONE": {
+    "mastery": 1411,
+    "endurance": 1240,
+    "power": 524
+  },
+  "GEAR_354_WRISTS_DPS_NONE": {
+    "mastery": 1411,
+    "endurance": 1240,
+    "power": 524
+  },
+  "GEAR_354_WAIST_TANK_NONE": {
+    "mastery": 1348,
+    "endurance": 1415,
+    "defense": 379
+  },
+  "GEAR_354_WRISTS_TANK_NONE": {
+    "mastery": 1348,
+    "endurance": 1415,
+    "defense": 379
+  },
+  "GEAR_354_IMPLANT_DPS_CRITICAL": {
+    "mastery": 1411,
+    "endurance": 1678,
+    "power": 1089,
+    "critical": 708
+  },
+  "GEAR_354_IMPLANT_DPS_ALACRITY": {
+    "mastery": 1411,
+    "endurance": 1678,
+    "power": 1089,
+    "alacrity": 708
+  },
+  "GEAR_354_IMPLANT_TANK_SHIELD": {
+    "mastery": 1448,
+    "endurance": 2013,
+    "defense": 628,
+    "shield": 675
+  },
+  "GEAR_354_IMPLANT_TANK_ABSORB": {
+    "mastery": 1448,
+    "endurance": 2013,
+    "defense": 628,
+    "absorb": 675
+  },
+  "GEAR_354_RELIC_DPS_NONE": {
+    "endurance": 857,
+    "power": 319
+  },
+  "GEAR_354_RELIC_TANK_SHIELD": {
+    "mastery": 857,
+    "defense": 319,
+    "shield": 1164
+  },
+  "GEAR_354_RELIC_TANK_ABSORB": {
+    "mastery": 857,
+    "defense": 319,
+    "absorb": 1164
+  },
+  "GEAR_356_MAIN_HAND_DPS_CRITICAL": {
+    "mastery": 1439,
+    "endurance": 1799,
+    "power": 1024,
+    "critical": 723
+  },
+  "GEAR_356_MAIN_HAND_DPS_ALACRITY": {
+    "mastery": 1439,
+    "endurance": 1799,
+    "power": 1024,
+    "alacrity": 723
+  },
+  "GEAR_356_MAIN_HAND_DPS_ACCURACY": {
+    "mastery": 1439,
+    "endurance": 1799,
+    "power": 1024,
+    "accuracy": 723
+  },
+  "GEAR_356_OFF_HAND_DPS_CRITICAL": {
+    "mastery": 1439,
+    "endurance": 1799,
+    "power": 1024,
+    "critical": 723
+  },
+  "GEAR_356_OFF_HAND_DPS_ALACRITY": {
+    "mastery": 1439,
+    "endurance": 1799,
+    "power": 1024,
+    "alacrity": 723
+  },
+  "GEAR_356_OFF_HAND_DPS_ACCURACY": {
+    "mastery": 1439,
+    "endurance": 1799,
+    "power": 1024,
+    "accuracy": 723
+  },
+  "GEAR_356_HEAD_DPS_CRITICAL": {
+    "mastery": 1439,
+    "endurance": 1799,
+    "power": 1024,
+    "critical": 723
+  },
+  "GEAR_356_HEAD_DPS_ALACRITY": {
+    "mastery": 1439,
+    "endurance": 1799,
+    "power": 1024,
+    "alacrity": 723
+  },
+  "GEAR_356_HEAD_DPS_ACCURACY": {
+    "mastery": 1439,
+    "endurance": 1799,
+    "power": 1024,
+    "accuracy": 723
+  },
+  "GEAR_356_CHEST_DPS_CRITICAL": {
+    "mastery": 1439,
+    "endurance": 1799,
+    "power": 1024,
+    "critical": 723
+  },
+  "GEAR_356_CHEST_DPS_ALACRITY": {
+    "mastery": 1439,
+    "endurance": 1799,
+    "power": 1024,
+    "alacrity": 723
+  },
+  "GEAR_356_CHEST_DPS_ACCURACY": {
+    "mastery": 1439,
+    "endurance": 1799,
+    "power": 1024,
+    "accuracy": 723
+  },
+  "GEAR_356_HANDS_DPS_CRITICAL": {
+    "mastery": 1439,
+    "endurance": 1799,
+    "power": 1024,
+    "critical": 723
+  },
+  "GEAR_356_HANDS_DPS_ALACRITY": {
+    "mastery": 1439,
+    "endurance": 1799,
+    "power": 1024,
+    "alacrity": 723
+  },
+  "GEAR_356_HANDS_DPS_ACCURACY": {
+    "mastery": 1439,
+    "endurance": 1799,
+    "power": 1024,
+    "accuracy": 723
+  },
+  "GEAR_356_LEGS_DPS_CRITICAL": {
+    "mastery": 1439,
+    "endurance": 1799,
+    "power": 1024,
+    "critical": 723
+  },
+  "GEAR_356_LEGS_DPS_ALACRITY": {
+    "mastery": 1439,
+    "endurance": 1799,
+    "power": 1024,
+    "alacrity": 723
+  },
+  "GEAR_356_LEGS_DPS_ACCURACY": {
+    "mastery": 1439,
+    "endurance": 1799,
+    "power": 1024,
+    "accuracy": 723
+  },
+  "GEAR_356_FEET_DPS_CRITICAL": {
+    "mastery": 1439,
+    "endurance": 1799,
+    "power": 1024,
+    "critical": 723
+  },
+  "GEAR_356_FEET_DPS_ALACRITY": {
+    "mastery": 1439,
+    "endurance": 1799,
+    "power": 1024,
+    "alacrity": 723
+  },
+  "GEAR_356_FEET_DPS_ACCURACY": {
+    "mastery": 1439,
+    "endurance": 1799,
+    "power": 1024,
+    "accuracy": 723
+  },
+  "GEAR_356_EAR_DPS_CRITICAL": {
+    "mastery": 1439,
+    "endurance": 1799,
+    "power": 1024,
+    "critical": 723
+  },
+  "GEAR_356_EAR_DPS_ALACRITY": {
+    "mastery": 1439,
+    "endurance": 1799,
+    "power": 1024,
+    "alacrity": 723
+  },
+  "GEAR_356_EAR_DPS_ACCURACY": {
+    "mastery": 1439,
+    "endurance": 1799,
+    "power": 1024,
+    "accuracy": 723
+  },
+  "GEAR_356_MAIN_HAND_TANK_SHIELD": {
+    "mastery": 1376,
+    "endurance": 2060,
+    "defense": 828,
+    "shield": 689
+  },
+  "GEAR_356_MAIN_HAND_TANK_ABSORB": {
+    "mastery": 1376,
+    "endurance": 2060,
+    "defense": 828,
+    "absorb": 689
+  },
+  "GEAR_356_OFF_HAND_TANK_SHIELD": {
+    "mastery": 1376,
+    "endurance": 2060,
+    "defense": 828,
+    "shield": 689
+  },
+  "GEAR_356_OFF_HAND_TANK_ABSORB": {
+    "mastery": 1376,
+    "endurance": 2060,
+    "defense": 828,
+    "absorb": 689
+  },
+  "GEAR_356_HEAD_TANK_SHIELD": {
+    "mastery": 1376,
+    "endurance": 2060,
+    "defense": 828,
+    "shield": 689
+  },
+  "GEAR_356_HEAD_TANK_ABSORB": {
+    "mastery": 1376,
+    "endurance": 2060,
+    "defense": 828,
+    "absorb": 689
+  },
+  "GEAR_356_CHEST_TANK_SHIELD": {
+    "mastery": 1376,
+    "endurance": 2060,
+    "defense": 828,
+    "shield": 689
+  },
+  "GEAR_356_CHEST_TANK_ABSORB": {
+    "mastery": 1376,
+    "endurance": 2060,
+    "defense": 828,
+    "absorb": 689
+  },
+  "GEAR_356_HANDS_TANK_SHIELD": {
+    "mastery": 1376,
+    "endurance": 2060,
+    "defense": 828,
+    "shield": 689
+  },
+  "GEAR_356_HANDS_TANK_ABSORB": {
+    "mastery": 1376,
+    "endurance": 2060,
+    "defense": 828,
+    "absorb": 689
+  },
+  "GEAR_356_LEGS_TANK_SHIELD": {
+    "mastery": 1376,
+    "endurance": 2060,
+    "defense": 828,
+    "shield": 689
+  },
+  "GEAR_356_LEGS_TANK_ABSORB": {
+    "mastery": 1376,
+    "endurance": 2060,
+    "defense": 828,
+    "absorb": 689
+  },
+  "GEAR_356_FEET_TANK_SHIELD": {
+    "mastery": 1376,
+    "endurance": 2060,
+    "defense": 828,
+    "shield": 689
+  },
+  "GEAR_356_FEET_TANK_ABSORB": {
+    "mastery": 1376,
+    "endurance": 2060,
+    "defense": 828,
+    "absorb": 689
+  },
+  "GEAR_356_EAR_TANK_SHIELD": {
+    "mastery": 1376,
+    "endurance": 2060,
+    "defense": 828,
+    "shield": 689
+  },
+  "GEAR_356_EAR_TANK_ABSORB": {
+    "mastery": 1376,
+    "endurance": 2060,
+    "defense": 828,
+    "absorb": 689
+  },
+  "GEAR_356_WAIST_DPS_NONE": {
+    "mastery": 1439,
+    "endurance": 1265,
+    "power": 534
+  },
+  "GEAR_356_WRISTS_DPS_NONE": {
+    "mastery": 1439,
+    "endurance": 1265,
+    "power": 534
+  },
+  "GEAR_356_WAIST_TANK_NONE": {
+    "mastery": 1376,
+    "endurance": 1444,
+    "defense": 387
+  },
+  "GEAR_356_WRISTS_TANK_NONE": {
+    "mastery": 1376,
+    "endurance": 1444,
+    "defense": 387
+  },
+  "GEAR_356_IMPLANT_DPS_CRITICAL": {
+    "mastery": 1439,
+    "endurance": 1713,
+    "power": 1110,
+    "critical": 723
+  },
+  "GEAR_356_IMPLANT_DPS_ALACRITY": {
+    "mastery": 1439,
+    "endurance": 1713,
+    "power": 1110,
+    "alacrity": 723
+  },
+  "GEAR_356_IMPLANT_TANK_SHIELD": {
+    "mastery": 1478,
+    "endurance": 2054,
+    "defense": 641,
+    "shield": 689
+  },
+  "GEAR_356_IMPLANT_TANK_ABSORB": {
+    "mastery": 1478,
+    "endurance": 2054,
+    "defense": 641,
+    "absorb": 689
+  },
+  "GEAR_356_RELIC_DPS_NONE": {
+    "endurance": 874,
+    "power": 326
+  },
+  "GEAR_356_RELIC_TANK_SHIELD": {
+    "mastery": 874,
+    "defense": 326,
+    "shield": 1187
+  },
+  "GEAR_356_RELIC_TANK_ABSORB": {
+    "mastery": 874,
+    "defense": 326,
+    "absorb": 1187
+  },
+  "GEAR_358_MAIN_HAND_DPS_CRITICAL": {
+    "mastery": 1468,
+    "endurance": 1837,
+    "power": 1046,
+    "critical": 737
+  },
+  "GEAR_358_MAIN_HAND_DPS_ALACRITY": {
+    "mastery": 1468,
+    "endurance": 1837,
+    "power": 1046,
+    "alacrity": 737
+  },
+  "GEAR_358_MAIN_HAND_DPS_ACCURACY": {
+    "mastery": 1468,
+    "endurance": 1837,
+    "power": 1046,
+    "accuracy": 737
+  },
+  "GEAR_358_OFF_HAND_DPS_CRITICAL": {
+    "mastery": 1468,
+    "endurance": 1837,
+    "power": 1046,
+    "critical": 737
+  },
+  "GEAR_358_OFF_HAND_DPS_ALACRITY": {
+    "mastery": 1468,
+    "endurance": 1837,
+    "power": 1046,
+    "alacrity": 737
+  },
+  "GEAR_358_OFF_HAND_DPS_ACCURACY": {
+    "mastery": 1468,
+    "endurance": 1837,
+    "power": 1046,
+    "accuracy": 737
+  },
+  "GEAR_358_HEAD_DPS_CRITICAL": {
+    "mastery": 1468,
+    "endurance": 1837,
+    "power": 1046,
+    "critical": 737
+  },
+  "GEAR_358_HEAD_DPS_ALACRITY": {
+    "mastery": 1468,
+    "endurance": 1837,
+    "power": 1046,
+    "alacrity": 737
+  },
+  "GEAR_358_HEAD_DPS_ACCURACY": {
+    "mastery": 1468,
+    "endurance": 1837,
+    "power": 1046,
+    "accuracy": 737
+  },
+  "GEAR_358_CHEST_DPS_CRITICAL": {
+    "mastery": 1468,
+    "endurance": 1837,
+    "power": 1046,
+    "critical": 737
+  },
+  "GEAR_358_CHEST_DPS_ALACRITY": {
+    "mastery": 1468,
+    "endurance": 1837,
+    "power": 1046,
+    "alacrity": 737
+  },
+  "GEAR_358_CHEST_DPS_ACCURACY": {
+    "mastery": 1468,
+    "endurance": 1837,
+    "power": 1046,
+    "accuracy": 737
+  },
+  "GEAR_358_HANDS_DPS_CRITICAL": {
+    "mastery": 1468,
+    "endurance": 1837,
+    "power": 1046,
+    "critical": 737
+  },
+  "GEAR_358_HANDS_DPS_ALACRITY": {
+    "mastery": 1468,
+    "endurance": 1837,
+    "power": 1046,
+    "alacrity": 737
+  },
+  "GEAR_358_HANDS_DPS_ACCURACY": {
+    "mastery": 1468,
+    "endurance": 1837,
+    "power": 1046,
+    "accuracy": 737
+  },
+  "GEAR_358_LEGS_DPS_CRITICAL": {
+    "mastery": 1468,
+    "endurance": 1837,
+    "power": 1046,
+    "critical": 737
+  },
+  "GEAR_358_LEGS_DPS_ALACRITY": {
+    "mastery": 1468,
+    "endurance": 1837,
+    "power": 1046,
+    "alacrity": 737
+  },
+  "GEAR_358_LEGS_DPS_ACCURACY": {
+    "mastery": 1468,
+    "endurance": 1837,
+    "power": 1046,
+    "accuracy": 737
+  },
+  "GEAR_358_FEET_DPS_CRITICAL": {
+    "mastery": 1468,
+    "endurance": 1837,
+    "power": 1046,
+    "critical": 737
+  },
+  "GEAR_358_FEET_DPS_ALACRITY": {
+    "mastery": 1468,
+    "endurance": 1837,
+    "power": 1046,
+    "alacrity": 737
+  },
+  "GEAR_358_FEET_DPS_ACCURACY": {
+    "mastery": 1468,
+    "endurance": 1837,
+    "power": 1046,
+    "accuracy": 737
+  },
+  "GEAR_358_EAR_DPS_CRITICAL": {
+    "mastery": 1468,
+    "endurance": 1837,
+    "power": 1046,
+    "critical": 737
+  },
+  "GEAR_358_EAR_DPS_ALACRITY": {
+    "mastery": 1468,
+    "endurance": 1837,
+    "power": 1046,
+    "alacrity": 737
+  },
+  "GEAR_358_EAR_DPS_ACCURACY": {
+    "mastery": 1468,
+    "endurance": 1837,
+    "power": 1046,
+    "accuracy": 737
+  },
+  "GEAR_358_MAIN_HAND_TANK_SHIELD": {
+    "mastery": 1403,
+    "endurance": 2102,
+    "defense": 845,
+    "shield": 703
+  },
+  "GEAR_358_MAIN_HAND_TANK_ABSORB": {
+    "mastery": 1403,
+    "endurance": 2102,
+    "defense": 845,
+    "absorb": 703
+  },
+  "GEAR_358_OFF_HAND_TANK_SHIELD": {
+    "mastery": 1403,
+    "endurance": 2102,
+    "defense": 845,
+    "shield": 703
+  },
+  "GEAR_358_OFF_HAND_TANK_ABSORB": {
+    "mastery": 1403,
+    "endurance": 2102,
+    "defense": 845,
+    "absorb": 703
+  },
+  "GEAR_358_HEAD_TANK_SHIELD": {
+    "mastery": 1403,
+    "endurance": 2102,
+    "defense": 845,
+    "shield": 703
+  },
+  "GEAR_358_HEAD_TANK_ABSORB": {
+    "mastery": 1403,
+    "endurance": 2102,
+    "defense": 845,
+    "absorb": 703
+  },
+  "GEAR_358_CHEST_TANK_SHIELD": {
+    "mastery": 1403,
+    "endurance": 2102,
+    "defense": 845,
+    "shield": 703
+  },
+  "GEAR_358_CHEST_TANK_ABSORB": {
+    "mastery": 1403,
+    "endurance": 2102,
+    "defense": 845,
+    "absorb": 703
+  },
+  "GEAR_358_HANDS_TANK_SHIELD": {
+    "mastery": 1403,
+    "endurance": 2102,
+    "defense": 845,
+    "shield": 703
+  },
+  "GEAR_358_HANDS_TANK_ABSORB": {
+    "mastery": 1403,
+    "endurance": 2102,
+    "defense": 845,
+    "absorb": 703
+  },
+  "GEAR_358_LEGS_TANK_SHIELD": {
+    "mastery": 1403,
+    "endurance": 2102,
+    "defense": 845,
+    "shield": 703
+  },
+  "GEAR_358_LEGS_TANK_ABSORB": {
+    "mastery": 1403,
+    "endurance": 2102,
+    "defense": 845,
+    "absorb": 703
+  },
+  "GEAR_358_FEET_TANK_SHIELD": {
+    "mastery": 1403,
+    "endurance": 2102,
+    "defense": 845,
+    "shield": 703
+  },
+  "GEAR_358_FEET_TANK_ABSORB": {
+    "mastery": 1403,
+    "endurance": 2102,
+    "defense": 845,
+    "absorb": 703
+  },
+  "GEAR_358_EAR_TANK_SHIELD": {
+    "mastery": 1403,
+    "endurance": 2102,
+    "defense": 845,
+    "shield": 703
+  },
+  "GEAR_358_EAR_TANK_ABSORB": {
+    "mastery": 1403,
+    "endurance": 2102,
+    "defense": 845,
+    "absorb": 703
+  },
+  "GEAR_358_WAIST_DPS_NONE": {
+    "mastery": 1468,
+    "endurance": 1291,
+    "power": 546
+  },
+  "GEAR_358_WRISTS_DPS_NONE": {
+    "mastery": 1468,
+    "endurance": 1291,
+    "power": 546
+  },
+  "GEAR_358_WAIST_TANK_NONE": {
+    "mastery": 1403,
+    "endurance": 1473,
+    "defense": 395
+  },
+  "GEAR_358_WRISTS_TANK_NONE": {
+    "mastery": 1403,
+    "endurance": 1473,
+    "defense": 395
+  },
+  "GEAR_358_IMPLANT_DPS_CRITICAL": {
+    "mastery": 1468,
+    "endurance": 1749,
+    "power": 1134,
+    "critical": 737
+  },
+  "GEAR_358_IMPLANT_DPS_ALACRITY": {
+    "mastery": 1468,
+    "endurance": 1749,
+    "power": 1134,
+    "alacrity": 737
+  },
+  "GEAR_358_IMPLANT_TANK_SHIELD": {
+    "mastery": 1507,
+    "endurance": 2095,
+    "defense": 655,
+    "shield": 703
+  },
+  "GEAR_358_IMPLANT_TANK_ABSORB": {
+    "mastery": 1507,
+    "endurance": 2095,
+    "defense": 655,
+    "absorb": 703
+  },
+  "GEAR_358_RELIC_DPS_NONE": {
+    "endurance": 892,
+    "power": 333
+  },
+  "GEAR_358_RELIC_TANK_SHIELD": {
+    "mastery": 892,
+    "defense": 333,
+    "shield": 1210
+  },
+  "GEAR_358_RELIC_TANK_ABSORB": {
+    "mastery": 892,
+    "defense": 333,
+    "absorb": 1210
+  },
+  "GEAR_360_MAIN_HAND_DPS_CRITICAL": {
+    "mastery": 1498,
+    "endurance": 1875,
+    "power": 1067,
+    "critical": 752
+  },
+  "GEAR_360_MAIN_HAND_DPS_ALACRITY": {
+    "mastery": 1498,
+    "endurance": 1875,
+    "power": 1067,
+    "alacrity": 752
+  },
+  "GEAR_360_MAIN_HAND_DPS_ACCURACY": {
+    "mastery": 1498,
+    "endurance": 1875,
+    "power": 1067,
+    "accuracy": 752
+  },
+  "GEAR_360_OFF_HAND_DPS_CRITICAL": {
+    "mastery": 1498,
+    "endurance": 1875,
+    "power": 1067,
+    "critical": 752
+  },
+  "GEAR_360_OFF_HAND_DPS_ALACRITY": {
+    "mastery": 1498,
+    "endurance": 1875,
+    "power": 1067,
+    "alacrity": 752
+  },
+  "GEAR_360_OFF_HAND_DPS_ACCURACY": {
+    "mastery": 1498,
+    "endurance": 1875,
+    "power": 1067,
+    "accuracy": 752
+  },
+  "GEAR_360_HEAD_DPS_CRITICAL": {
+    "mastery": 1498,
+    "endurance": 1875,
+    "power": 1067,
+    "critical": 752
+  },
+  "GEAR_360_HEAD_DPS_ALACRITY": {
+    "mastery": 1498,
+    "endurance": 1875,
+    "power": 1067,
+    "alacrity": 752
+  },
+  "GEAR_360_HEAD_DPS_ACCURACY": {
+    "mastery": 1498,
+    "endurance": 1875,
+    "power": 1067,
+    "accuracy": 752
+  },
+  "GEAR_360_CHEST_DPS_CRITICAL": {
+    "mastery": 1498,
+    "endurance": 1875,
+    "power": 1067,
+    "critical": 752
+  },
+  "GEAR_360_CHEST_DPS_ALACRITY": {
+    "mastery": 1498,
+    "endurance": 1875,
+    "power": 1067,
+    "alacrity": 752
+  },
+  "GEAR_360_CHEST_DPS_ACCURACY": {
+    "mastery": 1498,
+    "endurance": 1875,
+    "power": 1067,
+    "accuracy": 752
+  },
+  "GEAR_360_HANDS_DPS_CRITICAL": {
+    "mastery": 1498,
+    "endurance": 1875,
+    "power": 1067,
+    "critical": 752
+  },
+  "GEAR_360_HANDS_DPS_ALACRITY": {
+    "mastery": 1498,
+    "endurance": 1875,
+    "power": 1067,
+    "alacrity": 752
+  },
+  "GEAR_360_HANDS_DPS_ACCURACY": {
+    "mastery": 1498,
+    "endurance": 1875,
+    "power": 1067,
+    "accuracy": 752
+  },
+  "GEAR_360_LEGS_DPS_CRITICAL": {
+    "mastery": 1498,
+    "endurance": 1875,
+    "power": 1067,
+    "critical": 752
+  },
+  "GEAR_360_LEGS_DPS_ALACRITY": {
+    "mastery": 1498,
+    "endurance": 1875,
+    "power": 1067,
+    "alacrity": 752
+  },
+  "GEAR_360_LEGS_DPS_ACCURACY": {
+    "mastery": 1498,
+    "endurance": 1875,
+    "power": 1067,
+    "accuracy": 752
+  },
+  "GEAR_360_FEET_DPS_CRITICAL": {
+    "mastery": 1498,
+    "endurance": 1875,
+    "power": 1067,
+    "critical": 752
+  },
+  "GEAR_360_FEET_DPS_ALACRITY": {
+    "mastery": 1498,
+    "endurance": 1875,
+    "power": 1067,
+    "alacrity": 752
+  },
+  "GEAR_360_FEET_DPS_ACCURACY": {
+    "mastery": 1498,
+    "endurance": 1875,
+    "power": 1067,
+    "accuracy": 752
+  },
+  "GEAR_360_EAR_DPS_CRITICAL": {
+    "mastery": 1498,
+    "endurance": 1875,
+    "power": 1067,
+    "critical": 752
+  },
+  "GEAR_360_EAR_DPS_ALACRITY": {
+    "mastery": 1498,
+    "endurance": 1875,
+    "power": 1067,
+    "alacrity": 752
+  },
+  "GEAR_360_EAR_DPS_ACCURACY": {
+    "mastery": 1498,
+    "endurance": 1875,
+    "power": 1067,
+    "accuracy": 752
+  },
+  "GEAR_360_MAIN_HAND_TANK_SHIELD": {
+    "mastery": 1432,
+    "endurance": 2144,
+    "defense": 864,
+    "shield": 717
+  },
+  "GEAR_360_MAIN_HAND_TANK_ABSORB": {
+    "mastery": 1432,
+    "endurance": 2144,
+    "defense": 864,
+    "absorb": 717
+  },
+  "GEAR_360_OFF_HAND_TANK_SHIELD": {
+    "mastery": 1432,
+    "endurance": 2144,
+    "defense": 864,
+    "shield": 717
+  },
+  "GEAR_360_OFF_HAND_TANK_ABSORB": {
+    "mastery": 1432,
+    "endurance": 2144,
+    "defense": 864,
+    "absorb": 717
+  },
+  "GEAR_360_HEAD_TANK_SHIELD": {
+    "mastery": 1432,
+    "endurance": 2144,
+    "defense": 864,
+    "shield": 717
+  },
+  "GEAR_360_HEAD_TANK_ABSORB": {
+    "mastery": 1432,
+    "endurance": 2144,
+    "defense": 864,
+    "absorb": 717
+  },
+  "GEAR_360_CHEST_TANK_SHIELD": {
+    "mastery": 1432,
+    "endurance": 2144,
+    "defense": 864,
+    "shield": 717
+  },
+  "GEAR_360_CHEST_TANK_ABSORB": {
+    "mastery": 1432,
+    "endurance": 2144,
+    "defense": 864,
+    "absorb": 717
+  },
+  "GEAR_360_HANDS_TANK_SHIELD": {
+    "mastery": 1432,
+    "endurance": 2144,
+    "defense": 864,
+    "shield": 717
+  },
+  "GEAR_360_HANDS_TANK_ABSORB": {
+    "mastery": 1432,
+    "endurance": 2144,
+    "defense": 864,
+    "absorb": 717
+  },
+  "GEAR_360_LEGS_TANK_SHIELD": {
+    "mastery": 1432,
+    "endurance": 2144,
+    "defense": 864,
+    "shield": 717
+  },
+  "GEAR_360_LEGS_TANK_ABSORB": {
+    "mastery": 1432,
+    "endurance": 2144,
+    "defense": 864,
+    "absorb": 717
+  },
+  "GEAR_360_FEET_TANK_SHIELD": {
+    "mastery": 1432,
+    "endurance": 2144,
+    "defense": 864,
+    "shield": 717
+  },
+  "GEAR_360_FEET_TANK_ABSORB": {
+    "mastery": 1432,
+    "endurance": 2144,
+    "defense": 864,
+    "absorb": 717
+  },
+  "GEAR_360_EAR_TANK_SHIELD": {
+    "mastery": 1432,
+    "endurance": 2144,
+    "defense": 864,
+    "shield": 717
+  },
+  "GEAR_360_EAR_TANK_ABSORB": {
+    "mastery": 1432,
+    "endurance": 2144,
+    "defense": 864,
+    "absorb": 717
+  },
+  "GEAR_360_WAIST_DPS_NONE": {
+    "mastery": 1498,
+    "endurance": 1318,
+    "power": 557
+  },
+  "GEAR_360_WRISTS_DPS_NONE": {
+    "mastery": 1498,
+    "endurance": 1318,
+    "power": 557
+  },
+  "GEAR_360_WAIST_TANK_NONE": {
+    "mastery": 1432,
+    "endurance": 1503,
+    "defense": 404
+  },
+  "GEAR_360_WRISTS_TANK_NONE": {
+    "mastery": 1432,
+    "endurance": 1503,
+    "defense": 404
+  },
+  "GEAR_360_IMPLANT_DPS_CRITICAL": {
+    "mastery": 1498,
+    "endurance": 1784,
+    "power": 1158,
+    "critical": 752
+  },
+  "GEAR_360_IMPLANT_DPS_ALACRITY": {
+    "mastery": 1498,
+    "endurance": 1784,
+    "power": 1158,
+    "alacrity": 752
+  },
+  "GEAR_360_IMPLANT_TANK_SHIELD": {
+    "mastery": 1538,
+    "endurance": 2139,
+    "defense": 670,
+    "shield": 717
+  },
+  "GEAR_360_IMPLANT_TANK_ABSORB": {
+    "mastery": 1538,
+    "endurance": 2139,
+    "defense": 670,
+    "absorb": 717
+  },
+  "GEAR_360_RELIC_DPS_NONE": {
+    "endurance": 910,
+    "power": 341
+  },
+  "GEAR_360_RELIC_TANK_SHIELD": {
+    "mastery": 910,
+    "defense": 341,
+    "shield": 1234
+  },
+  "GEAR_360_RELIC_TANK_ABSORB": {
+    "mastery": 910,
+    "defense": 341,
+    "absorb": 1234
+  },
+  "GEAR_362_MAIN_HAND_DPS_CRITICAL": {
+    "mastery": 1529,
+    "endurance": 1914,
+    "power": 1090,
+    "critical": 767
+  },
+  "GEAR_362_MAIN_HAND_DPS_ALACRITY": {
+    "mastery": 1529,
+    "endurance": 1914,
+    "power": 1090,
+    "alacrity": 767
+  },
+  "GEAR_362_MAIN_HAND_DPS_ACCURACY": {
+    "mastery": 1529,
+    "endurance": 1914,
+    "power": 1090,
+    "accuracy": 767
+  },
+  "GEAR_362_OFF_HAND_DPS_CRITICAL": {
+    "mastery": 1529,
+    "endurance": 1914,
+    "power": 1090,
+    "critical": 767
+  },
+  "GEAR_362_OFF_HAND_DPS_ALACRITY": {
+    "mastery": 1529,
+    "endurance": 1914,
+    "power": 1090,
+    "alacrity": 767
+  },
+  "GEAR_362_OFF_HAND_DPS_ACCURACY": {
+    "mastery": 1529,
+    "endurance": 1914,
+    "power": 1090,
+    "accuracy": 767
+  },
+  "GEAR_362_HEAD_DPS_CRITICAL": {
+    "mastery": 1529,
+    "endurance": 1914,
+    "power": 1090,
+    "critical": 767
+  },
+  "GEAR_362_HEAD_DPS_ALACRITY": {
+    "mastery": 1529,
+    "endurance": 1914,
+    "power": 1090,
+    "alacrity": 767
+  },
+  "GEAR_362_HEAD_DPS_ACCURACY": {
+    "mastery": 1529,
+    "endurance": 1914,
+    "power": 1090,
+    "accuracy": 767
+  },
+  "GEAR_362_CHEST_DPS_CRITICAL": {
+    "mastery": 1529,
+    "endurance": 1914,
+    "power": 1090,
+    "critical": 767
+  },
+  "GEAR_362_CHEST_DPS_ALACRITY": {
+    "mastery": 1529,
+    "endurance": 1914,
+    "power": 1090,
+    "alacrity": 767
+  },
+  "GEAR_362_CHEST_DPS_ACCURACY": {
+    "mastery": 1529,
+    "endurance": 1914,
+    "power": 1090,
+    "accuracy": 767
+  },
+  "GEAR_362_HANDS_DPS_CRITICAL": {
+    "mastery": 1529,
+    "endurance": 1914,
+    "power": 1090,
+    "critical": 767
+  },
+  "GEAR_362_HANDS_DPS_ALACRITY": {
+    "mastery": 1529,
+    "endurance": 1914,
+    "power": 1090,
+    "alacrity": 767
+  },
+  "GEAR_362_HANDS_DPS_ACCURACY": {
+    "mastery": 1529,
+    "endurance": 1914,
+    "power": 1090,
+    "accuracy": 767
+  },
+  "GEAR_362_LEGS_DPS_CRITICAL": {
+    "mastery": 1529,
+    "endurance": 1914,
+    "power": 1090,
+    "critical": 767
+  },
+  "GEAR_362_LEGS_DPS_ALACRITY": {
+    "mastery": 1529,
+    "endurance": 1914,
+    "power": 1090,
+    "alacrity": 767
+  },
+  "GEAR_362_LEGS_DPS_ACCURACY": {
+    "mastery": 1529,
+    "endurance": 1914,
+    "power": 1090,
+    "accuracy": 767
+  },
+  "GEAR_362_FEET_DPS_CRITICAL": {
+    "mastery": 1529,
+    "endurance": 1914,
+    "power": 1090,
+    "critical": 767
+  },
+  "GEAR_362_FEET_DPS_ALACRITY": {
+    "mastery": 1529,
+    "endurance": 1914,
+    "power": 1090,
+    "alacrity": 767
+  },
+  "GEAR_362_FEET_DPS_ACCURACY": {
+    "mastery": 1529,
+    "endurance": 1914,
+    "power": 1090,
+    "accuracy": 767
+  },
+  "GEAR_362_EAR_DPS_CRITICAL": {
+    "mastery": 1529,
+    "endurance": 1914,
+    "power": 1090,
+    "critical": 767
+  },
+  "GEAR_362_EAR_DPS_ALACRITY": {
+    "mastery": 1529,
+    "endurance": 1914,
+    "power": 1090,
+    "alacrity": 767
+  },
+  "GEAR_362_EAR_DPS_ACCURACY": {
+    "mastery": 1529,
+    "endurance": 1914,
+    "power": 1090,
+    "accuracy": 767
+  },
+  "GEAR_362_MAIN_HAND_TANK_SHIELD": {
+    "mastery": 1461,
+    "endurance": 2189,
+    "defense": 883,
+    "shield": 732
+  },
+  "GEAR_362_MAIN_HAND_TANK_ABSORB": {
+    "mastery": 1461,
+    "endurance": 2189,
+    "defense": 883,
+    "absorb": 732
+  },
+  "GEAR_362_OFF_HAND_TANK_SHIELD": {
+    "mastery": 1461,
+    "endurance": 2189,
+    "defense": 883,
+    "shield": 732
+  },
+  "GEAR_362_OFF_HAND_TANK_ABSORB": {
+    "mastery": 1461,
+    "endurance": 2189,
+    "defense": 883,
+    "absorb": 732
+  },
+  "GEAR_362_HEAD_TANK_SHIELD": {
+    "mastery": 1461,
+    "endurance": 2189,
+    "defense": 883,
+    "shield": 732
+  },
+  "GEAR_362_HEAD_TANK_ABSORB": {
+    "mastery": 1461,
+    "endurance": 2189,
+    "defense": 883,
+    "absorb": 732
+  },
+  "GEAR_362_CHEST_TANK_SHIELD": {
+    "mastery": 1461,
+    "endurance": 2189,
+    "defense": 883,
+    "shield": 732
+  },
+  "GEAR_362_CHEST_TANK_ABSORB": {
+    "mastery": 1461,
+    "endurance": 2189,
+    "defense": 883,
+    "absorb": 732
+  },
+  "GEAR_362_HANDS_TANK_SHIELD": {
+    "mastery": 1461,
+    "endurance": 2189,
+    "defense": 883,
+    "shield": 732
+  },
+  "GEAR_362_HANDS_TANK_ABSORB": {
+    "mastery": 1461,
+    "endurance": 2189,
+    "defense": 883,
+    "absorb": 732
+  },
+  "GEAR_362_LEGS_TANK_SHIELD": {
+    "mastery": 1461,
+    "endurance": 2189,
+    "defense": 883,
+    "shield": 732
+  },
+  "GEAR_362_LEGS_TANK_ABSORB": {
+    "mastery": 1461,
+    "endurance": 2189,
+    "defense": 883,
+    "absorb": 732
+  },
+  "GEAR_362_FEET_TANK_SHIELD": {
+    "mastery": 1461,
+    "endurance": 2189,
+    "defense": 883,
+    "shield": 732
+  },
+  "GEAR_362_FEET_TANK_ABSORB": {
+    "mastery": 1461,
+    "endurance": 2189,
+    "defense": 883,
+    "absorb": 732
+  },
+  "GEAR_362_EAR_TANK_SHIELD": {
+    "mastery": 1461,
+    "endurance": 2189,
+    "defense": 883,
+    "shield": 732
+  },
+  "GEAR_362_EAR_TANK_ABSORB": {
+    "mastery": 1461,
+    "endurance": 2189,
+    "defense": 883,
+    "absorb": 732
+  },
+  "GEAR_362_WAIST_DPS_NONE": {
+    "mastery": 1529,
+    "endurance": 1345,
+    "power": 569
+  },
+  "GEAR_362_WRISTS_DPS_NONE": {
+    "mastery": 1529,
+    "endurance": 1345,
+    "power": 569
+  },
+  "GEAR_362_WAIST_TANK_NONE": {
+    "mastery": 1461,
+    "endurance": 1534,
+    "defense": 413
+  },
+  "GEAR_362_WRISTS_TANK_NONE": {
+    "mastery": 1461,
+    "endurance": 1534,
+    "defense": 413
+  },
+  "GEAR_362_IMPLANT_DPS_CRITICAL": {
+    "mastery": 1529,
+    "endurance": 1822,
+    "power": 1182,
+    "critical": 767
+  },
+  "GEAR_362_IMPLANT_DPS_ALACRITY": {
+    "mastery": 1529,
+    "endurance": 1822,
+    "power": 1182,
+    "alacrity": 767
+  },
+  "GEAR_362_IMPLANT_TANK_SHIELD": {
+    "mastery": 1569,
+    "endurance": 2182,
+    "defense": 685,
+    "shield": 732
+  },
+  "GEAR_362_IMPLANT_TANK_ABSORB": {
+    "mastery": 1569,
+    "endurance": 2182,
+    "defense": 685,
+    "absorb": 732
+  },
+  "GEAR_362_RELIC_DPS_NONE": {
+    "endurance": 928,
+    "power": 348
+  },
+  "GEAR_362_RELIC_TANK_SHIELD": {
+    "mastery": 928,
+    "defense": 348,
+    "shield": 1258
+  },
+  "GEAR_362_RELIC_TANK_ABSORB": {
+    "mastery": 928,
+    "defense": 348,
+    "absorb": 1258
+  },
+  "GEAR_364_MAIN_HAND_DPS_CRITICAL": {
+    "mastery": 1560,
+    "endurance": 1952,
+    "power": 1112,
+    "critical": 783
+  },
+  "GEAR_364_MAIN_HAND_DPS_ALACRITY": {
+    "mastery": 1560,
+    "endurance": 1952,
+    "power": 1112,
+    "alacrity": 783
+  },
+  "GEAR_364_MAIN_HAND_DPS_ACCURACY": {
+    "mastery": 1560,
+    "endurance": 1952,
+    "power": 1112,
+    "accuracy": 783
+  },
+  "GEAR_364_OFF_HAND_DPS_CRITICAL": {
+    "mastery": 1560,
+    "endurance": 1952,
+    "power": 1112,
+    "critical": 783
+  },
+  "GEAR_364_OFF_HAND_DPS_ALACRITY": {
+    "mastery": 1560,
+    "endurance": 1952,
+    "power": 1112,
+    "alacrity": 783
+  },
+  "GEAR_364_OFF_HAND_DPS_ACCURACY": {
+    "mastery": 1560,
+    "endurance": 1952,
+    "power": 1112,
+    "accuracy": 783
+  },
+  "GEAR_364_HEAD_DPS_CRITICAL": {
+    "mastery": 1560,
+    "endurance": 1952,
+    "power": 1112,
+    "critical": 783
+  },
+  "GEAR_364_HEAD_DPS_ALACRITY": {
+    "mastery": 1560,
+    "endurance": 1952,
+    "power": 1112,
+    "alacrity": 783
+  },
+  "GEAR_364_HEAD_DPS_ACCURACY": {
+    "mastery": 1560,
+    "endurance": 1952,
+    "power": 1112,
+    "accuracy": 783
+  },
+  "GEAR_364_CHEST_DPS_CRITICAL": {
+    "mastery": 1560,
+    "endurance": 1952,
+    "power": 1112,
+    "critical": 783
+  },
+  "GEAR_364_CHEST_DPS_ALACRITY": {
+    "mastery": 1560,
+    "endurance": 1952,
+    "power": 1112,
+    "alacrity": 783
+  },
+  "GEAR_364_CHEST_DPS_ACCURACY": {
+    "mastery": 1560,
+    "endurance": 1952,
+    "power": 1112,
+    "accuracy": 783
+  },
+  "GEAR_364_HANDS_DPS_CRITICAL": {
+    "mastery": 1560,
+    "endurance": 1952,
+    "power": 1112,
+    "critical": 783
+  },
+  "GEAR_364_HANDS_DPS_ALACRITY": {
+    "mastery": 1560,
+    "endurance": 1952,
+    "power": 1112,
+    "alacrity": 783
+  },
+  "GEAR_364_HANDS_DPS_ACCURACY": {
+    "mastery": 1560,
+    "endurance": 1952,
+    "power": 1112,
+    "accuracy": 783
+  },
+  "GEAR_364_LEGS_DPS_CRITICAL": {
+    "mastery": 1560,
+    "endurance": 1952,
+    "power": 1112,
+    "critical": 783
+  },
+  "GEAR_364_LEGS_DPS_ALACRITY": {
+    "mastery": 1560,
+    "endurance": 1952,
+    "power": 1112,
+    "alacrity": 783
+  },
+  "GEAR_364_LEGS_DPS_ACCURACY": {
+    "mastery": 1560,
+    "endurance": 1952,
+    "power": 1112,
+    "accuracy": 783
+  },
+  "GEAR_364_FEET_DPS_CRITICAL": {
+    "mastery": 1560,
+    "endurance": 1952,
+    "power": 1112,
+    "critical": 783
+  },
+  "GEAR_364_FEET_DPS_ALACRITY": {
+    "mastery": 1560,
+    "endurance": 1952,
+    "power": 1112,
+    "alacrity": 783
+  },
+  "GEAR_364_FEET_DPS_ACCURACY": {
+    "mastery": 1560,
+    "endurance": 1952,
+    "power": 1112,
+    "accuracy": 783
+  },
+  "GEAR_364_EAR_DPS_CRITICAL": {
+    "mastery": 1560,
+    "endurance": 1952,
+    "power": 1112,
+    "critical": 783
+  },
+  "GEAR_364_EAR_DPS_ALACRITY": {
+    "mastery": 1560,
+    "endurance": 1952,
+    "power": 1112,
+    "alacrity": 783
+  },
+  "GEAR_364_EAR_DPS_ACCURACY": {
+    "mastery": 1560,
+    "endurance": 1952,
+    "power": 1112,
+    "accuracy": 783
+  },
+  "GEAR_364_MAIN_HAND_TANK_SHIELD": {
+    "mastery": 1491,
+    "endurance": 2232,
+    "defense": 900,
+    "shield": 746
+  },
+  "GEAR_364_MAIN_HAND_TANK_ABSORB": {
+    "mastery": 1491,
+    "endurance": 2232,
+    "defense": 900,
+    "absorb": 746
+  },
+  "GEAR_364_OFF_HAND_TANK_SHIELD": {
+    "mastery": 1491,
+    "endurance": 2232,
+    "defense": 900,
+    "shield": 746
+  },
+  "GEAR_364_OFF_HAND_TANK_ABSORB": {
+    "mastery": 1491,
+    "endurance": 2232,
+    "defense": 900,
+    "absorb": 746
+  },
+  "GEAR_364_HEAD_TANK_SHIELD": {
+    "mastery": 1491,
+    "endurance": 2232,
+    "defense": 900,
+    "shield": 746
+  },
+  "GEAR_364_HEAD_TANK_ABSORB": {
+    "mastery": 1491,
+    "endurance": 2232,
+    "defense": 900,
+    "absorb": 746
+  },
+  "GEAR_364_CHEST_TANK_SHIELD": {
+    "mastery": 1491,
+    "endurance": 2232,
+    "defense": 900,
+    "shield": 746
+  },
+  "GEAR_364_CHEST_TANK_ABSORB": {
+    "mastery": 1491,
+    "endurance": 2232,
+    "defense": 900,
+    "absorb": 746
+  },
+  "GEAR_364_HANDS_TANK_SHIELD": {
+    "mastery": 1491,
+    "endurance": 2232,
+    "defense": 900,
+    "shield": 746
+  },
+  "GEAR_364_HANDS_TANK_ABSORB": {
+    "mastery": 1491,
+    "endurance": 2232,
+    "defense": 900,
+    "absorb": 746
+  },
+  "GEAR_364_LEGS_TANK_SHIELD": {
+    "mastery": 1491,
+    "endurance": 2232,
+    "defense": 900,
+    "shield": 746
+  },
+  "GEAR_364_LEGS_TANK_ABSORB": {
+    "mastery": 1491,
+    "endurance": 2232,
+    "defense": 900,
+    "absorb": 746
+  },
+  "GEAR_364_FEET_TANK_SHIELD": {
+    "mastery": 1491,
+    "endurance": 2232,
+    "defense": 900,
+    "shield": 746
+  },
+  "GEAR_364_FEET_TANK_ABSORB": {
+    "mastery": 1491,
+    "endurance": 2232,
+    "defense": 900,
+    "absorb": 746
+  },
+  "GEAR_364_EAR_TANK_SHIELD": {
+    "mastery": 1491,
+    "endurance": 2232,
+    "defense": 900,
+    "shield": 746
+  },
+  "GEAR_364_EAR_TANK_ABSORB": {
+    "mastery": 1491,
+    "endurance": 2232,
+    "defense": 900,
+    "absorb": 746
+  },
+  "GEAR_364_WAIST_DPS_NONE": {
+    "mastery": 1560,
+    "endurance": 1372,
+    "power": 580
+  },
+  "GEAR_364_WRISTS_DPS_NONE": {
+    "mastery": 1560,
+    "endurance": 1372,
+    "power": 580
+  },
+  "GEAR_364_WAIST_TANK_NONE": {
+    "mastery": 1491,
+    "endurance": 1564,
+    "defense": 421
+  },
+  "GEAR_364_WRISTS_TANK_NONE": {
+    "mastery": 1491,
+    "endurance": 1564,
+    "defense": 421
+  },
+  "GEAR_364_IMPLANT_DPS_CRITICAL": {
+    "mastery": 1560,
+    "endurance": 1858,
+    "power": 1206,
+    "critical": 783
+  },
+  "GEAR_364_IMPLANT_DPS_ALACRITY": {
+    "mastery": 1560,
+    "endurance": 1858,
+    "power": 1206,
+    "alacrity": 783
+  },
+  "GEAR_364_IMPLANT_TANK_SHIELD": {
+    "mastery": 1601,
+    "endurance": 2227,
+    "defense": 699,
+    "shield": 746
+  },
+  "GEAR_364_IMPLANT_TANK_ABSORB": {
+    "mastery": 1601,
+    "endurance": 2227,
+    "defense": 699,
+    "absorb": 746
+  },
+  "GEAR_364_RELIC_DPS_NONE": {
+    "endurance": 946,
+    "power": 356
+  },
+  "GEAR_364_RELIC_TANK_SHIELD": {
+    "mastery": 946,
+    "defense": 356,
+    "shield": 1283
+  },
+  "GEAR_364_RELIC_TANK_ABSORB": {
+    "mastery": 946,
+    "defense": 356,
+    "absorb": 1283
+  },
+  "GEAR_366_MAIN_HAND_DPS_CRITICAL": {
+    "mastery": 1592,
+    "endurance": 1994,
+    "power": 1136,
+    "critical": 799
+  },
+  "GEAR_366_MAIN_HAND_DPS_ALACRITY": {
+    "mastery": 1592,
+    "endurance": 1994,
+    "power": 1136,
+    "alacrity": 799
+  },
+  "GEAR_366_MAIN_HAND_DPS_ACCURACY": {
+    "mastery": 1592,
+    "endurance": 1994,
+    "power": 1136,
+    "accuracy": 799
+  },
+  "GEAR_366_OFF_HAND_DPS_CRITICAL": {
+    "mastery": 1592,
+    "endurance": 1994,
+    "power": 1136,
+    "critical": 799
+  },
+  "GEAR_366_OFF_HAND_DPS_ALACRITY": {
+    "mastery": 1592,
+    "endurance": 1994,
+    "power": 1136,
+    "alacrity": 799
+  },
+  "GEAR_366_OFF_HAND_DPS_ACCURACY": {
+    "mastery": 1592,
+    "endurance": 1994,
+    "power": 1136,
+    "accuracy": 799
+  },
+  "GEAR_366_HEAD_DPS_CRITICAL": {
+    "mastery": 1592,
+    "endurance": 1994,
+    "power": 1136,
+    "critical": 799
+  },
+  "GEAR_366_HEAD_DPS_ALACRITY": {
+    "mastery": 1592,
+    "endurance": 1994,
+    "power": 1136,
+    "alacrity": 799
+  },
+  "GEAR_366_HEAD_DPS_ACCURACY": {
+    "mastery": 1592,
+    "endurance": 1994,
+    "power": 1136,
+    "accuracy": 799
+  },
+  "GEAR_366_CHEST_DPS_CRITICAL": {
+    "mastery": 1592,
+    "endurance": 1994,
+    "power": 1136,
+    "critical": 799
+  },
+  "GEAR_366_CHEST_DPS_ALACRITY": {
+    "mastery": 1592,
+    "endurance": 1994,
+    "power": 1136,
+    "alacrity": 799
+  },
+  "GEAR_366_CHEST_DPS_ACCURACY": {
+    "mastery": 1592,
+    "endurance": 1994,
+    "power": 1136,
+    "accuracy": 799
+  },
+  "GEAR_366_HANDS_DPS_CRITICAL": {
+    "mastery": 1592,
+    "endurance": 1994,
+    "power": 1136,
+    "critical": 799
+  },
+  "GEAR_366_HANDS_DPS_ALACRITY": {
+    "mastery": 1592,
+    "endurance": 1994,
+    "power": 1136,
+    "alacrity": 799
+  },
+  "GEAR_366_HANDS_DPS_ACCURACY": {
+    "mastery": 1592,
+    "endurance": 1994,
+    "power": 1136,
+    "accuracy": 799
+  },
+  "GEAR_366_LEGS_DPS_CRITICAL": {
+    "mastery": 1592,
+    "endurance": 1994,
+    "power": 1136,
+    "critical": 799
+  },
+  "GEAR_366_LEGS_DPS_ALACRITY": {
+    "mastery": 1592,
+    "endurance": 1994,
+    "power": 1136,
+    "alacrity": 799
+  },
+  "GEAR_366_LEGS_DPS_ACCURACY": {
+    "mastery": 1592,
+    "endurance": 1994,
+    "power": 1136,
+    "accuracy": 799
+  },
+  "GEAR_366_FEET_DPS_CRITICAL": {
+    "mastery": 1592,
+    "endurance": 1994,
+    "power": 1136,
+    "critical": 799
+  },
+  "GEAR_366_FEET_DPS_ALACRITY": {
+    "mastery": 1592,
+    "endurance": 1994,
+    "power": 1136,
+    "alacrity": 799
+  },
+  "GEAR_366_FEET_DPS_ACCURACY": {
+    "mastery": 1592,
+    "endurance": 1994,
+    "power": 1136,
+    "accuracy": 799
+  },
+  "GEAR_366_EAR_DPS_CRITICAL": {
+    "mastery": 1592,
+    "endurance": 1994,
+    "power": 1136,
+    "critical": 799
+  },
+  "GEAR_366_EAR_DPS_ALACRITY": {
+    "mastery": 1592,
+    "endurance": 1994,
+    "power": 1136,
+    "alacrity": 799
+  },
+  "GEAR_366_EAR_DPS_ACCURACY": {
+    "mastery": 1592,
+    "endurance": 1994,
+    "power": 1136,
+    "accuracy": 799
+  },
+  "GEAR_366_MAIN_HAND_TANK_SHIELD": {
+    "mastery": 1522,
+    "endurance": 2278,
+    "defense": 920,
+    "shield": 762
+  },
+  "GEAR_366_MAIN_HAND_TANK_ABSORB": {
+    "mastery": 1522,
+    "endurance": 2278,
+    "defense": 920,
+    "absorb": 762
+  },
+  "GEAR_366_OFF_HAND_TANK_SHIELD": {
+    "mastery": 1522,
+    "endurance": 2278,
+    "defense": 920,
+    "shield": 762
+  },
+  "GEAR_366_OFF_HAND_TANK_ABSORB": {
+    "mastery": 1522,
+    "endurance": 2278,
+    "defense": 920,
+    "absorb": 762
+  },
+  "GEAR_366_HEAD_TANK_SHIELD": {
+    "mastery": 1522,
+    "endurance": 2278,
+    "defense": 920,
+    "shield": 762
+  },
+  "GEAR_366_HEAD_TANK_ABSORB": {
+    "mastery": 1522,
+    "endurance": 2278,
+    "defense": 920,
+    "absorb": 762
+  },
+  "GEAR_366_CHEST_TANK_SHIELD": {
+    "mastery": 1522,
+    "endurance": 2278,
+    "defense": 920,
+    "shield": 762
+  },
+  "GEAR_366_CHEST_TANK_ABSORB": {
+    "mastery": 1522,
+    "endurance": 2278,
+    "defense": 920,
+    "absorb": 762
+  },
+  "GEAR_366_HANDS_TANK_SHIELD": {
+    "mastery": 1522,
+    "endurance": 2278,
+    "defense": 920,
+    "shield": 762
+  },
+  "GEAR_366_HANDS_TANK_ABSORB": {
+    "mastery": 1522,
+    "endurance": 2278,
+    "defense": 920,
+    "absorb": 762
+  },
+  "GEAR_366_LEGS_TANK_SHIELD": {
+    "mastery": 1522,
+    "endurance": 2278,
+    "defense": 920,
+    "shield": 762
+  },
+  "GEAR_366_LEGS_TANK_ABSORB": {
+    "mastery": 1522,
+    "endurance": 2278,
+    "defense": 920,
+    "absorb": 762
+  },
+  "GEAR_366_FEET_TANK_SHIELD": {
+    "mastery": 1522,
+    "endurance": 2278,
+    "defense": 920,
+    "shield": 762
+  },
+  "GEAR_366_FEET_TANK_ABSORB": {
+    "mastery": 1522,
+    "endurance": 2278,
+    "defense": 920,
+    "absorb": 762
+  },
+  "GEAR_366_EAR_TANK_SHIELD": {
+    "mastery": 1522,
+    "endurance": 2278,
+    "defense": 920,
+    "shield": 762
+  },
+  "GEAR_366_EAR_TANK_ABSORB": {
+    "mastery": 1522,
+    "endurance": 2278,
+    "defense": 920,
+    "absorb": 762
+  },
+  "GEAR_366_WAIST_DPS_NONE": {
+    "mastery": 1592,
+    "endurance": 1401,
+    "power": 593
+  },
+  "GEAR_366_WRISTS_DPS_NONE": {
+    "mastery": 1592,
+    "endurance": 1401,
+    "power": 593
+  },
+  "GEAR_366_WAIST_TANK_NONE": {
+    "mastery": 1522,
+    "endurance": 1596,
+    "defense": 430
+  },
+  "GEAR_366_WRISTS_TANK_NONE": {
+    "mastery": 1522,
+    "endurance": 1596,
+    "defense": 430
+  },
+  "GEAR_366_IMPLANT_DPS_CRITICAL": {
+    "mastery": 1592,
+    "endurance": 1898,
+    "power": 1232,
+    "critical": 799
+  },
+  "GEAR_366_IMPLANT_DPS_ALACRITY": {
+    "mastery": 1592,
+    "endurance": 1898,
+    "power": 1232,
+    "alacrity": 799
+  },
+  "GEAR_366_IMPLANT_TANK_SHIELD": {
+    "mastery": 1633,
+    "endurance": 2272,
+    "defense": 715,
+    "shield": 762
+  },
+  "GEAR_366_IMPLANT_TANK_ABSORB": {
+    "mastery": 1633,
+    "endurance": 2272,
+    "defense": 715,
+    "absorb": 762
+  },
+  "GEAR_366_RELIC_DPS_NONE": {
+    "endurance": 965,
+    "power": 364
+  },
+  "GEAR_366_RELIC_TANK_SHIELD": {
+    "mastery": 965,
+    "defense": 364,
+    "shield": 1308
+  },
+  "GEAR_366_RELIC_TANK_ABSORB": {
+    "mastery": 965,
+    "defense": 364,
+    "absorb": 1308
+  },
+  "GEAR_368_MAIN_HAND_DPS_CRITICAL": {
+    "mastery": 1623,
+    "endurance": 2034,
+    "power": 1160,
+    "critical": 815
+  },
+  "GEAR_368_MAIN_HAND_DPS_ALACRITY": {
+    "mastery": 1623,
+    "endurance": 2034,
+    "power": 1160,
+    "alacrity": 815
+  },
+  "GEAR_368_MAIN_HAND_DPS_ACCURACY": {
+    "mastery": 1623,
+    "endurance": 2034,
+    "power": 1160,
+    "accuracy": 815
+  },
+  "GEAR_368_OFF_HAND_DPS_CRITICAL": {
+    "mastery": 1623,
+    "endurance": 2034,
+    "power": 1160,
+    "critical": 815
+  },
+  "GEAR_368_OFF_HAND_DPS_ALACRITY": {
+    "mastery": 1623,
+    "endurance": 2034,
+    "power": 1160,
+    "alacrity": 815
+  },
+  "GEAR_368_OFF_HAND_DPS_ACCURACY": {
+    "mastery": 1623,
+    "endurance": 2034,
+    "power": 1160,
+    "accuracy": 815
+  },
+  "GEAR_368_HEAD_DPS_CRITICAL": {
+    "mastery": 1623,
+    "endurance": 2034,
+    "power": 1160,
+    "critical": 815
+  },
+  "GEAR_368_HEAD_DPS_ALACRITY": {
+    "mastery": 1623,
+    "endurance": 2034,
+    "power": 1160,
+    "alacrity": 815
+  },
+  "GEAR_368_HEAD_DPS_ACCURACY": {
+    "mastery": 1623,
+    "endurance": 2034,
+    "power": 1160,
+    "accuracy": 815
+  },
+  "GEAR_368_CHEST_DPS_CRITICAL": {
+    "mastery": 1623,
+    "endurance": 2034,
+    "power": 1160,
+    "critical": 815
+  },
+  "GEAR_368_CHEST_DPS_ALACRITY": {
+    "mastery": 1623,
+    "endurance": 2034,
+    "power": 1160,
+    "alacrity": 815
+  },
+  "GEAR_368_CHEST_DPS_ACCURACY": {
+    "mastery": 1623,
+    "endurance": 2034,
+    "power": 1160,
+    "accuracy": 815
+  },
+  "GEAR_368_HANDS_DPS_CRITICAL": {
+    "mastery": 1623,
+    "endurance": 2034,
+    "power": 1160,
+    "critical": 815
+  },
+  "GEAR_368_HANDS_DPS_ALACRITY": {
+    "mastery": 1623,
+    "endurance": 2034,
+    "power": 1160,
+    "alacrity": 815
+  },
+  "GEAR_368_HANDS_DPS_ACCURACY": {
+    "mastery": 1623,
+    "endurance": 2034,
+    "power": 1160,
+    "accuracy": 815
+  },
+  "GEAR_368_LEGS_DPS_CRITICAL": {
+    "mastery": 1623,
+    "endurance": 2034,
+    "power": 1160,
+    "critical": 815
+  },
+  "GEAR_368_LEGS_DPS_ALACRITY": {
+    "mastery": 1623,
+    "endurance": 2034,
+    "power": 1160,
+    "alacrity": 815
+  },
+  "GEAR_368_LEGS_DPS_ACCURACY": {
+    "mastery": 1623,
+    "endurance": 2034,
+    "power": 1160,
+    "accuracy": 815
+  },
+  "GEAR_368_FEET_DPS_CRITICAL": {
+    "mastery": 1623,
+    "endurance": 2034,
+    "power": 1160,
+    "critical": 815
+  },
+  "GEAR_368_FEET_DPS_ALACRITY": {
+    "mastery": 1623,
+    "endurance": 2034,
+    "power": 1160,
+    "alacrity": 815
+  },
+  "GEAR_368_FEET_DPS_ACCURACY": {
+    "mastery": 1623,
+    "endurance": 2034,
+    "power": 1160,
+    "accuracy": 815
+  },
+  "GEAR_368_EAR_DPS_CRITICAL": {
+    "mastery": 1623,
+    "endurance": 2034,
+    "power": 1160,
+    "critical": 815
+  },
+  "GEAR_368_EAR_DPS_ALACRITY": {
+    "mastery": 1623,
+    "endurance": 2034,
+    "power": 1160,
+    "alacrity": 815
+  },
+  "GEAR_368_EAR_DPS_ACCURACY": {
+    "mastery": 1623,
+    "endurance": 2034,
+    "power": 1160,
+    "accuracy": 815
+  },
+  "GEAR_368_MAIN_HAND_TANK_SHIELD": {
+    "mastery": 1552,
+    "endurance": 2324,
+    "defense": 940,
+    "shield": 777
+  },
+  "GEAR_368_MAIN_HAND_TANK_ABSORB": {
+    "mastery": 1552,
+    "endurance": 2324,
+    "defense": 940,
+    "absorb": 777
+  },
+  "GEAR_368_OFF_HAND_TANK_SHIELD": {
+    "mastery": 1552,
+    "endurance": 2324,
+    "defense": 940,
+    "shield": 777
+  },
+  "GEAR_368_OFF_HAND_TANK_ABSORB": {
+    "mastery": 1552,
+    "endurance": 2324,
+    "defense": 940,
+    "absorb": 777
+  },
+  "GEAR_368_HEAD_TANK_SHIELD": {
+    "mastery": 1552,
+    "endurance": 2324,
+    "defense": 940,
+    "shield": 777
+  },
+  "GEAR_368_HEAD_TANK_ABSORB": {
+    "mastery": 1552,
+    "endurance": 2324,
+    "defense": 940,
+    "absorb": 777
+  },
+  "GEAR_368_CHEST_TANK_SHIELD": {
+    "mastery": 1552,
+    "endurance": 2324,
+    "defense": 940,
+    "shield": 777
+  },
+  "GEAR_368_CHEST_TANK_ABSORB": {
+    "mastery": 1552,
+    "endurance": 2324,
+    "defense": 940,
+    "absorb": 777
+  },
+  "GEAR_368_HANDS_TANK_SHIELD": {
+    "mastery": 1552,
+    "endurance": 2324,
+    "defense": 940,
+    "shield": 777
+  },
+  "GEAR_368_HANDS_TANK_ABSORB": {
+    "mastery": 1552,
+    "endurance": 2324,
+    "defense": 940,
+    "absorb": 777
+  },
+  "GEAR_368_LEGS_TANK_SHIELD": {
+    "mastery": 1552,
+    "endurance": 2324,
+    "defense": 940,
+    "shield": 777
+  },
+  "GEAR_368_LEGS_TANK_ABSORB": {
+    "mastery": 1552,
+    "endurance": 2324,
+    "defense": 940,
+    "absorb": 777
+  },
+  "GEAR_368_FEET_TANK_SHIELD": {
+    "mastery": 1552,
+    "endurance": 2324,
+    "defense": 940,
+    "shield": 777
+  },
+  "GEAR_368_FEET_TANK_ABSORB": {
+    "mastery": 1552,
+    "endurance": 2324,
+    "defense": 940,
+    "absorb": 777
+  },
+  "GEAR_368_EAR_TANK_SHIELD": {
+    "mastery": 1552,
+    "endurance": 2324,
+    "defense": 940,
+    "shield": 777
+  },
+  "GEAR_368_EAR_TANK_ABSORB": {
+    "mastery": 1552,
+    "endurance": 2324,
+    "defense": 940,
+    "absorb": 777
+  },
+  "GEAR_368_WAIST_DPS_NONE": {
+    "mastery": 1623,
+    "endurance": 1429,
+    "power": 605
+  },
+  "GEAR_368_WRISTS_DPS_NONE": {
+    "mastery": 1623,
+    "endurance": 1429,
+    "power": 605
+  },
+  "GEAR_368_WAIST_TANK_NONE": {
+    "mastery": 1552,
+    "endurance": 1628,
+    "defense": 440
+  },
+  "GEAR_368_WRISTS_TANK_NONE": {
+    "mastery": 1552,
+    "endurance": 1628,
+    "defense": 440
+  },
+  "GEAR_368_IMPLANT_DPS_CRITICAL": {
+    "mastery": 1623,
+    "endurance": 1937,
+    "power": 1257,
+    "critical": 815
+  },
+  "GEAR_368_IMPLANT_DPS_ALACRITY": {
+    "mastery": 1623,
+    "endurance": 1937,
+    "power": 1257,
+    "alacrity": 815
+  },
+  "GEAR_368_IMPLANT_TANK_SHIELD": {
+    "mastery": 1666,
+    "endurance": 2318,
+    "defense": 731,
+    "shield": 777
+  },
+  "GEAR_368_IMPLANT_TANK_ABSORB": {
+    "mastery": 1666,
+    "endurance": 2318,
+    "defense": 731,
+    "absorb": 777
+  },
+  "GEAR_368_RELIC_DPS_NONE": {
+    "endurance": 984,
+    "power": 372
+  },
+  "GEAR_368_RELIC_TANK_SHIELD": {
+    "mastery": 984,
+    "defense": 372,
+    "shield": 1333
+  },
+  "GEAR_368_RELIC_TANK_ABSORB": {
+    "mastery": 984,
+    "defense": 372,
+    "absorb": 1333
+  },
+  "GEAR_370_MAIN_HAND_DPS_CRITICAL": {
+    "mastery": 1656,
+    "endurance": 2075,
+    "power": 1183,
+    "critical": 831
+  },
+  "GEAR_370_MAIN_HAND_DPS_ALACRITY": {
+    "mastery": 1656,
+    "endurance": 2075,
+    "power": 1183,
+    "alacrity": 831
+  },
+  "GEAR_370_MAIN_HAND_DPS_ACCURACY": {
+    "mastery": 1656,
+    "endurance": 2075,
+    "power": 1183,
+    "accuracy": 831
+  },
+  "GEAR_370_OFF_HAND_DPS_CRITICAL": {
+    "mastery": 1656,
+    "endurance": 2075,
+    "power": 1183,
+    "critical": 831
+  },
+  "GEAR_370_OFF_HAND_DPS_ALACRITY": {
+    "mastery": 1656,
+    "endurance": 2075,
+    "power": 1183,
+    "alacrity": 831
+  },
+  "GEAR_370_OFF_HAND_DPS_ACCURACY": {
+    "mastery": 1656,
+    "endurance": 2075,
+    "power": 1183,
+    "accuracy": 831
+  },
+  "GEAR_370_HEAD_DPS_CRITICAL": {
+    "mastery": 1656,
+    "endurance": 2075,
+    "power": 1183,
+    "critical": 831
+  },
+  "GEAR_370_HEAD_DPS_ALACRITY": {
+    "mastery": 1656,
+    "endurance": 2075,
+    "power": 1183,
+    "alacrity": 831
+  },
+  "GEAR_370_HEAD_DPS_ACCURACY": {
+    "mastery": 1656,
+    "endurance": 2075,
+    "power": 1183,
+    "accuracy": 831
+  },
+  "GEAR_370_CHEST_DPS_CRITICAL": {
+    "mastery": 1656,
+    "endurance": 2075,
+    "power": 1183,
+    "critical": 831
+  },
+  "GEAR_370_CHEST_DPS_ALACRITY": {
+    "mastery": 1656,
+    "endurance": 2075,
+    "power": 1183,
+    "alacrity": 831
+  },
+  "GEAR_370_CHEST_DPS_ACCURACY": {
+    "mastery": 1656,
+    "endurance": 2075,
+    "power": 1183,
+    "accuracy": 831
+  },
+  "GEAR_370_HANDS_DPS_CRITICAL": {
+    "mastery": 1656,
+    "endurance": 2075,
+    "power": 1183,
+    "critical": 831
+  },
+  "GEAR_370_HANDS_DPS_ALACRITY": {
+    "mastery": 1656,
+    "endurance": 2075,
+    "power": 1183,
+    "alacrity": 831
+  },
+  "GEAR_370_HANDS_DPS_ACCURACY": {
+    "mastery": 1656,
+    "endurance": 2075,
+    "power": 1183,
+    "accuracy": 831
+  },
+  "GEAR_370_LEGS_DPS_CRITICAL": {
+    "mastery": 1656,
+    "endurance": 2075,
+    "power": 1183,
+    "critical": 831
+  },
+  "GEAR_370_LEGS_DPS_ALACRITY": {
+    "mastery": 1656,
+    "endurance": 2075,
+    "power": 1183,
+    "alacrity": 831
+  },
+  "GEAR_370_LEGS_DPS_ACCURACY": {
+    "mastery": 1656,
+    "endurance": 2075,
+    "power": 1183,
+    "accuracy": 831
+  },
+  "GEAR_370_FEET_DPS_CRITICAL": {
+    "mastery": 1656,
+    "endurance": 2075,
+    "power": 1183,
+    "critical": 831
+  },
+  "GEAR_370_FEET_DPS_ALACRITY": {
+    "mastery": 1656,
+    "endurance": 2075,
+    "power": 1183,
+    "alacrity": 831
+  },
+  "GEAR_370_FEET_DPS_ACCURACY": {
+    "mastery": 1656,
+    "endurance": 2075,
+    "power": 1183,
+    "accuracy": 831
+  },
+  "GEAR_370_EAR_DPS_CRITICAL": {
+    "mastery": 1656,
+    "endurance": 2075,
+    "power": 1183,
+    "critical": 831
+  },
+  "GEAR_370_EAR_DPS_ALACRITY": {
+    "mastery": 1656,
+    "endurance": 2075,
+    "power": 1183,
+    "alacrity": 831
+  },
+  "GEAR_370_EAR_DPS_ACCURACY": {
+    "mastery": 1656,
+    "endurance": 2075,
+    "power": 1183,
+    "accuracy": 831
+  },
+  "GEAR_370_MAIN_HAND_TANK_SHIELD": {
+    "mastery": 1583,
+    "endurance": 2371,
+    "defense": 959,
+    "shield": 793
+  },
+  "GEAR_370_MAIN_HAND_TANK_ABSORB": {
+    "mastery": 1583,
+    "endurance": 2371,
+    "defense": 959,
+    "absorb": 793
+  },
+  "GEAR_370_OFF_HAND_TANK_SHIELD": {
+    "mastery": 1583,
+    "endurance": 2371,
+    "defense": 959,
+    "shield": 793
+  },
+  "GEAR_370_OFF_HAND_TANK_ABSORB": {
+    "mastery": 1583,
+    "endurance": 2371,
+    "defense": 959,
+    "absorb": 793
+  },
+  "GEAR_370_HEAD_TANK_SHIELD": {
+    "mastery": 1583,
+    "endurance": 2371,
+    "defense": 959,
+    "shield": 793
+  },
+  "GEAR_370_HEAD_TANK_ABSORB": {
+    "mastery": 1583,
+    "endurance": 2371,
+    "defense": 959,
+    "absorb": 793
+  },
+  "GEAR_370_CHEST_TANK_SHIELD": {
+    "mastery": 1583,
+    "endurance": 2371,
+    "defense": 959,
+    "shield": 793
+  },
+  "GEAR_370_CHEST_TANK_ABSORB": {
+    "mastery": 1583,
+    "endurance": 2371,
+    "defense": 959,
+    "absorb": 793
+  },
+  "GEAR_370_HANDS_TANK_SHIELD": {
+    "mastery": 1583,
+    "endurance": 2371,
+    "defense": 959,
+    "shield": 793
+  },
+  "GEAR_370_HANDS_TANK_ABSORB": {
+    "mastery": 1583,
+    "endurance": 2371,
+    "defense": 959,
+    "absorb": 793
+  },
+  "GEAR_370_LEGS_TANK_SHIELD": {
+    "mastery": 1583,
+    "endurance": 2371,
+    "defense": 959,
+    "shield": 793
+  },
+  "GEAR_370_LEGS_TANK_ABSORB": {
+    "mastery": 1583,
+    "endurance": 2371,
+    "defense": 959,
+    "absorb": 793
+  },
+  "GEAR_370_FEET_TANK_SHIELD": {
+    "mastery": 1583,
+    "endurance": 2371,
+    "defense": 959,
+    "shield": 793
+  },
+  "GEAR_370_FEET_TANK_ABSORB": {
+    "mastery": 1583,
+    "endurance": 2371,
+    "defense": 959,
+    "absorb": 793
+  },
+  "GEAR_370_EAR_TANK_SHIELD": {
+    "mastery": 1583,
+    "endurance": 2371,
+    "defense": 959,
+    "shield": 793
+  },
+  "GEAR_370_EAR_TANK_ABSORB": {
+    "mastery": 1583,
+    "endurance": 2371,
+    "defense": 959,
+    "absorb": 793
+  },
+  "GEAR_370_WAIST_DPS_NONE": {
+    "mastery": 1656,
+    "endurance": 1458,
+    "power": 617
+  },
+  "GEAR_370_WRISTS_DPS_NONE": {
+    "mastery": 1656,
+    "endurance": 1458,
+    "power": 617
+  },
+  "GEAR_370_WAIST_TANK_NONE": {
+    "mastery": 1583,
+    "endurance": 1661,
+    "defense": 449
+  },
+  "GEAR_370_WRISTS_TANK_NONE": {
+    "mastery": 1583,
+    "endurance": 1661,
+    "defense": 449
+  },
+  "GEAR_370_IMPLANT_DPS_CRITICAL": {
+    "mastery": 1656,
+    "endurance": 1976,
+    "power": 1282,
+    "critical": 831
+  },
+  "GEAR_370_IMPLANT_DPS_ALACRITY": {
+    "mastery": 1656,
+    "endurance": 1976,
+    "power": 1282,
+    "alacrity": 831
+  },
+  "GEAR_370_IMPLANT_TANK_SHIELD": {
+    "mastery": 1699,
+    "endurance": 2364,
+    "defense": 747,
+    "shield": 793
+  },
+  "GEAR_370_IMPLANT_TANK_ABSORB": {
+    "mastery": 1699,
+    "endurance": 2364,
+    "defense": 747,
+    "absorb": 793
+  },
+  "GEAR_370_RELIC_DPS_NONE": {
+    "endurance": 1004,
+    "power": 380
+  },
+  "GEAR_370_RELIC_TANK_SHIELD": {
+    "mastery": 1004,
+    "defense": 380,
+    "shield": 1359
+  },
+  "GEAR_370_RELIC_TANK_ABSORB": {
+    "mastery": 1004,
+    "defense": 380,
+    "absorb": 1359
+  },
+  "GEAR_372_MAIN_HAND_DPS_CRITICAL": {
+    "mastery": 1690,
+    "endurance": 2118,
+    "power": 1208,
+    "critical": 848
+  },
+  "GEAR_372_MAIN_HAND_DPS_ALACRITY": {
+    "mastery": 1690,
+    "endurance": 2118,
+    "power": 1208,
+    "alacrity": 848
+  },
+  "GEAR_372_MAIN_HAND_DPS_ACCURACY": {
+    "mastery": 1690,
+    "endurance": 2118,
+    "power": 1208,
+    "accuracy": 848
+  },
+  "GEAR_372_OFF_HAND_DPS_CRITICAL": {
+    "mastery": 1690,
+    "endurance": 2118,
+    "power": 1208,
+    "critical": 848
+  },
+  "GEAR_372_OFF_HAND_DPS_ALACRITY": {
+    "mastery": 1690,
+    "endurance": 2118,
+    "power": 1208,
+    "alacrity": 848
+  },
+  "GEAR_372_OFF_HAND_DPS_ACCURACY": {
+    "mastery": 1690,
+    "endurance": 2118,
+    "power": 1208,
+    "accuracy": 848
+  },
+  "GEAR_372_HEAD_DPS_CRITICAL": {
+    "mastery": 1690,
+    "endurance": 2118,
+    "power": 1208,
+    "critical": 848
+  },
+  "GEAR_372_HEAD_DPS_ALACRITY": {
+    "mastery": 1690,
+    "endurance": 2118,
+    "power": 1208,
+    "alacrity": 848
+  },
+  "GEAR_372_HEAD_DPS_ACCURACY": {
+    "mastery": 1690,
+    "endurance": 2118,
+    "power": 1208,
+    "accuracy": 848
+  },
+  "GEAR_372_CHEST_DPS_CRITICAL": {
+    "mastery": 1690,
+    "endurance": 2118,
+    "power": 1208,
+    "critical": 848
+  },
+  "GEAR_372_CHEST_DPS_ALACRITY": {
+    "mastery": 1690,
+    "endurance": 2118,
+    "power": 1208,
+    "alacrity": 848
+  },
+  "GEAR_372_CHEST_DPS_ACCURACY": {
+    "mastery": 1690,
+    "endurance": 2118,
+    "power": 1208,
+    "accuracy": 848
+  },
+  "GEAR_372_HANDS_DPS_CRITICAL": {
+    "mastery": 1690,
+    "endurance": 2118,
+    "power": 1208,
+    "critical": 848
+  },
+  "GEAR_372_HANDS_DPS_ALACRITY": {
+    "mastery": 1690,
+    "endurance": 2118,
+    "power": 1208,
+    "alacrity": 848
+  },
+  "GEAR_372_HANDS_DPS_ACCURACY": {
+    "mastery": 1690,
+    "endurance": 2118,
+    "power": 1208,
+    "accuracy": 848
+  },
+  "GEAR_372_LEGS_DPS_CRITICAL": {
+    "mastery": 1690,
+    "endurance": 2118,
+    "power": 1208,
+    "critical": 848
+  },
+  "GEAR_372_LEGS_DPS_ALACRITY": {
+    "mastery": 1690,
+    "endurance": 2118,
+    "power": 1208,
+    "alacrity": 848
+  },
+  "GEAR_372_LEGS_DPS_ACCURACY": {
+    "mastery": 1690,
+    "endurance": 2118,
+    "power": 1208,
+    "accuracy": 848
+  },
+  "GEAR_372_FEET_DPS_CRITICAL": {
+    "mastery": 1690,
+    "endurance": 2118,
+    "power": 1208,
+    "critical": 848
+  },
+  "GEAR_372_FEET_DPS_ALACRITY": {
+    "mastery": 1690,
+    "endurance": 2118,
+    "power": 1208,
+    "alacrity": 848
+  },
+  "GEAR_372_FEET_DPS_ACCURACY": {
+    "mastery": 1690,
+    "endurance": 2118,
+    "power": 1208,
+    "accuracy": 848
+  },
+  "GEAR_372_EAR_DPS_CRITICAL": {
+    "mastery": 1690,
+    "endurance": 2118,
+    "power": 1208,
+    "critical": 848
+  },
+  "GEAR_372_EAR_DPS_ALACRITY": {
+    "mastery": 1690,
+    "endurance": 2118,
+    "power": 1208,
+    "alacrity": 848
+  },
+  "GEAR_372_EAR_DPS_ACCURACY": {
+    "mastery": 1690,
+    "endurance": 2118,
+    "power": 1208,
+    "accuracy": 848
+  },
+  "GEAR_372_MAIN_HAND_TANK_SHIELD": {
+    "mastery": 1616,
+    "endurance": 2419,
+    "defense": 980,
+    "shield": 809
+  },
+  "GEAR_372_MAIN_HAND_TANK_ABSORB": {
+    "mastery": 1616,
+    "endurance": 2419,
+    "defense": 980,
+    "absorb": 809
+  },
+  "GEAR_372_OFF_HAND_TANK_SHIELD": {
+    "mastery": 1616,
+    "endurance": 2419,
+    "defense": 980,
+    "shield": 809
+  },
+  "GEAR_372_OFF_HAND_TANK_ABSORB": {
+    "mastery": 1616,
+    "endurance": 2419,
+    "defense": 980,
+    "absorb": 809
+  },
+  "GEAR_372_HEAD_TANK_SHIELD": {
+    "mastery": 1616,
+    "endurance": 2419,
+    "defense": 980,
+    "shield": 809
+  },
+  "GEAR_372_HEAD_TANK_ABSORB": {
+    "mastery": 1616,
+    "endurance": 2419,
+    "defense": 980,
+    "absorb": 809
+  },
+  "GEAR_372_CHEST_TANK_SHIELD": {
+    "mastery": 1616,
+    "endurance": 2419,
+    "defense": 980,
+    "shield": 809
+  },
+  "GEAR_372_CHEST_TANK_ABSORB": {
+    "mastery": 1616,
+    "endurance": 2419,
+    "defense": 980,
+    "absorb": 809
+  },
+  "GEAR_372_HANDS_TANK_SHIELD": {
+    "mastery": 1616,
+    "endurance": 2419,
+    "defense": 980,
+    "shield": 809
+  },
+  "GEAR_372_HANDS_TANK_ABSORB": {
+    "mastery": 1616,
+    "endurance": 2419,
+    "defense": 980,
+    "absorb": 809
+  },
+  "GEAR_372_LEGS_TANK_SHIELD": {
+    "mastery": 1616,
+    "endurance": 2419,
+    "defense": 980,
+    "shield": 809
+  },
+  "GEAR_372_LEGS_TANK_ABSORB": {
+    "mastery": 1616,
+    "endurance": 2419,
+    "defense": 980,
+    "absorb": 809
+  },
+  "GEAR_372_FEET_TANK_SHIELD": {
+    "mastery": 1616,
+    "endurance": 2419,
+    "defense": 980,
+    "shield": 809
+  },
+  "GEAR_372_FEET_TANK_ABSORB": {
+    "mastery": 1616,
+    "endurance": 2419,
+    "defense": 980,
+    "absorb": 809
+  },
+  "GEAR_372_EAR_TANK_SHIELD": {
+    "mastery": 1616,
+    "endurance": 2419,
+    "defense": 980,
+    "shield": 809
+  },
+  "GEAR_372_EAR_TANK_ABSORB": {
+    "mastery": 1616,
+    "endurance": 2419,
+    "defense": 980,
+    "absorb": 809
+  },
+  "GEAR_372_WAIST_DPS_NONE": {
+    "mastery": 1690,
+    "endurance": 1488,
+    "power": 630
+  },
+  "GEAR_372_WRISTS_DPS_NONE": {
+    "mastery": 1690,
+    "endurance": 1488,
+    "power": 630
+  },
+  "GEAR_372_WAIST_TANK_NONE": {
+    "mastery": 1616,
+    "endurance": 1695,
+    "defense": 459
+  },
+  "GEAR_372_WRISTS_TANK_NONE": {
+    "mastery": 1616,
+    "endurance": 1695,
+    "defense": 459
+  },
+  "GEAR_372_IMPLANT_DPS_CRITICAL": {
+    "mastery": 1690,
+    "endurance": 2017,
+    "power": 1309,
+    "critical": 848
+  },
+  "GEAR_372_IMPLANT_DPS_ALACRITY": {
+    "mastery": 1690,
+    "endurance": 2017,
+    "power": 1309,
+    "alacrity": 848
+  },
+  "GEAR_372_IMPLANT_TANK_SHIELD": {
+    "mastery": 1734,
+    "endurance": 2413,
+    "defense": 763,
+    "shield": 809
+  },
+  "GEAR_372_IMPLANT_TANK_ABSORB": {
+    "mastery": 1734,
+    "endurance": 2413,
+    "defense": 763,
+    "absorb": 809
+  },
+  "GEAR_372_RELIC_DPS_NONE": {
+    "endurance": 1024,
+    "power": 388
+  },
+  "GEAR_372_RELIC_TANK_SHIELD": {
+    "mastery": 1024,
+    "defense": 388,
+    "shield": 1386
+  },
+  "GEAR_372_RELIC_TANK_ABSORB": {
+    "mastery": 1024,
+    "defense": 388,
+    "absorb": 1386
+  },
+  "GEAR_374_MAIN_HAND_DPS_CRITICAL": {
+    "mastery": 1723,
+    "endurance": 2160,
+    "power": 1233,
+    "critical": 865
+  },
+  "GEAR_374_MAIN_HAND_DPS_ALACRITY": {
+    "mastery": 1723,
+    "endurance": 2160,
+    "power": 1233,
+    "alacrity": 865
+  },
+  "GEAR_374_MAIN_HAND_DPS_ACCURACY": {
+    "mastery": 1723,
+    "endurance": 2160,
+    "power": 1233,
+    "accuracy": 865
+  },
+  "GEAR_374_OFF_HAND_DPS_CRITICAL": {
+    "mastery": 1723,
+    "endurance": 2160,
+    "power": 1233,
+    "critical": 865
+  },
+  "GEAR_374_OFF_HAND_DPS_ALACRITY": {
+    "mastery": 1723,
+    "endurance": 2160,
+    "power": 1233,
+    "alacrity": 865
+  },
+  "GEAR_374_OFF_HAND_DPS_ACCURACY": {
+    "mastery": 1723,
+    "endurance": 2160,
+    "power": 1233,
+    "accuracy": 865
+  },
+  "GEAR_374_HEAD_DPS_CRITICAL": {
+    "mastery": 1723,
+    "endurance": 2160,
+    "power": 1233,
+    "critical": 865
+  },
+  "GEAR_374_HEAD_DPS_ALACRITY": {
+    "mastery": 1723,
+    "endurance": 2160,
+    "power": 1233,
+    "alacrity": 865
+  },
+  "GEAR_374_HEAD_DPS_ACCURACY": {
+    "mastery": 1723,
+    "endurance": 2160,
+    "power": 1233,
+    "accuracy": 865
+  },
+  "GEAR_374_CHEST_DPS_CRITICAL": {
+    "mastery": 1723,
+    "endurance": 2160,
+    "power": 1233,
+    "critical": 865
+  },
+  "GEAR_374_CHEST_DPS_ALACRITY": {
+    "mastery": 1723,
+    "endurance": 2160,
+    "power": 1233,
+    "alacrity": 865
+  },
+  "GEAR_374_CHEST_DPS_ACCURACY": {
+    "mastery": 1723,
+    "endurance": 2160,
+    "power": 1233,
+    "accuracy": 865
+  },
+  "GEAR_374_HANDS_DPS_CRITICAL": {
+    "mastery": 1723,
+    "endurance": 2160,
+    "power": 1233,
+    "critical": 865
+  },
+  "GEAR_374_HANDS_DPS_ALACRITY": {
+    "mastery": 1723,
+    "endurance": 2160,
+    "power": 1233,
+    "alacrity": 865
+  },
+  "GEAR_374_HANDS_DPS_ACCURACY": {
+    "mastery": 1723,
+    "endurance": 2160,
+    "power": 1233,
+    "accuracy": 865
+  },
+  "GEAR_374_LEGS_DPS_CRITICAL": {
+    "mastery": 1723,
+    "endurance": 2160,
+    "power": 1233,
+    "critical": 865
+  },
+  "GEAR_374_LEGS_DPS_ALACRITY": {
+    "mastery": 1723,
+    "endurance": 2160,
+    "power": 1233,
+    "alacrity": 865
+  },
+  "GEAR_374_LEGS_DPS_ACCURACY": {
+    "mastery": 1723,
+    "endurance": 2160,
+    "power": 1233,
+    "accuracy": 865
+  },
+  "GEAR_374_FEET_DPS_CRITICAL": {
+    "mastery": 1723,
+    "endurance": 2160,
+    "power": 1233,
+    "critical": 865
+  },
+  "GEAR_374_FEET_DPS_ALACRITY": {
+    "mastery": 1723,
+    "endurance": 2160,
+    "power": 1233,
+    "alacrity": 865
+  },
+  "GEAR_374_FEET_DPS_ACCURACY": {
+    "mastery": 1723,
+    "endurance": 2160,
+    "power": 1233,
+    "accuracy": 865
+  },
+  "GEAR_374_EAR_DPS_CRITICAL": {
+    "mastery": 1723,
+    "endurance": 2160,
+    "power": 1233,
+    "critical": 865
+  },
+  "GEAR_374_EAR_DPS_ALACRITY": {
+    "mastery": 1723,
+    "endurance": 2160,
+    "power": 1233,
+    "alacrity": 865
+  },
+  "GEAR_374_EAR_DPS_ACCURACY": {
+    "mastery": 1723,
+    "endurance": 2160,
+    "power": 1233,
+    "accuracy": 865
+  },
+  "GEAR_374_MAIN_HAND_TANK_SHIELD": {
+    "mastery": 1648,
+    "endurance": 2467,
+    "defense": 1000,
+    "shield": 825
+  },
+  "GEAR_374_MAIN_HAND_TANK_ABSORB": {
+    "mastery": 1648,
+    "endurance": 2467,
+    "defense": 1000,
+    "absorb": 825
+  },
+  "GEAR_374_OFF_HAND_TANK_SHIELD": {
+    "mastery": 1648,
+    "endurance": 2467,
+    "defense": 1000,
+    "shield": 825
+  },
+  "GEAR_374_OFF_HAND_TANK_ABSORB": {
+    "mastery": 1648,
+    "endurance": 2467,
+    "defense": 1000,
+    "absorb": 825
+  },
+  "GEAR_374_HEAD_TANK_SHIELD": {
+    "mastery": 1648,
+    "endurance": 2467,
+    "defense": 1000,
+    "shield": 825
+  },
+  "GEAR_374_HEAD_TANK_ABSORB": {
+    "mastery": 1648,
+    "endurance": 2467,
+    "defense": 1000,
+    "absorb": 825
+  },
+  "GEAR_374_CHEST_TANK_SHIELD": {
+    "mastery": 1648,
+    "endurance": 2467,
+    "defense": 1000,
+    "shield": 825
+  },
+  "GEAR_374_CHEST_TANK_ABSORB": {
+    "mastery": 1648,
+    "endurance": 2467,
+    "defense": 1000,
+    "absorb": 825
+  },
+  "GEAR_374_HANDS_TANK_SHIELD": {
+    "mastery": 1648,
+    "endurance": 2467,
+    "defense": 1000,
+    "shield": 825
+  },
+  "GEAR_374_HANDS_TANK_ABSORB": {
+    "mastery": 1648,
+    "endurance": 2467,
+    "defense": 1000,
+    "absorb": 825
+  },
+  "GEAR_374_LEGS_TANK_SHIELD": {
+    "mastery": 1648,
+    "endurance": 2467,
+    "defense": 1000,
+    "shield": 825
+  },
+  "GEAR_374_LEGS_TANK_ABSORB": {
+    "mastery": 1648,
+    "endurance": 2467,
+    "defense": 1000,
+    "absorb": 825
+  },
+  "GEAR_374_FEET_TANK_SHIELD": {
+    "mastery": 1648,
+    "endurance": 2467,
+    "defense": 1000,
+    "shield": 825
+  },
+  "GEAR_374_FEET_TANK_ABSORB": {
+    "mastery": 1648,
+    "endurance": 2467,
+    "defense": 1000,
+    "absorb": 825
+  },
+  "GEAR_374_EAR_TANK_SHIELD": {
+    "mastery": 1648,
+    "endurance": 2467,
+    "defense": 1000,
+    "shield": 825
+  },
+  "GEAR_374_EAR_TANK_ABSORB": {
+    "mastery": 1648,
+    "endurance": 2467,
+    "defense": 1000,
+    "absorb": 825
+  },
+  "GEAR_374_WAIST_DPS_NONE": {
+    "mastery": 1723,
+    "endurance": 1517,
+    "power": 643
+  },
+  "GEAR_374_WRISTS_DPS_NONE": {
+    "mastery": 1723,
+    "endurance": 1517,
+    "power": 643
+  },
+  "GEAR_374_WAIST_TANK_NONE": {
+    "mastery": 1648,
+    "endurance": 1728,
+    "defense": 468
+  },
+  "GEAR_374_WRISTS_TANK_NONE": {
+    "mastery": 1648,
+    "endurance": 1728,
+    "defense": 468
+  },
+  "GEAR_374_IMPLANT_DPS_CRITICAL": {
+    "mastery": 1723,
+    "endurance": 2058,
+    "power": 1335,
+    "critical": 865
+  },
+  "GEAR_374_IMPLANT_DPS_ALACRITY": {
+    "mastery": 1723,
+    "endurance": 2058,
+    "power": 1335,
+    "alacrity": 865
+  },
+  "GEAR_374_IMPLANT_TANK_SHIELD": {
+    "mastery": 1768,
+    "endurance": 2460,
+    "defense": 779,
+    "shield": 825
+  },
+  "GEAR_374_IMPLANT_TANK_ABSORB": {
+    "mastery": 1768,
+    "endurance": 2460,
+    "defense": 779,
+    "absorb": 825
+  },
+  "GEAR_374_RELIC_DPS_NONE": {
+    "endurance": 1044,
+    "power": 396
+  },
+  "GEAR_374_RELIC_TANK_SHIELD": {
+    "mastery": 1044,
+    "defense": 396,
+    "shield": 1403
+  },
+  "GEAR_374_RELIC_TANK_ABSORB": {
+    "mastery": 1044,
+    "defense": 396,
+    "absorb": 1403
+  },
+  "GEAR_376_MAIN_HAND_DPS_CRITICAL": {
+    "mastery": 1758,
+    "endurance": 2205,
+    "power": 1258,
+    "critical": 882
+  },
+  "GEAR_376_MAIN_HAND_DPS_ALACRITY": {
+    "mastery": 1758,
+    "endurance": 2205,
+    "power": 1258,
+    "alacrity": 882
+  },
+  "GEAR_376_MAIN_HAND_DPS_ACCURACY": {
+    "mastery": 1758,
+    "endurance": 2205,
+    "power": 1258,
+    "accuracy": 882
+  },
+  "GEAR_376_OFF_HAND_DPS_CRITICAL": {
+    "mastery": 1758,
+    "endurance": 2205,
+    "power": 1258,
+    "critical": 882
+  },
+  "GEAR_376_OFF_HAND_DPS_ALACRITY": {
+    "mastery": 1758,
+    "endurance": 2205,
+    "power": 1258,
+    "alacrity": 882
+  },
+  "GEAR_376_OFF_HAND_DPS_ACCURACY": {
+    "mastery": 1758,
+    "endurance": 2205,
+    "power": 1258,
+    "accuracy": 882
+  },
+  "GEAR_376_HEAD_DPS_CRITICAL": {
+    "mastery": 1758,
+    "endurance": 2205,
+    "power": 1258,
+    "critical": 882
+  },
+  "GEAR_376_HEAD_DPS_ALACRITY": {
+    "mastery": 1758,
+    "endurance": 2205,
+    "power": 1258,
+    "alacrity": 882
+  },
+  "GEAR_376_HEAD_DPS_ACCURACY": {
+    "mastery": 1758,
+    "endurance": 2205,
+    "power": 1258,
+    "accuracy": 882
+  },
+  "GEAR_376_CHEST_DPS_CRITICAL": {
+    "mastery": 1758,
+    "endurance": 2205,
+    "power": 1258,
+    "critical": 882
+  },
+  "GEAR_376_CHEST_DPS_ALACRITY": {
+    "mastery": 1758,
+    "endurance": 2205,
+    "power": 1258,
+    "alacrity": 882
+  },
+  "GEAR_376_CHEST_DPS_ACCURACY": {
+    "mastery": 1758,
+    "endurance": 2205,
+    "power": 1258,
+    "accuracy": 882
+  },
+  "GEAR_376_HANDS_DPS_CRITICAL": {
+    "mastery": 1758,
+    "endurance": 2205,
+    "power": 1258,
+    "critical": 882
+  },
+  "GEAR_376_HANDS_DPS_ALACRITY": {
+    "mastery": 1758,
+    "endurance": 2205,
+    "power": 1258,
+    "alacrity": 882
+  },
+  "GEAR_376_HANDS_DPS_ACCURACY": {
+    "mastery": 1758,
+    "endurance": 2205,
+    "power": 1258,
+    "accuracy": 882
+  },
+  "GEAR_376_LEGS_DPS_CRITICAL": {
+    "mastery": 1758,
+    "endurance": 2205,
+    "power": 1258,
+    "critical": 882
+  },
+  "GEAR_376_LEGS_DPS_ALACRITY": {
+    "mastery": 1758,
+    "endurance": 2205,
+    "power": 1258,
+    "alacrity": 882
+  },
+  "GEAR_376_LEGS_DPS_ACCURACY": {
+    "mastery": 1758,
+    "endurance": 2205,
+    "power": 1258,
+    "accuracy": 882
+  },
+  "GEAR_376_FEET_DPS_CRITICAL": {
+    "mastery": 1758,
+    "endurance": 2205,
+    "power": 1258,
+    "critical": 882
+  },
+  "GEAR_376_FEET_DPS_ALACRITY": {
+    "mastery": 1758,
+    "endurance": 2205,
+    "power": 1258,
+    "alacrity": 882
+  },
+  "GEAR_376_FEET_DPS_ACCURACY": {
+    "mastery": 1758,
+    "endurance": 2205,
+    "power": 1258,
+    "accuracy": 882
+  },
+  "GEAR_376_EAR_DPS_CRITICAL": {
+    "mastery": 1758,
+    "endurance": 2205,
+    "power": 1258,
+    "critical": 882
+  },
+  "GEAR_376_EAR_DPS_ALACRITY": {
+    "mastery": 1758,
+    "endurance": 2205,
+    "power": 1258,
+    "alacrity": 882
+  },
+  "GEAR_376_EAR_DPS_ACCURACY": {
+    "mastery": 1758,
+    "endurance": 2205,
+    "power": 1258,
+    "accuracy": 882
+  },
+  "GEAR_376_MAIN_HAND_TANK_SHIELD": {
+    "mastery": 1681,
+    "endurance": 2517,
+    "defense": 1021,
+    "shield": 842
+  },
+  "GEAR_376_MAIN_HAND_TANK_ABSORB": {
+    "mastery": 1681,
+    "endurance": 2517,
+    "defense": 1021,
+    "absorb": 842
+  },
+  "GEAR_376_OFF_HAND_TANK_SHIELD": {
+    "mastery": 1681,
+    "endurance": 2517,
+    "defense": 1021,
+    "shield": 842
+  },
+  "GEAR_376_OFF_HAND_TANK_ABSORB": {
+    "mastery": 1681,
+    "endurance": 2517,
+    "defense": 1021,
+    "absorb": 842
+  },
+  "GEAR_376_HEAD_TANK_SHIELD": {
+    "mastery": 1681,
+    "endurance": 2517,
+    "defense": 1021,
+    "shield": 842
+  },
+  "GEAR_376_HEAD_TANK_ABSORB": {
+    "mastery": 1681,
+    "endurance": 2517,
+    "defense": 1021,
+    "absorb": 842
+  },
+  "GEAR_376_CHEST_TANK_SHIELD": {
+    "mastery": 1681,
+    "endurance": 2517,
+    "defense": 1021,
+    "shield": 842
+  },
+  "GEAR_376_CHEST_TANK_ABSORB": {
+    "mastery": 1681,
+    "endurance": 2517,
+    "defense": 1021,
+    "absorb": 842
+  },
+  "GEAR_376_HANDS_TANK_SHIELD": {
+    "mastery": 1681,
+    "endurance": 2517,
+    "defense": 1021,
+    "shield": 842
+  },
+  "GEAR_376_HANDS_TANK_ABSORB": {
+    "mastery": 1681,
+    "endurance": 2517,
+    "defense": 1021,
+    "absorb": 842
+  },
+  "GEAR_376_LEGS_TANK_SHIELD": {
+    "mastery": 1681,
+    "endurance": 2517,
+    "defense": 1021,
+    "shield": 842
+  },
+  "GEAR_376_LEGS_TANK_ABSORB": {
+    "mastery": 1681,
+    "endurance": 2517,
+    "defense": 1021,
+    "absorb": 842
+  },
+  "GEAR_376_FEET_TANK_SHIELD": {
+    "mastery": 1681,
+    "endurance": 2517,
+    "defense": 1021,
+    "shield": 842
+  },
+  "GEAR_376_FEET_TANK_ABSORB": {
+    "mastery": 1681,
+    "endurance": 2517,
+    "defense": 1021,
+    "absorb": 842
+  },
+  "GEAR_376_EAR_TANK_SHIELD": {
+    "mastery": 1681,
+    "endurance": 2517,
+    "defense": 1021,
+    "shield": 842
+  },
+  "GEAR_376_EAR_TANK_ABSORB": {
+    "mastery": 1681,
+    "endurance": 2517,
+    "defense": 1021,
+    "absorb": 842
+  },
+  "GEAR_376_WAIST_DPS_NONE": {
+    "mastery": 1758,
+    "endurance": 1549,
+    "power": 656
+  },
+  "GEAR_376_WRISTS_DPS_NONE": {
+    "mastery": 1758,
+    "endurance": 1549,
+    "power": 656
+  },
+  "GEAR_376_WAIST_TANK_NONE": {
+    "mastery": 1681,
+    "endurance": 1763,
+    "defense": 478
+  },
+  "GEAR_376_WRISTS_TANK_NONE": {
+    "mastery": 1681,
+    "endurance": 1763,
+    "defense": 478
+  },
+  "GEAR_376_IMPLANT_DPS_CRITICAL": {
+    "mastery": 1758,
+    "endurance": 2100,
+    "power": 1363,
+    "critical": 882
+  },
+  "GEAR_376_IMPLANT_DPS_ALACRITY": {
+    "mastery": 1758,
+    "endurance": 2100,
+    "power": 1363,
+    "alacrity": 882
+  },
+  "GEAR_376_IMPLANT_TANK_SHIELD": {
+    "mastery": 1803,
+    "endurance": 2510,
+    "defense": 796,
+    "shield": 842
+  },
+  "GEAR_376_IMPLANT_TANK_ABSORB": {
+    "mastery": 1803,
+    "endurance": 2510,
+    "defense": 796,
+    "absorb": 842
+  },
+  "GEAR_376_RELIC_DPS_NONE": {
+    "endurance": 1065,
+    "power": 405
+  },
+  "GEAR_376_RELIC_TANK_SHIELD": {
+    "mastery": 1065,
+    "defense": 405,
+    "shield": 1440
+  },
+  "GEAR_376_RELIC_TANK_ABSORB": {
+    "mastery": 1065,
+    "defense": 405,
+    "absorb": 1440
+  },
+  "GEAR_378_MAIN_HAND_DPS_CRITICAL": {
+    "mastery": 1793,
+    "endurance": 2249,
+    "power": 1284,
+    "critical": 900
+  },
+  "GEAR_378_MAIN_HAND_DPS_ALACRITY": {
+    "mastery": 1793,
+    "endurance": 2249,
+    "power": 1284,
+    "alacrity": 900
+  },
+  "GEAR_378_MAIN_HAND_DPS_ACCURACY": {
+    "mastery": 1793,
+    "endurance": 2249,
+    "power": 1284,
+    "accuracy": 900
+  },
+  "GEAR_378_OFF_HAND_DPS_CRITICAL": {
+    "mastery": 1793,
+    "endurance": 2249,
+    "power": 1284,
+    "critical": 900
+  },
+  "GEAR_378_OFF_HAND_DPS_ALACRITY": {
+    "mastery": 1793,
+    "endurance": 2249,
+    "power": 1284,
+    "alacrity": 900
+  },
+  "GEAR_378_OFF_HAND_DPS_ACCURACY": {
+    "mastery": 1793,
+    "endurance": 2249,
+    "power": 1284,
+    "accuracy": 900
+  },
+  "GEAR_378_HEAD_DPS_CRITICAL": {
+    "mastery": 1793,
+    "endurance": 2249,
+    "power": 1284,
+    "critical": 900
+  },
+  "GEAR_378_HEAD_DPS_ALACRITY": {
+    "mastery": 1793,
+    "endurance": 2249,
+    "power": 1284,
+    "alacrity": 900
+  },
+  "GEAR_378_HEAD_DPS_ACCURACY": {
+    "mastery": 1793,
+    "endurance": 2249,
+    "power": 1284,
+    "accuracy": 900
+  },
+  "GEAR_378_CHEST_DPS_CRITICAL": {
+    "mastery": 1793,
+    "endurance": 2249,
+    "power": 1284,
+    "critical": 900
+  },
+  "GEAR_378_CHEST_DPS_ALACRITY": {
+    "mastery": 1793,
+    "endurance": 2249,
+    "power": 1284,
+    "alacrity": 900
+  },
+  "GEAR_378_CHEST_DPS_ACCURACY": {
+    "mastery": 1793,
+    "endurance": 2249,
+    "power": 1284,
+    "accuracy": 900
+  },
+  "GEAR_378_HANDS_DPS_CRITICAL": {
+    "mastery": 1793,
+    "endurance": 2249,
+    "power": 1284,
+    "critical": 900
+  },
+  "GEAR_378_HANDS_DPS_ALACRITY": {
+    "mastery": 1793,
+    "endurance": 2249,
+    "power": 1284,
+    "alacrity": 900
+  },
+  "GEAR_378_HANDS_DPS_ACCURACY": {
+    "mastery": 1793,
+    "endurance": 2249,
+    "power": 1284,
+    "accuracy": 900
+  },
+  "GEAR_378_LEGS_DPS_CRITICAL": {
+    "mastery": 1793,
+    "endurance": 2249,
+    "power": 1284,
+    "critical": 900
+  },
+  "GEAR_378_LEGS_DPS_ALACRITY": {
+    "mastery": 1793,
+    "endurance": 2249,
+    "power": 1284,
+    "alacrity": 900
+  },
+  "GEAR_378_LEGS_DPS_ACCURACY": {
+    "mastery": 1793,
+    "endurance": 2249,
+    "power": 1284,
+    "accuracy": 900
+  },
+  "GEAR_378_FEET_DPS_CRITICAL": {
+    "mastery": 1793,
+    "endurance": 2249,
+    "power": 1284,
+    "critical": 900
+  },
+  "GEAR_378_FEET_DPS_ALACRITY": {
+    "mastery": 1793,
+    "endurance": 2249,
+    "power": 1284,
+    "alacrity": 900
+  },
+  "GEAR_378_FEET_DPS_ACCURACY": {
+    "mastery": 1793,
+    "endurance": 2249,
+    "power": 1284,
+    "accuracy": 900
+  },
+  "GEAR_378_EAR_DPS_CRITICAL": {
+    "mastery": 1793,
+    "endurance": 2249,
+    "power": 1284,
+    "critical": 900
+  },
+  "GEAR_378_EAR_DPS_ALACRITY": {
+    "mastery": 1793,
+    "endurance": 2249,
+    "power": 1284,
+    "alacrity": 900
+  },
+  "GEAR_378_EAR_DPS_ACCURACY": {
+    "mastery": 1793,
+    "endurance": 2249,
+    "power": 1284,
+    "accuracy": 900
+  },
+  "GEAR_378_MAIN_HAND_TANK_SHIELD": {
+    "mastery": 1715,
+    "endurance": 2567,
+    "defense": 1043,
+    "shield": 858
+  },
+  "GEAR_378_MAIN_HAND_TANK_ABSORB": {
+    "mastery": 1715,
+    "endurance": 2567,
+    "defense": 1043,
+    "absorb": 858
+  },
+  "GEAR_378_OFF_HAND_TANK_SHIELD": {
+    "mastery": 1715,
+    "endurance": 2567,
+    "defense": 1043,
+    "shield": 858
+  },
+  "GEAR_378_OFF_HAND_TANK_ABSORB": {
+    "mastery": 1715,
+    "endurance": 2567,
+    "defense": 1043,
+    "absorb": 858
+  },
+  "GEAR_378_HEAD_TANK_SHIELD": {
+    "mastery": 1715,
+    "endurance": 2567,
+    "defense": 1043,
+    "shield": 858
+  },
+  "GEAR_378_HEAD_TANK_ABSORB": {
+    "mastery": 1715,
+    "endurance": 2567,
+    "defense": 1043,
+    "absorb": 858
+  },
+  "GEAR_378_CHEST_TANK_SHIELD": {
+    "mastery": 1715,
+    "endurance": 2567,
+    "defense": 1043,
+    "shield": 858
+  },
+  "GEAR_378_CHEST_TANK_ABSORB": {
+    "mastery": 1715,
+    "endurance": 2567,
+    "defense": 1043,
+    "absorb": 858
+  },
+  "GEAR_378_HANDS_TANK_SHIELD": {
+    "mastery": 1715,
+    "endurance": 2567,
+    "defense": 1043,
+    "shield": 858
+  },
+  "GEAR_378_HANDS_TANK_ABSORB": {
+    "mastery": 1715,
+    "endurance": 2567,
+    "defense": 1043,
+    "absorb": 858
+  },
+  "GEAR_378_LEGS_TANK_SHIELD": {
+    "mastery": 1715,
+    "endurance": 2567,
+    "defense": 1043,
+    "shield": 858
+  },
+  "GEAR_378_LEGS_TANK_ABSORB": {
+    "mastery": 1715,
+    "endurance": 2567,
+    "defense": 1043,
+    "absorb": 858
+  },
+  "GEAR_378_FEET_TANK_SHIELD": {
+    "mastery": 1715,
+    "endurance": 2567,
+    "defense": 1043,
+    "shield": 858
+  },
+  "GEAR_378_FEET_TANK_ABSORB": {
+    "mastery": 1715,
+    "endurance": 2567,
+    "defense": 1043,
+    "absorb": 858
+  },
+  "GEAR_378_EAR_TANK_SHIELD": {
+    "mastery": 1715,
+    "endurance": 2567,
+    "defense": 1043,
+    "shield": 858
+  },
+  "GEAR_378_EAR_TANK_ABSORB": {
+    "mastery": 1715,
+    "endurance": 2567,
+    "defense": 1043,
+    "absorb": 858
+  },
+  "GEAR_378_WAIST_DPS_NONE": {
+    "mastery": 1793,
+    "endurance": 1579,
+    "power": 670
+  },
+  "GEAR_378_WRISTS_DPS_NONE": {
+    "mastery": 1793,
+    "endurance": 1579,
+    "power": 670
+  },
+  "GEAR_378_WAIST_TANK_NONE": {
+    "mastery": 1715,
+    "endurance": 1798,
+    "defense": 488
+  },
+  "GEAR_378_WRISTS_TANK_NONE": {
+    "mastery": 1715,
+    "endurance": 1798,
+    "defense": 488
+  },
+  "GEAR_378_IMPLANT_DPS_CRITICAL": {
+    "mastery": 1793,
+    "endurance": 2142,
+    "power": 1391,
+    "critical": 900
+  },
+  "GEAR_378_IMPLANT_DPS_ALACRITY": {
+    "mastery": 1793,
+    "endurance": 2142,
+    "power": 1391,
+    "alacrity": 900
+  },
+  "GEAR_378_IMPLANT_TANK_SHIELD": {
+    "mastery": 1840,
+    "endurance": 2561,
+    "defense": 813,
+    "shield": 858
+  },
+  "GEAR_378_IMPLANT_TANK_ABSORB": {
+    "mastery": 1840,
+    "endurance": 2561,
+    "defense": 813,
+    "absorb": 858
+  },
+  "GEAR_378_RELIC_DPS_NONE": {
+    "endurance": 1086,
+    "power": 414
+  },
+  "GEAR_378_RELIC_TANK_SHIELD": {
+    "mastery": 1086,
+    "defense": 414,
+    "shield": 1468
+  },
+  "GEAR_378_RELIC_TANK_ABSORB": {
+    "mastery": 1086,
+    "defense": 414,
+    "absorb": 1468
+  },
+  "GEAR_380_MAIN_HAND_DPS_CRITICAL": {
+    "mastery": 1829,
+    "endurance": 2295,
+    "power": 1310,
+    "critical": 918
+  },
+  "GEAR_380_MAIN_HAND_DPS_ALACRITY": {
+    "mastery": 1829,
+    "endurance": 2295,
+    "power": 1310,
+    "alacrity": 918
+  },
+  "GEAR_380_MAIN_HAND_DPS_ACCURACY": {
+    "mastery": 1829,
+    "endurance": 2295,
+    "power": 1310,
+    "accuracy": 918
+  },
+  "GEAR_380_OFF_HAND_DPS_CRITICAL": {
+    "mastery": 1829,
+    "endurance": 2295,
+    "power": 1310,
+    "critical": 918
+  },
+  "GEAR_380_OFF_HAND_DPS_ALACRITY": {
+    "mastery": 1829,
+    "endurance": 2295,
+    "power": 1310,
+    "alacrity": 918
+  },
+  "GEAR_380_OFF_HAND_DPS_ACCURACY": {
+    "mastery": 1829,
+    "endurance": 2295,
+    "power": 1310,
+    "accuracy": 918
+  },
+  "GEAR_380_HEAD_DPS_CRITICAL": {
+    "mastery": 1829,
+    "endurance": 2295,
+    "power": 1310,
+    "critical": 918
+  },
+  "GEAR_380_HEAD_DPS_ALACRITY": {
+    "mastery": 1829,
+    "endurance": 2295,
+    "power": 1310,
+    "alacrity": 918
+  },
+  "GEAR_380_HEAD_DPS_ACCURACY": {
+    "mastery": 1829,
+    "endurance": 2295,
+    "power": 1310,
+    "accuracy": 918
+  },
+  "GEAR_380_CHEST_DPS_CRITICAL": {
+    "mastery": 1829,
+    "endurance": 2295,
+    "power": 1310,
+    "critical": 918
+  },
+  "GEAR_380_CHEST_DPS_ALACRITY": {
+    "mastery": 1829,
+    "endurance": 2295,
+    "power": 1310,
+    "alacrity": 918
+  },
+  "GEAR_380_CHEST_DPS_ACCURACY": {
+    "mastery": 1829,
+    "endurance": 2295,
+    "power": 1310,
+    "accuracy": 918
+  },
+  "GEAR_380_HANDS_DPS_CRITICAL": {
+    "mastery": 1829,
+    "endurance": 2295,
+    "power": 1310,
+    "critical": 918
+  },
+  "GEAR_380_HANDS_DPS_ALACRITY": {
+    "mastery": 1829,
+    "endurance": 2295,
+    "power": 1310,
+    "alacrity": 918
+  },
+  "GEAR_380_HANDS_DPS_ACCURACY": {
+    "mastery": 1829,
+    "endurance": 2295,
+    "power": 1310,
+    "accuracy": 918
+  },
+  "GEAR_380_LEGS_DPS_CRITICAL": {
+    "mastery": 1829,
+    "endurance": 2295,
+    "power": 1310,
+    "critical": 918
+  },
+  "GEAR_380_LEGS_DPS_ALACRITY": {
+    "mastery": 1829,
+    "endurance": 2295,
+    "power": 1310,
+    "alacrity": 918
+  },
+  "GEAR_380_LEGS_DPS_ACCURACY": {
+    "mastery": 1829,
+    "endurance": 2295,
+    "power": 1310,
+    "accuracy": 918
+  },
+  "GEAR_380_FEET_DPS_CRITICAL": {
+    "mastery": 1829,
+    "endurance": 2295,
+    "power": 1310,
+    "critical": 918
+  },
+  "GEAR_380_FEET_DPS_ALACRITY": {
+    "mastery": 1829,
+    "endurance": 2295,
+    "power": 1310,
+    "alacrity": 918
+  },
+  "GEAR_380_FEET_DPS_ACCURACY": {
+    "mastery": 1829,
+    "endurance": 2295,
+    "power": 1310,
+    "accuracy": 918
+  },
+  "GEAR_380_EAR_DPS_CRITICAL": {
+    "mastery": 1829,
+    "endurance": 2295,
+    "power": 1310,
+    "critical": 918
+  },
+  "GEAR_380_EAR_DPS_ALACRITY": {
+    "mastery": 1829,
+    "endurance": 2295,
+    "power": 1310,
+    "alacrity": 918
+  },
+  "GEAR_380_EAR_DPS_ACCURACY": {
+    "mastery": 1829,
+    "endurance": 2295,
+    "power": 1310,
+    "accuracy": 918
+  },
+  "GEAR_380_MAIN_HAND_TANK_SHIELD": {
+    "mastery": 1749,
+    "endurance": 2620,
+    "defense": 1065,
+    "shield": 876
+  },
+  "GEAR_380_MAIN_HAND_TANK_ABSORB": {
+    "mastery": 1749,
+    "endurance": 2620,
+    "defense": 1065,
+    "absorb": 876
+  },
+  "GEAR_380_OFF_HAND_TANK_SHIELD": {
+    "mastery": 1749,
+    "endurance": 2620,
+    "defense": 1065,
+    "shield": 876
+  },
+  "GEAR_380_OFF_HAND_TANK_ABSORB": {
+    "mastery": 1749,
+    "endurance": 2620,
+    "defense": 1065,
+    "absorb": 876
+  },
+  "GEAR_380_HEAD_TANK_SHIELD": {
+    "mastery": 1749,
+    "endurance": 2620,
+    "defense": 1065,
+    "shield": 876
+  },
+  "GEAR_380_HEAD_TANK_ABSORB": {
+    "mastery": 1749,
+    "endurance": 2620,
+    "defense": 1065,
+    "absorb": 876
+  },
+  "GEAR_380_CHEST_TANK_SHIELD": {
+    "mastery": 1749,
+    "endurance": 2620,
+    "defense": 1065,
+    "shield": 876
+  },
+  "GEAR_380_CHEST_TANK_ABSORB": {
+    "mastery": 1749,
+    "endurance": 2620,
+    "defense": 1065,
+    "absorb": 876
+  },
+  "GEAR_380_HANDS_TANK_SHIELD": {
+    "mastery": 1749,
+    "endurance": 2620,
+    "defense": 1065,
+    "shield": 876
+  },
+  "GEAR_380_HANDS_TANK_ABSORB": {
+    "mastery": 1749,
+    "endurance": 2620,
+    "defense": 1065,
+    "absorb": 876
+  },
+  "GEAR_380_LEGS_TANK_SHIELD": {
+    "mastery": 1749,
+    "endurance": 2620,
+    "defense": 1065,
+    "shield": 876
+  },
+  "GEAR_380_LEGS_TANK_ABSORB": {
+    "mastery": 1749,
+    "endurance": 2620,
+    "defense": 1065,
+    "absorb": 876
+  },
+  "GEAR_380_FEET_TANK_SHIELD": {
+    "mastery": 1749,
+    "endurance": 2620,
+    "defense": 1065,
+    "shield": 876
+  },
+  "GEAR_380_FEET_TANK_ABSORB": {
+    "mastery": 1749,
+    "endurance": 2620,
+    "defense": 1065,
+    "absorb": 876
+  },
+  "GEAR_380_EAR_TANK_SHIELD": {
+    "mastery": 1749,
+    "endurance": 2620,
+    "defense": 1065,
+    "shield": 876
+  },
+  "GEAR_380_EAR_TANK_ABSORB": {
+    "mastery": 1749,
+    "endurance": 2620,
+    "defense": 1065,
+    "absorb": 876
+  },
+  "GEAR_380_WAIST_DPS_NONE": {
+    "mastery": 1829,
+    "endurance": 1612,
+    "power": 683
+  },
+  "GEAR_380_WRISTS_DPS_NONE": {
+    "mastery": 1829,
+    "endurance": 1612,
+    "power": 683
+  },
+  "GEAR_380_WAIST_TANK_NONE": {
+    "mastery": 1749,
+    "endurance": 1835,
+    "defense": 499
+  },
+  "GEAR_380_WRISTS_TANK_NONE": {
+    "mastery": 1749,
+    "endurance": 1835,
+    "defense": 499
+  },
+  "GEAR_380_IMPLANT_DPS_CRITICAL": {
+    "mastery": 1829,
+    "endurance": 2186,
+    "power": 1419,
+    "critical": 918
+  },
+  "GEAR_380_IMPLANT_DPS_ALACRITY": {
+    "mastery": 1829,
+    "endurance": 2186,
+    "power": 1419,
+    "alacrity": 918
+  },
+  "GEAR_380_IMPLANT_TANK_SHIELD": {
+    "mastery": 1877,
+    "endurance": 2613,
+    "defense": 831,
+    "shield": 876
+  },
+  "GEAR_380_IMPLANT_TANK_ABSORB": {
+    "mastery": 1877,
+    "endurance": 2613,
+    "defense": 831,
+    "absorb": 876
+  },
+  "GEAR_380_RELIC_DPS_NONE": {
+    "endurance": 1107,
+    "power": 423
+  },
+  "GEAR_380_RELIC_TANK_SHIELD": {
+    "mastery": 1107,
+    "defense": 423,
+    "shield": 1497
+  },
+  "GEAR_380_RELIC_TANK_ABSORB": {
+    "mastery": 1107,
+    "defense": 423,
+    "absorb": 1497
   }
 }

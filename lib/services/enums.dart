@@ -1,3 +1,6 @@
+// Preserve serialized enum names and asset key compatibility.
+// ignore_for_file: constant_identifier_names
+
 enum GearSlot {
   HEAD,
   CHEST,

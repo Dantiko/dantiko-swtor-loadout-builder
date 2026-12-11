@@ -3,7 +3,7 @@ description: SWTOR loadout builder and stat calculator
 
 publish_to: 'none' 
 
-version: 1.0.0+1
+version: 2.0.0+1
 
 environment:
   sdk: ^3.11.0
@@ -14,6 +14,7 @@ dependencies:
     sdk: flutter
 
   cupertino_icons: ^1.0.8
+  lucide_icons: ^0.257.0
   sqflite: ^2.4.2
   sqflite_common_ffi: ^2.4.0+2
   path: ^1.9.1
@@ -40,6 +41,8 @@ flutter:
     - assets/data/crystals.json
     - assets/data/stims.json
     - assets/data/relic_bonuses.json
+    - assets/data/datacrons.json
+    - assets/data/combat_effects.json
     - assets/ui/gear_bg.png
     - assets/ui/stats_bg.png
 

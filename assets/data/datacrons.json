@@ -1,0 +1,485 @@
+[
+  {
+    "id": "datacron.alderaan.blue_mastery",
+    "location": "Alderaan",
+    "name": "Blue Mastery",
+    "mastery": 4,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.alderaan.green_endurance",
+    "location": "Alderaan",
+    "name": "Green Endurance",
+    "mastery": 0,
+    "endurance": 3
+  },
+  {
+    "id": "datacron.alderaan.purple_mastery",
+    "location": "Alderaan",
+    "name": "Purple Mastery",
+    "mastery": 3,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.alderaan.red_mastery",
+    "location": "Alderaan",
+    "name": "Red Mastery",
+    "mastery": 4,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.balmorra_imperial.blue_mastery",
+    "location": "Balmorra (Imperial)",
+    "name": "Blue Mastery",
+    "mastery": 2,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.balmorra_imperial.orange_mastery",
+    "location": "Balmorra (Imperial)",
+    "name": "Orange Mastery",
+    "mastery": 2,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.balmorra_imperial.purple_mastery",
+    "location": "Balmorra (Imperial)",
+    "name": "Purple Mastery",
+    "mastery": 2,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.balmorra_imperial.red_mastery",
+    "location": "Balmorra (Imperial)",
+    "name": "Red Mastery",
+    "mastery": 2,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.balmorra_republic.blue_mastery",
+    "location": "Balmorra (Republic)",
+    "name": "Blue Mastery",
+    "mastery": 4,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.balmorra_republic.green_endurance",
+    "location": "Balmorra (Republic)",
+    "name": "Green Endurance",
+    "mastery": 0,
+    "endurance": 3
+  },
+  {
+    "id": "datacron.balmorra_republic.orange_mastery",
+    "location": "Balmorra (Republic)",
+    "name": "Orange Mastery",
+    "mastery": 4,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.balmorra_republic.purple_mastery",
+    "location": "Balmorra (Republic)",
+    "name": "Purple Mastery",
+    "mastery": 4,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.belsavis.blue_mastery",
+    "location": "Belsavis",
+    "name": "Blue Mastery",
+    "mastery": 4,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.belsavis.green_endurance",
+    "location": "Belsavis",
+    "name": "Green Endurance",
+    "mastery": 0,
+    "endurance": 4
+  },
+  {
+    "id": "datacron.belsavis.purple_mastery",
+    "location": "Belsavis",
+    "name": "Purple Mastery",
+    "mastery": 4,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.corellia.green_endurance",
+    "location": "Corellia",
+    "name": "Green Endurance",
+    "mastery": 0,
+    "endurance": 4
+  },
+  {
+    "id": "datacron.corellia.orange_mastery",
+    "location": "Corellia",
+    "name": "Orange Mastery",
+    "mastery": 4,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.corellia.purple_mastery",
+    "location": "Corellia",
+    "name": "Purple Mastery",
+    "mastery": 4,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.corellia.red_mastery",
+    "location": "Corellia",
+    "name": "Red Mastery",
+    "mastery": 4,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.coruscant.green_endurance",
+    "location": "Coruscant",
+    "name": "Green Endurance",
+    "mastery": 0,
+    "endurance": 2
+  },
+  {
+    "id": "datacron.coruscant.orange_mastery",
+    "location": "Coruscant",
+    "name": "Orange Mastery",
+    "mastery": 2,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.coruscant.red_mastery",
+    "location": "Coruscant",
+    "name": "Red Mastery",
+    "mastery": 2,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.dromund_kaas.green_endurance",
+    "location": "Dromund Kaas",
+    "name": "Green Endurance",
+    "mastery": 0,
+    "endurance": 2
+  },
+  {
+    "id": "datacron.dromund_kaas.orange_mastery",
+    "location": "Dromund Kaas",
+    "name": "Orange Mastery",
+    "mastery": 2,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.dromund_kaas.red_mastery",
+    "location": "Dromund Kaas",
+    "name": "Red Mastery",
+    "mastery": 2,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.fleet.fleet_all_stats",
+    "location": "Fleet",
+    "name": "Fleet All Stats",
+    "mastery": 10,
+    "endurance": 10
+  },
+  {
+    "id": "datacron.hoth.green_endurance",
+    "location": "Hoth",
+    "name": "Green Endurance",
+    "mastery": 0,
+    "endurance": 4
+  },
+  {
+    "id": "datacron.hoth.orange_mastery",
+    "location": "Hoth",
+    "name": "Orange Mastery",
+    "mastery": 4,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.hoth.red_mastery",
+    "location": "Hoth",
+    "name": "Red Mastery",
+    "mastery": 4,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.hutta.blue_mastery",
+    "location": "Hutta",
+    "name": "Blue Mastery",
+    "mastery": 2,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.ilum.blue_mastery",
+    "location": "Ilum",
+    "name": "Blue Mastery",
+    "mastery": 4,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.ilum.green_endurance",
+    "location": "Ilum",
+    "name": "Green Endurance",
+    "mastery": 0,
+    "endurance": 4
+  },
+  {
+    "id": "datacron.ilum.purple_mastery",
+    "location": "Ilum",
+    "name": "Purple Mastery",
+    "mastery": 4,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.kessan_s_landing.kessan_s_landing_endurance",
+    "location": "Kessan's Landing",
+    "name": "Kessan's Landing Endurance",
+    "mastery": 0,
+    "endurance": 10
+  },
+  {
+    "id": "datacron.korriban.green_endurance",
+    "location": "Korriban",
+    "name": "Green Endurance",
+    "mastery": 0,
+    "endurance": 2
+  },
+  {
+    "id": "datacron.korriban.purple_mastery",
+    "location": "Korriban",
+    "name": "Purple Mastery",
+    "mastery": 2,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.makeb.green_endurance",
+    "location": "Makeb",
+    "name": "Green Endurance",
+    "mastery": 0,
+    "endurance": 10
+  },
+  {
+    "id": "datacron.mek_sha.mek_sha_endurance",
+    "location": "Mek-Sha",
+    "name": "Mek-Sha Endurance",
+    "mastery": 0,
+    "endurance": 7
+  },
+  {
+    "id": "datacron.mek_sha.mek_sha_mastery",
+    "location": "Mek-Sha",
+    "name": "Mek-Sha Mastery",
+    "mastery": 7,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.nar_shaddaa.blue_mastery",
+    "location": "Nar Shaddaa",
+    "name": "Blue Mastery",
+    "mastery": 3,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.nar_shaddaa.orange_mastery",
+    "location": "Nar Shaddaa",
+    "name": "Orange Mastery",
+    "mastery": 3,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.nar_shaddaa.red_mastery",
+    "location": "Nar Shaddaa",
+    "name": "Red Mastery",
+    "mastery": 3,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.onderon.onderon_mastery",
+    "location": "Onderon",
+    "name": "Onderon Mastery",
+    "mastery": 7,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.ord_mantell.blue_mastery",
+    "location": "Ord Mantell",
+    "name": "Blue Mastery",
+    "mastery": 2,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.ossus.green_endurance",
+    "location": "Ossus",
+    "name": "Green Endurance",
+    "mastery": 0,
+    "endurance": 2
+  },
+  {
+    "id": "datacron.ossus.ossus_mastery",
+    "location": "Ossus",
+    "name": "Ossus Mastery",
+    "mastery": 6,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.quesh.green_endurance",
+    "location": "Quesh",
+    "name": "Green Endurance",
+    "mastery": 0,
+    "endurance": 4
+  },
+  {
+    "id": "datacron.quesh.orange_mastery",
+    "location": "Quesh",
+    "name": "Orange Mastery",
+    "mastery": 4,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.quesh.red_mastery",
+    "location": "Quesh",
+    "name": "Red Mastery",
+    "mastery": 4,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.rishi.rishi_mastery",
+    "location": "Rishi",
+    "name": "Rishi Mastery",
+    "mastery": 40,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.ruhnuk.ruhnuk_mastery",
+    "location": "Ruhnuk",
+    "name": "Ruhnuk Mastery",
+    "mastery": 10,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.taris_imperial.blue_mastery",
+    "location": "Taris (Imperial)",
+    "name": "Blue Mastery",
+    "mastery": 4,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.taris_imperial.green_endurance",
+    "location": "Taris (Imperial)",
+    "name": "Green Endurance",
+    "mastery": 0,
+    "endurance": 3
+  },
+  {
+    "id": "datacron.taris_imperial.orange_mastery",
+    "location": "Taris (Imperial)",
+    "name": "Orange Mastery",
+    "mastery": 4,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.taris_imperial.purple_mastery",
+    "location": "Taris (Imperial)",
+    "name": "Purple Mastery",
+    "mastery": 4,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.taris_republic.blue_mastery",
+    "location": "Taris (Republic)",
+    "name": "Blue Mastery",
+    "mastery": 2,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.taris_republic.orange_mastery",
+    "location": "Taris (Republic)",
+    "name": "Orange Mastery",
+    "mastery": 2,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.taris_republic.purple_mastery",
+    "location": "Taris (Republic)",
+    "name": "Purple Mastery",
+    "mastery": 2,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.taris_republic.red_mastery",
+    "location": "Taris (Republic)",
+    "name": "Red Mastery",
+    "mastery": 2,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.tatooine.blue_mastery",
+    "location": "Tatooine",
+    "name": "Blue Mastery",
+    "mastery": 3,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.tatooine.orange_mastery",
+    "location": "Tatooine",
+    "name": "Orange Mastery",
+    "mastery": 3,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.tatooine.purple_mastery",
+    "location": "Tatooine",
+    "name": "Purple Mastery",
+    "mastery": 3,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.tatooine.red_mastery",
+    "location": "Tatooine",
+    "name": "Red Mastery",
+    "mastery": 3,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.tython.green_endurance",
+    "location": "Tython",
+    "name": "Green Endurance",
+    "mastery": 0,
+    "endurance": 2
+  },
+  {
+    "id": "datacron.tython.purple_mastery",
+    "location": "Tython",
+    "name": "Purple Mastery",
+    "mastery": 2,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.voss.green_endurance",
+    "location": "Voss",
+    "name": "Green Endurance",
+    "mastery": 0,
+    "endurance": 4
+  },
+  {
+    "id": "datacron.voss.orange_mastery",
+    "location": "Voss",
+    "name": "Orange Mastery",
+    "mastery": 4,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.voss.purple_mastery",
+    "location": "Voss",
+    "name": "Purple Mastery",
+    "mastery": 4,
+    "endurance": 0
+  },
+  {
+    "id": "datacron.voss.red_mastery",
+    "location": "Voss",
+    "name": "Red Mastery",
+    "mastery": 4,
+    "endurance": 0
+  }
+]

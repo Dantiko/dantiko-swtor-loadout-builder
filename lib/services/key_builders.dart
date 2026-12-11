@@ -1,3 +1,6 @@
+// Preserve serialized enum names and asset key compatibility.
+// ignore_for_file: constant_identifier_names
+
 import '../domain/slot_policy.dart';
 import 'enums.dart';
 
@@ -44,7 +47,7 @@ List<String> buildGearKeyCandidates({
   }
 
   return [
-    '${base}${order[0]}_${norm.focus.name}',
-    '${base}${order[1]}_${norm.focus.name}',
+    '$base${order[0]}_${norm.focus.name}',
+    '$base${order[1]}_${norm.focus.name}',
   ];
 }

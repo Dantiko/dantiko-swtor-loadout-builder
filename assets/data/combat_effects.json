@@ -1,0 +1,598 @@
+[
+  {
+    "id": "combat.all.all.unlimited_power",
+    "combatStyle": "All",
+    "discipline": "All",
+    "effectName": "Unlimited Power / Force Empowerment",
+    "sourceBonus": "Mastery +10%, Endurance +10% (both effects for this stat bonus are additive multipliers with class buffs in calculation; ie this would make sin have a 1.18 multiplier for endurance with class buff and this active)",
+    "maxStacks": 1,
+    "tooltip": "Increases Mastery and Endurance by 10%",
+    "bonuses": {
+      "mastery": 10,
+      "endurance": 10
+    }
+  },
+  {
+    "id": "combat.all.all.supercharged_celerity",
+    "combatStyle": "All",
+    "discipline": "All",
+    "effectName": "Supercharged Celerity",
+    "sourceBonus": "Alacrity +10%",
+    "maxStacks": 1,
+    "tooltip": "Increases Alacrity by 10%",
+    "bonuses": {
+      "alacrity": 10
+    }
+  },
+  {
+    "id": "combat.all.all.tactical_superiority",
+    "combatStyle": "All",
+    "discipline": "All",
+    "effectName": "Tactical Superiority / Stack the Deck",
+    "sourceBonus": "Crit Chance +10%",
+    "maxStacks": 1,
+    "tooltip": "Increases Crit Chance by 10%",
+    "bonuses": {
+      "criticalChance": 10
+    }
+  },
+  {
+    "id": "combat.marauder.all.saber_ward",
+    "combatStyle": "Marauder / Sentinel",
+    "discipline": "All",
+    "effectName": "Saber Ward",
+    "sourceBonus": "Defense +50%",
+    "maxStacks": 1,
+    "tooltip": "Increases Melee and Ranged Defense by 50%",
+    "bonuses": {
+      "defense": 50
+    }
+  },
+  {
+    "id": "combat.marauder.all.predation",
+    "combatStyle": "Marauder / Sentinel",
+    "discipline": "All",
+    "effectName": "Predation / Transcendence",
+    "sourceBonus": "Defense +10%",
+    "maxStacks": 1,
+    "tooltip": "Increases Melee and Ranged Defense by 10%",
+    "bonuses": {
+      "defense": 10
+    }
+  },
+  {
+    "id": "combat.marauder.fury.skill_tree_choice_dark_synergy",
+    "combatStyle": "Marauder / Sentinel",
+    "discipline": "Fury / Concentration",
+    "effectName": "(Skill Tree Choice) Dark Synergy / Zenith",
+    "sourceBonus": "Crit Chance +15%, Crit Damage +15%",
+    "maxStacks": 1,
+    "tooltip": "Increases Critical Chance and Multiplier by 15%",
+    "bonuses": {
+      "criticalChance": 15,
+      "criticalMultiplier": 15
+    }
+  },
+  {
+    "id": "combat.marauder.carnage.berserk",
+    "combatStyle": "Marauder / Sentinel",
+    "discipline": "Carnage / Combat",
+    "effectName": "Berserk / Zen",
+    "sourceBonus": "Alacrity +30%",
+    "maxStacks": 1,
+    "tooltip": "Increases Alacrity by 30%",
+    "bonuses": {
+      "alacrity": 30
+    }
+  },
+  {
+    "id": "combat.marauder.carnage.swiftness",
+    "combatStyle": "Marauder / Sentinel",
+    "discipline": "Carnage / Combat",
+    "effectName": "Swiftness",
+    "sourceBonus": "Crit Chance +5%",
+    "maxStacks": 5,
+    "tooltip": "Increases Critical Hit Chance by 5% per stack (max 5 stacks)",
+    "bonuses": {
+      "criticalChance": 5
+    }
+  },
+  {
+    "id": "combat.marauder.carnage.hyper",
+    "combatStyle": "Marauder / Sentinel",
+    "discipline": "Carnage / Combat",
+    "effectName": "Hyper",
+    "sourceBonus": "Crit Chance +15%",
+    "maxStacks": 3,
+    "tooltip": "Increases Critical Hit Chance by 15% per stack (max 3 stacks)",
+    "bonuses": {
+      "criticalChance": 15
+    }
+  },
+  {
+    "id": "combat.juggernaut.all.saber_ward",
+    "combatStyle": "Juggernaut / Guardian",
+    "discipline": "All",
+    "effectName": "Saber Ward",
+    "sourceBonus": "Defense +50%",
+    "maxStacks": 1,
+    "tooltip": "Increases Melee and Ranged Defense by 50%",
+    "bonuses": {
+      "defense": 50
+    }
+  },
+  {
+    "id": "combat.juggernaut.all.endure_pain",
+    "combatStyle": "Juggernaut / Guardian",
+    "discipline": "All",
+    "effectName": "Endure Pain / Enure",
+    "sourceBonus": "Max Health +30% (this effect is an additive to the max health multiplier from companion bonus)",
+    "maxStacks": 1,
+    "tooltip": "Increases Maximum Health by 30%",
+    "bonuses": {
+      "maxHealth": 30
+    }
+  },
+  {
+    "id": "combat.juggernaut.all.implant_choice_champion_s_precision",
+    "combatStyle": "Juggernaut / Guardian",
+    "discipline": "All",
+    "effectName": "(Implant Choice) Champion's Precision",
+    "sourceBonus": "Crit Chance +20%",
+    "maxStacks": 1,
+    "tooltip": "Increases Critical Hit Chance by 20% after using Enrage / Combat Focus",
+    "bonuses": {
+      "criticalChance": 20
+    }
+  },
+  {
+    "id": "combat.juggernaut.rage.skill_tree_choice_dark_synergy",
+    "combatStyle": "Juggernaut / Guardian",
+    "discipline": "Rage / Focus",
+    "effectName": "(Skill Tree Choice) Dark Synergy / Zenith",
+    "sourceBonus": "Crit Chance +15%, Crit Damage +15%",
+    "maxStacks": 1,
+    "tooltip": "Increases Critical Chance and Multiplier by 15%",
+    "bonuses": {
+      "criticalChance": 15,
+      "criticalMultiplier": 15
+    }
+  },
+  {
+    "id": "combat.juggernaut.immortal.aegis_assault",
+    "combatStyle": "Juggernaut / Guardian",
+    "discipline": "Immortal / Defense",
+    "effectName": "Aegis Assault / Warding Strike",
+    "sourceBonus": "Absorb +3%",
+    "maxStacks": 1,
+    "tooltip": "Increases Shield Absorption by 3%",
+    "bonuses": {
+      "absorb": 3
+    }
+  },
+  {
+    "id": "combat.juggernaut.immortal.blade_barricade",
+    "combatStyle": "Juggernaut / Guardian",
+    "discipline": "Immortal / Defense",
+    "effectName": "Blade Barricade",
+    "sourceBonus": "Defense +5%",
+    "maxStacks": 1,
+    "tooltip": "Increases Defense by 5%",
+    "bonuses": {
+      "defense": 5
+    }
+  },
+  {
+    "id": "combat.juggernaut.immortal.defensive_slashes",
+    "combatStyle": "Juggernaut / Guardian",
+    "discipline": "Immortal / Defense",
+    "effectName": "Defensive Slashes / Defensive Swings",
+    "sourceBonus": "Defense +2%",
+    "maxStacks": 3,
+    "tooltip": "Increases Defense by 2% per stack (max 3 stacks)",
+    "bonuses": {
+      "defense": 2
+    }
+  },
+  {
+    "id": "combat.sorcerer.all.recklessness",
+    "combatStyle": "Sorcerer / Sage",
+    "discipline": "All",
+    "effectName": "Recklessness / Force Potency",
+    "sourceBonus": "Crit Chance + 60%",
+    "maxStacks": 1,
+    "tooltip": "Increases Critical Hit Chance by 60%",
+    "bonuses": {
+      "criticalChance": 60
+    }
+  },
+  {
+    "id": "combat.sorcerer.all.polarity_shift",
+    "combatStyle": "Sorcerer / Sage",
+    "discipline": "All",
+    "effectName": "Polarity Shift / Mental Alacrity",
+    "sourceBonus": "Alacrity +20%",
+    "maxStacks": 1,
+    "tooltip": "Increases Alacrity by 20%",
+    "bonuses": {
+      "alacrity": 20
+    }
+  },
+  {
+    "id": "combat.sorcerer.lightning.focal_lightning",
+    "combatStyle": "Sorcerer / Sage",
+    "discipline": "Lightning / Telekinetics",
+    "effectName": "Focal Lightning / Telekinetic Focal Point",
+    "sourceBonus": "Alacrity +1%",
+    "maxStacks": 5,
+    "tooltip": "Increases Alacrity by 1% per stack (max 5 stacks)",
+    "bonuses": {
+      "alacrity": 1
+    }
+  },
+  {
+    "id": "combat.assassin.all.deflection",
+    "combatStyle": "Assassin / Shadow",
+    "discipline": "All",
+    "effectName": "Deflection",
+    "sourceBonus": "Defense +50%",
+    "maxStacks": 1,
+    "tooltip": "Increases Melee and Ranged Defense Chance by 50%",
+    "bonuses": {
+      "defense": 50
+    }
+  },
+  {
+    "id": "combat.assassin.darkness.recklessness",
+    "combatStyle": "Assassin / Shadow",
+    "discipline": "Darkness / Kinetic Combat",
+    "effectName": "Recklessness / Force Potency",
+    "sourceBonus": "Crit +60%, Absorb + 30%",
+    "maxStacks": 1,
+    "tooltip": "Increases Critical Hit Chance by 60% and Shield Absorption by 30%",
+    "bonuses": {
+      "criticalChance": 60,
+      "absorb": 30
+    }
+  },
+  {
+    "id": "combat.assassin.darkness.dark_ward",
+    "combatStyle": "Assassin / Shadow",
+    "discipline": "Darkness / Kinetic Combat",
+    "effectName": "Dark Ward / Kinetic Ward",
+    "sourceBonus": "Shield Chance + 18%",
+    "maxStacks": 1,
+    "tooltip": "Increases Shield Chance by 18%",
+    "bonuses": {
+      "shield": 18
+    }
+  },
+  {
+    "id": "combat.assassin.darkness.dark_bulwark",
+    "combatStyle": "Assassin / Shadow",
+    "discipline": "Darkness / Kinetic Combat",
+    "effectName": "Dark Bulwark / Kinetic Bulwark",
+    "sourceBonus": "Absorb +1%",
+    "maxStacks": 10,
+    "tooltip": "Increases Shield Absorption by 1% per stack (max 10 stacks)",
+    "bonuses": {
+      "absorb": 1
+    }
+  },
+  {
+    "id": "combat.assassin.darkness.redirected_wrath",
+    "combatStyle": "Assassin / Shadow",
+    "discipline": "Darkness / Kinetic Combat",
+    "effectName": "Redirected Wrath / Redirected Retribution",
+    "sourceBonus": "Absorb +2%",
+    "maxStacks": 8,
+    "tooltip": "Increases Shield Absorption by 2% per enemy hit with Wither / Slow Time (max 8 stacks)",
+    "bonuses": {
+      "absorb": 2
+    }
+  },
+  {
+    "id": "combat.assassin.deception.recklessness",
+    "combatStyle": "Assassin / Shadow",
+    "discipline": "Deception / Infiltration",
+    "effectName": "Recklessness / Force Potency",
+    "sourceBonus": "Crit +60%",
+    "maxStacks": 1,
+    "tooltip": "Increases Critical Hit Chance by 60%",
+    "bonuses": {
+      "criticalChance": 60
+    }
+  },
+  {
+    "id": "combat.assassin.deception.skill_tree_choice_voltaic_engine",
+    "combatStyle": "Assassin / Shadow",
+    "discipline": "Deception / Infiltration",
+    "effectName": "(Skill Tree Choice) Voltaic Engine / Vision Engine",
+    "sourceBonus": "Crit +10%",
+    "maxStacks": 2,
+    "tooltip": "Increases Critical Hit Chance by 10% per stack of Voltage / Clairvoyance (max 2 stacks)",
+    "bonuses": {
+      "criticalChance": 10
+    }
+  },
+  {
+    "id": "combat.assassin.hatred.recklessness",
+    "combatStyle": "Assassin / Shadow",
+    "discipline": "Hatred / Serenity",
+    "effectName": "Recklessness / Force Potency",
+    "sourceBonus": "Crit +60%",
+    "maxStacks": 1,
+    "tooltip": "Increases Critical Hit Chance by 60%",
+    "bonuses": {
+      "criticalChance": 60
+    }
+  },
+  {
+    "id": "combat.powertech.advanced_prototype.explosive_fuel",
+    "combatStyle": "Powertech / Vanguard",
+    "discipline": "Advanced Prototype / Tactics",
+    "effectName": "Explosive Fuel / Battle Focus",
+    "sourceBonus": "Crit +25%",
+    "maxStacks": 1,
+    "tooltip": "Increases Critical Hit Chance by 25%",
+    "bonuses": {
+      "criticalChance": 25
+    }
+  },
+  {
+    "id": "combat.powertech.advanced_prototype.sonic_defense",
+    "combatStyle": "Powertech / Vanguard",
+    "discipline": "Advanced Prototype / Tactics",
+    "effectName": "Sonic Defense",
+    "sourceBonus": "Defense + 30%",
+    "maxStacks": 1,
+    "tooltip": "Increases Defense by 30% after hitting Sonic Missile / Sonic Round",
+    "bonuses": {
+      "defense": 30
+    }
+  },
+  {
+    "id": "combat.powertech.pyrotech.explosive_fuel",
+    "combatStyle": "Powertech / Vanguard",
+    "discipline": "Pyrotech / Plasmatech",
+    "effectName": "Explosive Fuel / Battle Focus",
+    "sourceBonus": "Crit +50%, Crit Damage +25%",
+    "maxStacks": 1,
+    "tooltip": "Increases Critical Hit Chance by 50% and Critical Damage by 25%",
+    "bonuses": {
+      "criticalChance": 50,
+      "criticalMultiplier": 25
+    }
+  },
+  {
+    "id": "combat.powertech.shield_tech.explosive_fuel_oil_slick",
+    "combatStyle": "Powertech / Vanguard",
+    "discipline": "Shield Tech / Shield Specialist",
+    "effectName": "Explosive Fuel + Oil Slick / Battle Focus + Riot Gas",
+    "sourceBonus": "Crit +25%, Defense +50%",
+    "maxStacks": 1,
+    "tooltip": "Increases Critical Hit Chance by 25% and using both abilities together increases Defense by 50%",
+    "bonuses": {
+      "criticalChance": 25,
+      "defense": 50
+    }
+  },
+  {
+    "id": "combat.powertech.shield_tech.shield_enhancers",
+    "combatStyle": "Powertech / Vanguard",
+    "discipline": "Shield Tech / Shield Specialist",
+    "effectName": "Shield Enhancers",
+    "sourceBonus": "Shield Chance +1%",
+    "maxStacks": 3,
+    "tooltip": "Increases Shield Chance by 1% per stack (max 3 stacks)",
+    "bonuses": {
+      "shield": 1
+    }
+  },
+  {
+    "id": "combat.powertech.shield_tech.heat_screen",
+    "combatStyle": "Powertech / Vanguard",
+    "discipline": "Shield Tech / Shield Specialist",
+    "effectName": "Heat Screen / Power Screen",
+    "sourceBonus": "Shield Absorb +1%",
+    "maxStacks": 6,
+    "tooltip": "Increases Shield Absorption by 1% per stack (max 6 stacks)",
+    "bonuses": {
+      "absorb": 1
+    }
+  },
+  {
+    "id": "combat.powertech.shield_tech.heat_blast",
+    "combatStyle": "Powertech / Vanguard",
+    "discipline": "Shield Tech / Shield Specialist",
+    "effectName": "Heat Blast / Energy Blast",
+    "sourceBonus": "Shield Absorb +25%",
+    "maxStacks": 1,
+    "tooltip": "Increases Shield Absorption by 25%",
+    "bonuses": {
+      "absorb": 25
+    }
+  },
+  {
+    "id": "combat.powertech.shield_tech.skill_tree_choice_payday",
+    "combatStyle": "Powertech / Vanguard",
+    "discipline": "Shield Tech / Shield Specialist",
+    "effectName": "(Skill Tree Choice) Payday / Disruptor Rifle",
+    "sourceBonus": "Shield Absorb +25%, Shield Chance +3%",
+    "maxStacks": 1,
+    "tooltip": "Increases Shield Absorption by 25% and Shield Chance by 3%",
+    "bonuses": {
+      "absorb": 25,
+      "shield": 3
+    }
+  },
+  {
+    "id": "combat.powertech.shield_tech.skill_tree_choice_contracted_defense",
+    "combatStyle": "Powertech / Vanguard",
+    "discipline": "Shield Tech / Shield Specialist",
+    "effectName": "(Skill Tree Choice) Contracted Defense / Frontline Soldier",
+    "sourceBonus": "Shield Chance +1%",
+    "maxStacks": 5,
+    "tooltip": "Increases Shield Chance by 1% per stack (max 5 stacks)",
+    "bonuses": {
+      "shield": 1
+    }
+  },
+  {
+    "id": "combat.powertech.shield_tech.skill_tree_choice_heat_release",
+    "combatStyle": "Powertech / Vanguard",
+    "discipline": "Shield Tech / Shield Specialist",
+    "effectName": "(Skill Tree Choice) Heat Release / High Impact Shot",
+    "sourceBonus": "Shield Chance +1%",
+    "maxStacks": 4,
+    "tooltip": "Increases Shield Chance by 1% per stack (max 4 stacks)",
+    "bonuses": {
+      "shield": 1
+    }
+  },
+  {
+    "id": "combat.mercenary.all.advanced_targeting",
+    "combatStyle": "Mercenary / Commando",
+    "discipline": "All",
+    "effectName": "Advanced Targeting / Target Lock",
+    "sourceBonus": "Crit Damage + 10%",
+    "maxStacks": 1,
+    "tooltip": "Increases Critical Damage by 10%",
+    "bonuses": {
+      "criticalMultiplier": 10
+    }
+  },
+  {
+    "id": "combat.mercenary.arsenal.supercharged_velocity",
+    "combatStyle": "Mercenary / Commando",
+    "discipline": "Arsenal / Gunnery",
+    "effectName": "Supercharged Velocity",
+    "sourceBonus": "Alacrity +1.5%, Crit Damage +1.5%",
+    "maxStacks": 6,
+    "tooltip": "Increases Alacrity and Critical Damage by 1.5% per stack (max 6 stacks)",
+    "bonuses": {
+      "alacrity": 1.5,
+      "criticalMultiplier": 1.5
+    }
+  },
+  {
+    "id": "combat.mercenary.innovative_ordnance.relentless_ordnance",
+    "combatStyle": "Mercenary / Commando",
+    "discipline": "Innovative Ordnance / Assault Specialist",
+    "effectName": "Relentless Ordnance / Relentless Assault",
+    "sourceBonus": "Crit Chance +10%",
+    "maxStacks": 1,
+    "tooltip": "Increases Critical Hit Chance by 10%",
+    "bonuses": {
+      "criticalChance": 10
+    }
+  },
+  {
+    "id": "combat.operative.all.implant_choice_tactician_package",
+    "combatStyle": "Operative / Scoundrel",
+    "discipline": "All",
+    "effectName": "(Implant Choice) Tactician Package",
+    "sourceBonus": "Crit Chance +10%",
+    "maxStacks": 1,
+    "tooltip": "Increases Critical Chance by 10% after gaining a Tactical Advantage / Upper Hand",
+    "bonuses": {
+      "criticalChance": 10
+    }
+  },
+  {
+    "id": "combat.operative.all.skill_tree_choice_tactical_overdrive",
+    "combatStyle": "Operative / Scoundrel",
+    "discipline": "All",
+    "effectName": "(Skill Tree Choice) Tactical Overdrive / Hot Streak",
+    "sourceBonus": "Mastery +20% (additive with the class buff multiplier)",
+    "maxStacks": 1,
+    "tooltip": "Increases Mastery by 20%",
+    "bonuses": {
+      "mastery": 20
+    }
+  },
+  {
+    "id": "combat.operative.concealment.critical_stimulants",
+    "combatStyle": "Operative / Scoundrel",
+    "discipline": "Concealment / Scrapper",
+    "effectName": "Critical Stimulants",
+    "sourceBonus": "Crit Damage + 20%",
+    "maxStacks": 1,
+    "tooltip": "Increases Critical Damage by 20% while Stim Boost / Pugnacity is active",
+    "bonuses": {
+      "criticalMultiplier": 20
+    }
+  },
+  {
+    "id": "combat.operative.concealment.calculated_frenzy",
+    "combatStyle": "Operative / Scoundrel",
+    "discipline": "Concealment / Scrapper",
+    "effectName": "Calculated Frenzy / Rolling Punches",
+    "sourceBonus": "Crit Chance +10%",
+    "maxStacks": 1,
+    "tooltip": "Increases Critical Hit Chance by 10%",
+    "bonuses": {
+      "criticalChance": 10
+    }
+  },
+  {
+    "id": "combat.operative.concealment.skill_tree_choice_tactical_critical",
+    "combatStyle": "Operative / Scoundrel",
+    "discipline": "Concealment / Scrapper",
+    "effectName": "(Skill Tree Choice) Tactical Critical / Upper Critical",
+    "sourceBonus": "Crit Chance +2%",
+    "maxStacks": 5,
+    "tooltip": "Increases Critical Hit Chance by 2% per stack (max 5 stacks)",
+    "bonuses": {
+      "criticalChance": 2
+    }
+  },
+  {
+    "id": "combat.operative.lethality.skill_tree_choice_tactical_offense",
+    "combatStyle": "Operative / Scoundrel",
+    "discipline": "Lethality / Ruffian",
+    "effectName": "(Skill Tree Choice) Tactical Offense / Leveraged Offense",
+    "sourceBonus": "Crit Chance +5%",
+    "maxStacks": 1,
+    "tooltip": "Increases Critical Hit Chance by 5% when you have a Tactical Advantage / Upper Hand",
+    "bonuses": {
+      "criticalChance": 5
+    }
+  },
+  {
+    "id": "combat.sniper.all.skill_tree_choice_target_acquired",
+    "combatStyle": "Sniper / Gunslinger",
+    "discipline": "All",
+    "effectName": "(Skill Tree Choice) Target Acquired / Illegal Mods",
+    "sourceBonus": "Accuracy +30%",
+    "maxStacks": 1,
+    "tooltip": "Increases Accuracy by 30%",
+    "bonuses": {
+      "accuracy": 30
+    }
+  },
+  {
+    "id": "combat.sniper.engineering.skill_tree_choice_targeting_beam",
+    "combatStyle": "Sniper / Gunslinger",
+    "discipline": "Engineering / Saboteur",
+    "effectName": "(Skill Tree Choice) Targeting Beam / Kill Streak",
+    "sourceBonus": "Crit Damage +20%",
+    "maxStacks": 1,
+    "tooltip": "Increases Crit Damage by 20%",
+    "bonuses": {
+      "criticalMultiplier": 20
+    }
+  },
+  {
+    "id": "combat.sniper.marksmanship.sniper_volley",
+    "combatStyle": "Sniper / Gunslinger",
+    "discipline": "Marksmanship / Sharpshooter",
+    "effectName": "Sniper Volley / Burst Volley",
+    "sourceBonus": "Alacrity +10%",
+    "maxStacks": 1,
+    "tooltip": "Increases Alacrity by 10%",
+    "bonuses": {
+      "alacrity": 10
+    }
+  }
+]

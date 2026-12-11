@@ -7,7 +7,7 @@ import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 
 class AppDatabase {
   static const _dbName = 'dantiko_lb.db';
-  static const _dbVersion = 3;
+  static const _dbVersion = 4;
 
   static Database? _database;
 
@@ -59,6 +59,12 @@ class AppDatabase {
     final path = _configuredDatabasePath!;
     // This is the original user-data location, including Dantiko/DantikoLB.
     // Existing databases are opened and migrated in place.
+    return openAtPath(path);
+  }
+
+  /// Open an explicit database path using the production migration callbacks.
+  /// The caller configures the database factory before calling this method.
+  static Future<Database> openAtPath(String path) async {
     return await openDatabase(
       path,
       version: _dbVersion,
@@ -136,6 +142,18 @@ class AppDatabase {
         FOREIGN KEY(loadout_id) REFERENCES loadouts(id) ON DELETE CASCADE
       );
     ''');
+    await _createModifiers(db);
+  }
+
+  static Future<void> _createModifiers(Database db) async {
+    await db.execute('''
+      CREATE TABLE IF NOT EXISTS loadout_modifiers (
+        loadout_id INTEGER PRIMARY KEY,
+        format_version INTEGER NOT NULL,
+        modifier_state TEXT NOT NULL,
+        FOREIGN KEY(loadout_id) REFERENCES loadouts(id) ON DELETE CASCADE
+      );
+    ''');
   }
 
   static Future<void> _onUpgrade(Database db, int oldVersion, int newVersion) async {
@@ -155,10 +173,9 @@ class AppDatabase {
       }
     }
     if (oldVersion < 2) {
-      // Recreate loadout_globals with crystals (simple migration)
-      await db.execute('DROP TABLE IF EXISTS loadout_globals;');
+      // Preserve existing globals, including stim and any existing crystals.
       await db.execute('''
-        CREATE TABLE loadout_globals (
+        CREATE TABLE IF NOT EXISTS loadout_globals (
           loadout_id INTEGER PRIMARY KEY,
           stim_key TEXT NOT NULL,
           crystal_main_key TEXT NOT NULL,
@@ -166,6 +183,18 @@ class AppDatabase {
           FOREIGN KEY(loadout_id) REFERENCES loadouts(id) ON DELETE CASCADE
         );
       ''');
+      final columns = await db.rawQuery('PRAGMA table_info(loadout_globals)');
+      final names = columns.map((row) => row['name'] as String).toSet();
+      for (final column in ['crystal_main_key', 'crystal_off_key']) {
+        if (!names.contains(column)) {
+          await db.execute(
+            "ALTER TABLE loadout_globals ADD COLUMN $column TEXT NOT NULL DEFAULT 'CRYSTAL_NONE';",
+          );
+        }
+      }
+    }
+    if (oldVersion < 4) {
+      await _createModifiers(db);
     }
   }
 }

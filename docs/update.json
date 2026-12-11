@@ -1,13 +1,12 @@
 {
-  "latestVersion": "1.1.1",
-  "installerUrl": "https://github.com/Dantiko/dantiko-swtor-loadout-builder/releases/download/v1.1.1/DantikoLB_Setup_1.1.1.exe",
+  "latestVersion": "2.0.0",
+  "installerUrl": "https://github.com/Dantiko/dantiko-swtor-loadout-builder/releases/download/v2.0.0/DantikoLB_Setup_2.0.0.exe",
   "notes": [
-    "Dantiko's Loadout Builder App v1.1.1",
-    "- Relic Slot Rework to allow users to select a named relic in each slot instead of the 3 previous options.",
-    "- Relics with a Proc or Activation now enable a toggle in the Class/Spec pane to add the relic effect to the stat totals/percentages",
-    "- New UI elements to support relic rework",
-    "- Users can now overwrite an existing saved Loadout instead of having to create a new one when making changes to gear or class/spec selections.",
-    "- New UI elements to support the overwrite functionality",
-    "- Bug fixes for Database version and column errors with new changes to relic system"
+    "Dantiko's Loadout Builder App v2.0.0",
+    "- SWTOR 8.0 Integration--all gear selections, level, and stat calculations are now based on SWTOR 8.0",
+    "- All interactable UI elements have been updated to be icons instead of text buttons",
+    "- Stat Modifiers pane has been added for users to configure stat modifiers reflecting bonuses in-game",
+    "- Class Buff, Companion Bonus, Guild Buff, Datacron, and Combat Passives/Abilities Toggles in the Stat Modifiers pane",
+    "- Bug fixes for spec-specific permanent passives"
   ]
 }
